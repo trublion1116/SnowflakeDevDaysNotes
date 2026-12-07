@@ -1,9 +1,20 @@
 # Snowflake Dev Days APJ · Day 1 核心内容整理
 
-> 来源：你提供的英文实时字幕（约 6 小时，时间戳为 `时:分:秒` 或 `分:秒`）。
+> 来源：英文实时字幕（约 6 小时，时间戳为 `时:分:秒` 或 `分:秒`）。
 > 主题：Making AI real for business。Day 1 主线是 **Modernizing your data estate**，共 7 个官方 Session（其中第 6 个含动手实验）。
 > 说明：字幕是 ASR 自动转写，个别产品名和数字可能有误，文中用「⚠️」标出了存疑处。
 > **截图说明**：各节末尾「建议截图」的位置已按时间点从录像中补上截图（画面裁剪到直播窗口内），每张截图下方的时间可以点击跳到视频对应位置。
+
+---
+
+## 全天核心结论（一页版）
+
+1. **AI 要靠数据基础**：数据与上下文、治理、成本可见性，比选哪个模型更决定能否规模化。
+2. **语义统一**：Semantic View（指标怎么算）+ Business Ontology（业务含义）+ Cortex Sense（自动学习）三层配合，用同一定义喂给所有 agent。
+3. **开放与互操作**：Iceberg V3 + Horizon（Polaris）= 一份数据、多个引擎；新建表默认 Zero-Ops，已有数据先 Connect，一条 SQL 即可逐步迁移。
+4. **治理一次，到处生效**：自动分类 → 标签 → 基于标签的策略 → 外部引擎同样执行 → 统一审计。
+5. **交易与分析合一**：Hybrid Tables 面向高并发低延迟；要完整 Postgres 能力用 Snowflake Postgres。
+6. **构建方式变了**：CoCo / CoWork 用自然语言完成管道、仪表盘、Ontology、全栈应用，同时保持 Git、PR、dev→prod 等工程流程。
 
 ---
 
@@ -30,7 +41,7 @@
 | 2:40:00–3:19:00 | 优化 Lakehouse、降低 TCO（Connect / Enhance / Zero-Ops） | Irfan Likman（SE） |
 | 3:20:00–4:01:00 | Horizon Context、Business Ontology、Cortex Sense | Noah |
 | 4:04:00–5:04:00 | 动手实验：用 Cortex Code 构建全栈应用 ChurnGuard | Alex（Perth） |
-| 5:05:00–6:07:00 | 开放、可互操作的 Lakehouse + Horizon 统一治理（含你之前截图的敏感数据分类） | Veenu（Senior Architect） |
+| 5:05:00–6:07:00 | 开放、可互操作的 Lakehouse + Horizon 统一治理（含自动敏感数据分类） | Veenu（Senior Architect） |
 
 ---
 
@@ -81,7 +92,6 @@
 ![两个 agent 答案 14 vs 22 的对比](images/Day1-精炼版/075-2.jpg)
 *[28:50](https://youtu.be/msyDvZUYtxA?t=1730) 两个 agent 答案 14 vs 22 的对比（未核实）*
 
-
 ### 2.3 主题二：高效规模化（数据侧）
 
 - **自主数据工程（Autonomous Data Engineering）**：用自然语言让 CoCo 设计、部署、修复管道。
@@ -99,7 +109,6 @@
 
 ![YAML 定义](images/Day1-精炼版/087-2.jpg)
 *[43:11](https://youtu.be/msyDvZUYtxA?t=2591) YAML 定义*
-
 
 ### 2.4 主题三：构建更快、协作更聪明
 
@@ -121,7 +130,6 @@
 
 ![CoWork 中与仪表盘对话](images/Day1-精炼版/102-2.jpg)
 *[55:38](https://youtu.be/msyDvZUYtxA?t=3338) CoWork 中与仪表盘对话*
-
 
 ---
 
@@ -168,7 +176,6 @@
 
 ![QPS 与延迟结果](images/Day1-精炼版/139-3.jpg)
 *[1:30:29](https://youtu.be/msyDvZUYtxA?t=5429) QPS 与延迟结果*
-
 
 ---
 
@@ -219,7 +226,6 @@
 ![Horizon 拒绝未授权访问](images/Day1-精炼版/176-4.jpg)
 *[2:27:54](https://youtu.be/msyDvZUYtxA?t=8874) Horizon 拒绝未授权访问*
 
-
 ---
 
 ## 5. 优化 Lakehouse 与降低 TCO（2:40:00–3:19:00）
@@ -259,7 +265,6 @@
 
 ![TCO 对比](images/Day1-精炼版/207-3.jpg)
 *[3:06:58](https://youtu.be/msyDvZUYtxA?t=11218) TCO 对比*
-
 
 ---
 
@@ -304,7 +309,6 @@
 ![准确率基准对比](images/Day1-精炼版/241-3.jpg)
 *[3:47:21](https://youtu.be/msyDvZUYtxA?t=13641) 准确率基准对比*
 
-
 ---
 
 ## 7. 用 Snowflake App Runtime 构建全栈应用（动手实验，4:04:00–5:04:00）
@@ -336,12 +340,11 @@
 ![行动看板](images/Day1-精炼版/263-3.jpg)
 *[4:56:39](https://youtu.be/msyDvZUYtxA?t=17799) 行动看板*
 
-
 ---
 
 ## 8. 开放、可互操作的 Lakehouse 与统一治理（5:05:00–6:07:00）
 
-**讲者**：Veenu（Senior Architect，约 15 年数据经验）。这是你前面那张"Automatic Sensitive Data Classification"幻灯片所在的环节。
+**讲者**：Veenu（Senior Architect，约 15 年数据经验）。其中包括"Automatic Sensitive Data Classification"（自动敏感数据分类）那一页。
 
 ### 8.1 为什么要开放 Lakehouse
 - 数据湖便宜但容易变沼泽；数据仓库可靠但封闭 → Lakehouse 兼得。
@@ -357,7 +360,7 @@
 
 ### 8.3 Horizon Catalog 三大支柱：**Discover → Protect → Trust**
 
-**Discover：自动敏感数据分类（对应你的幻灯片）**
+**Discover：自动敏感数据分类**
 - 150+ 开箱即用分类器，覆盖 PII 与 PCI；可自建分类器。
 - 在 **Trust Center** 创建 Classification Profile 之后，Snowflake **自动、周期性**扫描与更新，把敏感列**事先**标记出来，而不是等别人举报。
 
@@ -372,15 +375,14 @@
 
 **截图**
 
-![自动敏感数据分类，即你之前的那页，幻灯片第 27 页](images/Day1-精炼版/298-1.jpg)
-*[5:43:32](https://youtu.be/msyDvZUYtxA?t=20612) 自动敏感数据分类，即你之前的那页，幻灯片第 27 页*
+![自动敏感数据分类（幻灯片第 27 页）](images/Day1-精炼版/298-1.jpg)
+*[5:43:32](https://youtu.be/msyDvZUYtxA?t=20612) 自动敏感数据分类（幻灯片第 27 页）*
 
 ![标签式策略](images/Day1-精炼版/298-2.jpg)
 *[5:45:10](https://youtu.be/msyDvZUYtxA?t=20710) 标签式策略*
 
 ![外部引擎的一致执行](images/Day1-精炼版/298-3.jpg)
 *[5:46:22](https://youtu.be/msyDvZUYtxA?t=20782) 外部引擎的一致执行*
-
 
 ### 8.4 现场 Demo（三个引擎：Databricks、Snowflake、本地 Spark）
 1. **Catalog-Linked Database**：Databricks 里由 Unity Catalog 管理的 Iceberg 表（`customer_account`），在 Snowflake 里读取并写入。
@@ -396,21 +398,11 @@
 ![受限角色 2 行 vs 完整角色 6 行](images/Day1-精炼版/306-2.jpg)
 *[6:01:29](https://youtu.be/msyDvZUYtxA?t=21689) 受限角色 2 行 vs 完整角色 6 行*
 
+---
 
 ---
 
-## 9. 全天核心结论（一页版）
-
-1. **AI 要靠数据基础**：数据与上下文、治理、成本可见性，比选哪个模型更决定能否规模化。
-2. **语义统一**：Semantic View（指标怎么算）+ Business Ontology（业务含义）+ Cortex Sense（自动学习）三层配合，用同一定义喂给所有 agent。
-3. **开放与互操作**：Iceberg V3 + Horizon（Polaris）= 一份数据、多个引擎；新建表默认 Zero-Ops，已有数据先 Connect，一条 SQL 即可逐步迁移。
-4. **治理一次，到处生效**：自动分类 → 标签 → 基于标签的策略 → 外部引擎同样执行 → 统一审计。
-5. **交易与分析合一**：Hybrid Tables 面向高并发低延迟；要完整 Postgres 能力用 Snowflake Postgres。
-6. **构建方式变了**：CoCo / CoWork 用自然语言完成管道、仪表盘、Ontology、全栈应用，同时保持 Git、PR、dev→prod 等工程流程。
-
----
-
-## 10. 与你之前问题相关的官方资料（敏感数据分类）
+## 9. 相关官方资料（敏感数据分类）
 
 - 总览（含 AI mode 与限制）：https://docs.snowflake.com/en/user-guide/classify-intro
 - 原生类别列表：https://docs.snowflake.com/en/user-guide/classify-native
