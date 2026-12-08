@@ -18,47 +18,13 @@
 
 ---
 
-## 0. 全天日程速览
-
-| 官方时间 | 级别 | 环节（官方名称） | 字幕时间 | 讲者 |
-|---|---|---|---|---|
-| 10:00 | L100 | Opening Keynote: What's New. What's Next | 05:00–1:01:00 | Travis Murphy + Kathy Hsu |
-| 11:00 | L200 | 深入解析 Hybrid Tables | 1:05:00–1:45:00 | Somesh（Principal SE） |
-| 11:45 | L200 | 在统一受治理的数据副本上构建多引擎技术栈 | 1:48:00–2:38:00 | Priyanka（Data Superhero） |
-| 12:30 | L200 | 更低 TCO 的湖仓优化 | 2:40:00–3:19:00 | Irfan Likman（SE） |
-| 13:15 | L100 | Business Ontology 与 AI 上下文 | 3:20:00–4:01:00 | Noah |
-| 14:00 | L200 | 用 Snowflake App Runtime 构建全栈应用（含动手实验） | 4:04:00–5:04:00 | Alex（Perth） |
-| 15:00 | L300 | Truly Open, Interoperable Lakehouse | 5:05:00–6:07:00 | Veenu（Senior Architect） |
-
-> 官方时间取自官方议程（未标注时区，请以你所在时区为准）；各环节时长与字幕时间轴吻合。开场（00:00–05:00）不在官方议程里。
-
-| 字幕时间 | 环节 | 讲者 |
-|---|---|---|
-| 00:00–05:00 | 开场、活动说明（实时翻译、多语言 Q&A、出席证书） | Farhan Chaudhary |
-| 05:00–1:01:00 | Keynote：What's new / what's next | Travis Murphy + Kathy Hsu |
-| 1:05:00–1:45:00 | Hybrid Tables under the hood | Somesh（Principal SE） |
-| 1:48:00–2:38:00 | 在单一受治理数据副本上构建多引擎栈（Iceberg V3 + Horizon） | Priyanka（Data Superhero） |
-| 2:40:00–3:19:00 | 优化 Lakehouse、降低 TCO（Connect / Enhance / Zero-Ops） | Irfan Likman（SE） |
-| 3:20:00–4:01:00 | Horizon Context、Business Ontology、Cortex Sense | Noah |
-| 4:04:00–5:04:00 | 动手实验：用 Cortex Code 构建全栈应用 ChurnGuard | Alex（Perth） |
-| 5:05:00–6:07:00 | 开放、可互操作的 Lakehouse + Horizon 统一治理（含自动敏感数据分类） | Veenu（Senior Architect） |
-
 ---
 
-## 1. 开场与活动信息（00:00–05:00）
-
-- 本届首次提供 **Zoom 实时翻译字幕**，并有印尼、菲律宾、韩国等地专家用本地语言做 Q&A。
-- 3 天共 5 个 session，看完可获得**出席证书**；录像和资源包会在活动后发到邮箱。
-- 学习资源：Quickstarts、Snowflake University、Snowflake User Group。
-- 后续活动：Snowflake Ascent 培训、Data & AI Fast Track、1 月的虚拟动手工作坊、2 月 1–4 日的 Snowflake Discover。
-
----
-
-## 2. Keynote：What's new, what's next（05:00–1:01:00）
+## 1. Keynote：What's new, what's next（05:00–1:01:00）
 
 > 与官方摘要的差异：官方摘要写的是用 Cortex / Snowpark / Streamlit / Snowflake Intelligence 构建受治理的 AI 应用与智能体；字幕里 Travis 讲的产品重心是 **CoCo（Cortex Code）与 CoWork**，没有出现 "Snowflake Intelligence" 一词（⚠️ 可能是产品命名变化或 ASR 未转出，请对照视频确认）。治理 / 性能 / 成本三者兼顾，在字幕里对应"可信 AI、规模化、成本可控"三个主题。
 
-### 2.1 主旨：AI agent 不会自己把数据搞定
+### 1.1 主旨：AI agent 不会自己把数据搞定
 
 - 反对"部署 agent，数据自然就好了"的说法：agent 只能用它**能访问到**的数据，且需要**统一的业务语义**。
 - 模型不是 AI 规模化的唯一决定因素，水面下还有：数据与上下文、内置信任、一次治理、模型路由、系统集成、成本透明。
@@ -70,7 +36,7 @@
 - 数据点：9000+ 客户在使用 Snowflake AI；今年已发布 **450+ 个 GA 功能**。
 - 三个主题：**Trusted AI（可信）→ Scale Intelligence（规模化）→ Build Faster & Work Smarter（构建与协作）**。
 
-### 2.2 主题一：可信 AI
+### 1.2 主题一：可信 AI
 
 **Business Ontology（业务本体）**，Expedition 大会上发布，即将进入 Public Preview。
 
@@ -92,7 +58,7 @@
 ![两个 agent 答案 14 vs 22 的对比](images/Day1-精炼版/075-2.jpg)
 *[28:50](https://youtu.be/msyDvZUYtxA?t=1730) 两个 agent 答案 14 vs 22 的对比（未核实）*
 
-### 2.3 主题二：高效规模化（数据侧）
+### 1.3 主题二：高效规模化（数据侧）
 
 - **自主数据工程（Autonomous Data Engineering）**：用自然语言让 CoCo 设计、部署、修复管道。
 - **Pipeline Builder** Demo：
@@ -110,7 +76,7 @@
 ![YAML 定义](images/Day1-精炼版/087-2.jpg)
 *[43:11](https://youtu.be/msyDvZUYtxA?t=2591) YAML 定义*
 
-### 2.4 主题三：构建更快、协作更聪明
+### 1.4 主题三：构建更快、协作更聪明
 
 - **CoCo（Cortex Code）**面向构建者，**CoWork** 面向业务用户，二者共享能力：
   - Always-on agents（不用开着笔记本跑）
@@ -133,7 +99,7 @@
 
 ---
 
-## 3. Hybrid Tables Under the Hood（1:05:00–1:45:00）
+## 2. Hybrid Tables Under the Hood（1:05:00–1:45:00）
 
 **为什么做**：OLTP 与 OLAP 两套系统意味着两套安全治理、ETL 管道、数据延迟。Unistore / Hybrid Tables 把二者合在一处：减少 ETL、统一 RBAC 与脱敏、降低延迟。
 
@@ -179,9 +145,9 @@
 
 ---
 
-## 4. 在单一受治理副本上构建多引擎栈（1:48:00–2:38:00）
+## 3. 在单一受治理副本上构建多引擎栈（1:48:00–2:38:00）
 
-**讲者**：Priyanka（Snowflake Data Superhero，咨询公司 Principal Consultant）。**案例**：虚构的低成本航空 **Skyhop Air**。
+**案例**：虚构的低成本航空 **Skyhop Air**。
 
 **问题**
 - 同一份订票数据存在 **4 份副本**（Snowflake、湖上 Parquet、Spark 临时表、SFTP 导出），**4 套安全模型、3 个冲突的"载客率"定义**（87% vs 82%）。
@@ -228,7 +194,7 @@
 
 ---
 
-## 5. 优化 Lakehouse 与降低 TCO（2:40:00–3:19:00）
+## 4. 优化 Lakehouse 与降低 TCO（2:40:00–3:19:00）
 
 **为什么要互操作**：复制数据会带来成本（管道、存储、重复上下文使每次推理更贵）、治理（策略不随数据走）、语义碎片化（同一指标在不同平台含义不同）。
 
@@ -268,30 +234,30 @@
 
 ---
 
-## 6. Horizon Context、Business Ontology、Cortex Sense（3:20:00–4:01:00）
+## 5. Horizon Context、Business Ontology、Cortex Sense（3:20:00–4:01:00）
 
 **目标**：让 AI 给出可信答案，需要把分散在数据库、BI、代码、人脑里的上下文**收集 → 增强 → 供给**。
 
-### 6.1 Horizon Context
+### 5.1 Horizon Context
 - **Metadata Connectors**（Public Preview）：从 Postgres、SQL Server、Power BI、Tableau 等每天拉取 schema、依赖和使用情况，生成**端到端跨平台血缘**；没有连接器时可用 **OpenLineage** 兼容接口自行推送。
 - **Universal Search** 改版：含外部资产、**热度分**（例如"近 30 天被查询 99 次"）、认证状态、域标签。
 - **Semantic View Autopilot**：上传 Power BI / Tableau 报告，自动引导生成 Semantic View。
 - CoCo 现在会使用 Semantic View；CoWork 新增 **Agent Routing / Profiles**，把问题路由到合适的 agent。
 
-### 6.2 Business Ontology
+### 5.2 Business Ontology
 - 从"数据怎么存"转向"**业务概念是什么**及概念之间的关系"（客户→订单→产品→净收入）。
 - 在 Snowsight 里点 **Generate Ontology**，由 Cortex Code 引导生成；可上传现有词汇表、文档、标准本体文件；**可复用现有 Semantic View**。
 - 有**数据管家审批**流程。节点上有术语、描述、指向 Semantic View 中可信指标的链接。
 - **定位**：补充 Semantic View，不是图数据库、MDM 或形式化推理引擎的替代品。建议"AI 起草 + 业务专家补充"。
 
-### 6.3 Cortex Sense（新产品；官方议程摘要未提及，属于讲者在该 Session 中额外介绍的内容）
+### 5.3 Cortex Sense（新产品；官方议程摘要未提及，属于讲者在该 Session 中额外介绍的内容）
 - 托管运行时，对 Snowflake 账户内的信号建索引：Semantic View、血缘、查询模式、元数据，以及 wiki、SharePoint/Drive（经 MCP）等非结构化知识。
 - 学到的东西：指标和缩写含义（如 ACV、NRR）、粒度与可信过滤条件、表间连接键、业务玩法流程。
 - **分层逻辑**：先用 Horizon 里显式策划的内容（Semantic View、Ontology）；找不到再回落到 Cortex Sense。没有 Cortex Sense 且没有 Semantic View 时，agent 会直接说找不到。
 - **内部基准（困难问题）**：外部编码 agent + SQL MCP 准确率约 **24%**；CoCo/CoWork 无语义模型约 **50%**；加上 Cortex Sense 约 **83%**。单次 prompt 成本：外部 agent 约 1.76 美元，CoCo/CoWork 约 0.49 美元（⚠️ 字幕此处混杂了 0.9，需核对），加 Cortex Sense 会因上下文更多而略增。
 - 开箱即用：启用并选范围即可，无需为每个域手工建大量 Semantic View。
 
-### 6.4 选择指南（讲者总结）
+### 5.4 选择指南（讲者总结）
 - 想零策划起步 → **Cortex Sense**
 - 想建立跨域共享含义 → **Business Ontology**
 - 想让业务含义可被查询 → **Semantic View**（APJ 客户投入最多）
@@ -311,9 +277,9 @@
 
 ---
 
-## 7. 用 Snowflake App Runtime 构建全栈应用（动手实验，4:04:00–5:04:00）
+## 6. 用 Snowflake App Runtime 构建全栈应用（动手实验，4:04:00–5:04:00）
 
-**讲者**：Alex。官方 Session 的主题是 **Snowflake App Runtime**（字幕里对应 quickstart "Build full-stack apps with Snowflake Runtime"）：在本地用 CoCo 构建数据层、中间层、前端，并叠加 AI，流程是 describe → build → deploy → iterate。
+本场官方 Session 的主题是 **Snowflake App Runtime**（字幕里对应 quickstart "Build full-stack apps with Snowflake Runtime"）：在本地用 CoCo 构建数据层、中间层、前端，并叠加 AI，流程是 describe → build → deploy → iterate。
 
 **官方列出的三类场景，与实验内容对应**
 - 数据探索 → 步骤 2 的 ChurnGuard 仪表盘；
@@ -342,23 +308,23 @@
 
 ---
 
-## 8. 开放、可互操作的 Lakehouse 与统一治理（5:05:00–6:07:00）
+## 7. 开放、可互操作的 Lakehouse 与统一治理（5:05:00–6:07:00）
 
-**讲者**：Veenu（Senior Architect，约 15 年数据经验）。其中包括"Automatic Sensitive Data Classification"（自动敏感数据分类）那一页。
+其中一页讲的是 "Automatic Sensitive Data Classification"（自动敏感数据分类）。
 
-### 8.1 为什么要开放 Lakehouse
+### 7.1 为什么要开放 Lakehouse
 - 数据湖便宜但容易变沼泽；数据仓库可靠但封闭 → Lakehouse 兼得。
 - 客户五大痛点：**锁定**、**多副本孤岛**（AI 会得到不同答案）、**多云多模型复杂度**、**算力错配**（agent 可能发出上百查询，批处理引擎吃不消，成本飙升）、**数据基础不一致**（问题不在 AI 也不在数据，而在基础设施未整合）。
 - 三条原则：**就地访问数据**、**通用治理层（一个"大脑"）**、**一次性捕获业务语境**。
 
-### 8.2 Snowflake 的做法
+### 7.2 Snowflake 的做法
 - 存储用 Iceberg，目录用 Apache Polaris / Horizon，语义层参与开放标准；"**Easy、Connected、Trusted**"。
 - 数据与 AI 旅程三阶段：
   - **Connect / Collect**："能连就连，必须搬才搬"。零拷贝集成、Marketplace、**目录联邦（Catalog-Linked Database，两侧改动互相可见）**，直读 Delta / Parquet；需要落地时用 PG Lake、Openflow、Data Streams、Snowpipe Streaming。
   - **Create**：Dynamic Table、dbt Projects、DCM Projects 等声明式，或 SQL / Python / Java / Scala / Spark / Streams / Tasks 等命令式；另提 **WAP（Write-Audit-Publish，"数据的 pull request"）** 和 **Autonomous Pipeline Repair**（AI 发现故障、提出修复、人工批准）。
   - **Consume**：CoWork、Tableau / Power BI、Streamlit、Cortex Agent；**Adaptive Compute**（无需选 warehouse，按价格性能目标自动调整；讲者给出吞吐约比 Gen1 高 2.2 倍、比 Gen2 高 1.8 倍，DML 密集负载约 3.x 倍 / 1.5 倍）；还有预算与异常成本监控。
 
-### 8.3 Horizon Catalog 三大支柱：**Discover → Protect → Trust**
+### 7.3 Horizon Catalog 三大支柱：**Discover → Protect → Trust**
 
 **Discover：自动敏感数据分类**
 - 150+ 开箱即用分类器，覆盖 PII 与 PCI；可自建分类器。
@@ -384,7 +350,7 @@
 ![外部引擎的一致执行](images/Day1-精炼版/298-3.jpg)
 *[5:46:22](https://youtu.be/msyDvZUYtxA?t=20782) 外部引擎的一致执行*
 
-### 8.4 现场 Demo（三个引擎：Databricks、Snowflake、本地 Spark）
+### 7.4 现场 Demo（三个引擎：Databricks、Snowflake、本地 Spark）
 1. **Catalog-Linked Database**：Databricks 里由 Unity Catalog 管理的 Iceberg 表（`customer_account`），在 Snowflake 里读取并写入。
 2. **Snowflake 托管 Iceberg 表**（`sensor_readings`）：授予权限、生成 PAT token，本地 Spark 读到 3 行，并成功写入。
 3. **细粒度访问控制**：建 `full_access` 与 `restricted` 两个角色并配置脱敏/行策略。用 Scan Planning API 和 Spark Connector 两种方式，受限角色只看到 **2 行**，完整权限角色看到全部 **6 行**，结果一致。
@@ -402,7 +368,7 @@
 
 ---
 
-## 9. 相关官方资料（敏感数据分类）
+## 8. 相关官方资料（敏感数据分类）
 
 - 总览（含 AI mode 与限制）：https://docs.snowflake.com/en/user-guide/classify-intro
 - 原生类别列表：https://docs.snowflake.com/en/user-guide/classify-native
@@ -418,15 +384,15 @@
 
 | 官方 Session | 字幕是否覆盖 | 说明 |
 |---|---|---|
-| Opening Keynote | ✅ | 内容一致；产品名侧重点略有差异（见 2 节开头的说明） |
-| Hybrid Tables | ✅ | 一致；"10 倍"的口径见第 3 节备注 |
+| Opening Keynote | ✅ | 内容一致；产品名侧重点略有差异（见第 1 节开头的说明） |
+| Hybrid Tables | ✅ | 一致；"10 倍"的口径见第 2 节备注 |
 | 多引擎技术栈 | ✅ | Iceberg v3、Snowflake 托管存储、Horizon 跨引擎行列级控制、开放数据共享均有讲到 |
 | 更低 TCO 的湖仓优化 | ✅ | 目录 / 存储 / compaction / 安全托管、Connect→Zero-Ops、IRC 开放，均一致 |
 | Business Ontology 与 AI 上下文 | ✅ 且更多 | 官方摘要里的术语表与图谱、链接语义视图、Cortex Code 创建/导入均有演示；字幕还额外讲了 Horizon Context 与 Cortex Sense |
-| App Runtime 全栈应用 | ✅（已按官方名称修正） | 我之前把它当成泛泛的"动手实验"，现已改为按官方主题整理 |
+| App Runtime 全栈应用 | ✅ | 字幕对应 quickstart "Build full-stack apps with Snowflake Runtime"，已按官方主题名称整理 |
 | Truly Open, Interoperable Lakehouse | ✅ | Horizon + Polaris、IRC 跨引擎读写、Spark 上的行列级策略均有 demo；**Trino** 上的策略执行在字幕中只在口头提到，demo 用的是 Spark |
 
-另外，官方议程里没有的部分：开场说明（活动安排、实时翻译、证书）和各环节后的 Q&A，这些在 md 里是字幕独有的补充。
+另外，各环节后的 Q&A 是官方议程里没有的，属于字幕独有的补充。
 
 ---
 
