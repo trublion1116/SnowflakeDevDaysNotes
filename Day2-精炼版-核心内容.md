@@ -265,7 +265,7 @@
 - **技术方案**:Cortex Sense 是业务文档、Confluence 页面、查询历史、仪表盘、转换逻辑、现有 semantic view 与 ontology 的汇总库,会学习并向 Business Ontology 提出草稿〔1:54:08–1:54:45〕。
     - **回答流程**:先查 Business Ontology 是否有这个术语;有则走 Semantic View 生成 SQL 并在 warehouse 执行;没有则走 Cortex Sense 的索引取得线索再作答〔1:55:09–1:55:49〕。
     - 好处:能答临时问题、能把语义扩展到海量数据;Cortex Sense 是单一索引、没有子 agent,所以更快〔1:55:52–1:56:46〕。
-- **状态(讲者口径)**:这些功能"just getting public preview today",正在推送,"by January mid, it will be fully public preview available to all the customers"〔1:53:41–1:53:48〕。⚠️ 与 Session 1 讲者说的私有预览不一致,见文末核对。
+- **状态(讲者口径)**:这些功能"just getting public preview today",正在推送,"by January mid, it will be fully public preview available to all the customers"〔1:53:41–1:53:48〕。⚠️ 与 Session 1 讲者说的私有预览不一致。
 
 ### 3.3 Cortex Search 与 chunk
 
@@ -585,18 +585,4 @@
 |external volume / catalog integration|让 Snowflake 访问对象存储 / 外部 catalog 的两类对象|
 |Feature Store / Feature View|特征的统一管理 / 带刷新与版本的特征视图|
 |Model Registry / alias|模型版本管理 / 用于晋级(如 production)的标签|
-
----
-
-## 附:需要核对的存疑点
-
-|项目|说明|
-|---|---|
-|Business Ontology / Cortex Sense 状态|讲者口径不一:Session 1 说私有预览(〔0:40:56〕);Session 3 说当天公测、1 月中旬面向全部客户(〔1:53:41–1:53:48〕);主持人说当天公测但本区域约 1 月可用(〔3:56:51–3:57:21〕)。以官方文档为准|
-|议程与转写不符|"OSI"全称(转写为 Open Semantic **Interchange**);"Snowflake CLI 部署"(转写为 DCM);"十亿级索引";Session 5 的 catalog-linked database 与托管 MCP;Session 7 的 online feature store|
-|chunk 口径|Session 2 约 512 tokens(〔1:14:14〕),Session 3 约 500 字符(〔1:58:04〕)|
-|非结构化数据占比|转写为 9%(〔1:06:52〕),Session 3 讲者说 90%,应为识别误差|
-|人名|Session 5、6、7 讲者姓名在转写里多种拼写,文中从略或取常见写法|
-|其他数字|部分数字(如欺诈率、错误码)转写不清,文中已标 ⚠️|
-|转写中断|Session 7 大约 5:28 处中断,后半段需看录像|
 
