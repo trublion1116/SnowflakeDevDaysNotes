@@ -44,11 +44,11 @@ Travis Murphy 主讲 what's new and what's next，先说明产品发布节奏（
 - [12:42](https://youtu.be/msyDvZUYtxA?t=762) Compute Engine 不止做 BI，还覆盖 SQL 查询、事务型查找、GPU 访问等。
 - [13:12](https://youtu.be/msyDvZUYtxA?t=792) context 与 governance 贯穿所有能力之上，Snowflake trusted boundary 保护组织最有价值的资产。
 
-![The biggest myth in enterprise AI](images/Day1-流水稿/f019.jpg)
+![The biggest myth in enterprise AI](images/Day1/f019.jpg)
 
 画面 [07:52](https://youtu.be/msyDvZUYtxA?t=472)：The biggest myth in enterprise AI
 
-![Models Alone are not an AI Strategy](images/Day1-流水稿/f022.jpg)
+![Models Alone are not an AI Strategy](images/Day1/f022.jpg)
 
 画面 [08:42](https://youtu.be/msyDvZUYtxA?t=522)：Models Alone are not an AI Strategy
 
@@ -64,11 +64,11 @@ Travis Murphy 主讲 what's new and what's next，先说明产品发布节奏（
 - [18:45](https://youtu.be/msyDvZUYtxA?t=1125) AI 规模化部署必须满足合规与监管，合规团队问“那个 agent 做了什么”时必须能快速拿到答案。
 - [19:21](https://youtu.be/msyDvZUYtxA?t=1161) 随着采用增长，必须有成本控制让 AI 支出可预测，很多组织已因失控成本吃过亏。
 
-![Govern AI from Data to Action on One Platform](images/Day1-流水稿/f024.jpg)
+![Govern AI from Data to Action on One Platform](images/Day1/f024.jpg)
 
 画面 [12:06](https://youtu.be/msyDvZUYtxA?t=726)：Govern AI from Data to Action on One Platform
 
-![Trusted AI Actions and Outputs](images/Day1-流水稿/f042.jpg)
+![Trusted AI Actions and Outputs](images/Day1/f042.jpg)
 
 画面 [18:20](https://youtu.be/msyDvZUYtxA?t=1100)：Trusted AI Actions and Outputs
 
@@ -79,7 +79,7 @@ Travis Murphy 主讲 what's new and what's next，先说明产品发布节奏（
 - [21:19](https://youtu.be/msyDvZUYtxA?t=1279) Cortex AI Gateway 提供 cost control 和完整 observability 等能力，后续议程会详细展开。
 - [23:23](https://youtu.be/msyDvZUYtxA?t=1403) Business Ontology 位于 Snowflake catalog 能力体系中（与 Semantic Views 同列），即将进入 public preview，用于在业务不同领域间建立共享含义。
 
-![How context layers work together for Trusted](images/Day1-流水稿/f052.jpg)
+![How context layers work together for Trusted](images/Day1/f052.jpg)
 
 画面 [23:06](https://youtu.be/msyDvZUYtxA?t=1386)：How context layers work together for Trusted
 
@@ -95,11 +95,11 @@ Travis Murphy 主讲 what's new and what's next，先说明产品发布节奏（
 - [59:25](https://youtu.be/msyDvZUYtxA?t=3565) Kathy 回答：与其在多个 agent 上重复写同样的指令，不如在 Business Ontology 中一处定义。
 - [59:40](https://youtu.be/msyDvZUYtxA?t=3580) Travis 补充：大型组织的参考术语体系极其复杂，纯文本 prompt 无法保证准确性和一致性，这正是 Business Ontology 存在的原因。
 
-![Creating Revenue Pulse Busines...](images/Day1-流水稿/f059.jpg)
+![Creating Revenue Pulse Busines...](images/Day1/f059.jpg)
 
 画面 [27:04](https://youtu.be/msyDvZUYtxA?t=1624)：Creating Revenue Pulse Busines...
 
-![Business Ontology](images/Day1-流水稿/f062.jpg)
+![Business Ontology](images/Day1/f062.jpg)
 
 画面 [27:50](https://youtu.be/msyDvZUYtxA?t=1670)：Business Ontology
 
@@ -125,23 +125,23 @@ Travis Murphy 主讲 what's new and what's next，先说明产品发布节奏（
 - [42:39](https://youtu.be/msyDvZUYtxA?t=2559) 画布上一切以 YAML 定义保存，可放 Git、通过 pull request 审查、从 dev 提升到 prod。
 - [43:22](https://youtu.be/msyDvZUYtxA?t=2602) Travis 总结：借 CoCo 快速推进并结合领域知识直接迭代，兼容现有变更管理流程。
 
-![At-Risk Accounts in EMEA](images/Day1-流水稿/f067.jpg)
+![At-Risk Accounts in EMEA](images/Day1/f067.jpg)
 
 画面 [28:50](https://youtu.be/msyDvZUYtxA?t=1730)：At-Risk Accounts in EMEA
 
-![Scale Intelligence Efficiently](images/Day1-流水稿/f072.jpg)
+![Scale Intelligence Efficiently](images/Day1/f072.jpg)
 
 画面 [31:52](https://youtu.be/msyDvZUYtxA?t=1912)：Scale Intelligence Efficiently
 
-![Autonomous Data Engineering](images/Day1-流水稿/f083.jpg)
+![Autonomous Data Engineering](images/Day1/f083.jpg)
 
 画面 [35:20](https://youtu.be/msyDvZUYtxA?t=2120)：Autonomous Data Engineering
 
-![SQL.sql](images/Day1-流水稿/f087.jpg)
+![SQL.sql](images/Day1/f087.jpg)
 
 画面 [35:54](https://youtu.be/msyDvZUYtxA?t=2154)：SQL.sql
 
-![Pipeline Builder: revenue_pulse_pipeline](images/Day1-流水稿/f097.jpg)
+![Pipeline Builder: revenue_pulse_pipeline](images/Day1/f097.jpg)
 
 画面 [39:06](https://youtu.be/msyDvZUYtxA?t=2346)：Pipeline Builder: revenue_pulse_pipeline
 
@@ -169,19 +169,19 @@ Travis Murphy 主讲 what's new and what's next，先说明产品发布节奏（
 - [57:08](https://youtu.be/msyDvZUYtxA?t=3428) Dev Days 旨在深入核心能力，未覆盖的内容可联系 Snowflake 团队在自己账户上演示。
 - [1:02:44](https://youtu.be/msyDvZUYtxA?t=3764) 活动包含 live demos、hands-on labs 和 live Q&A，共五个单独 session [?]。
 
-![SQL.sql](images/Day1-流水稿/f094.jpg)
+![SQL.sql](images/Day1/f094.jpg)
 
 画面 [38:06](https://youtu.be/msyDvZUYtxA?t=2286)：SQL.sql
 
-![Detect unusual revenue swings](images/Day1-流水稿/f100.jpg)
+![Detect unusual revenue swings](images/Day1/f100.jpg)
 
 画面 [41:02](https://youtu.be/msyDvZUYtxA?t=2462)：Detect unusual revenue swings
 
-![Pipeline Builder: revenue_pulse_pipeline](images/Day1-流水稿/f101.jpg)
+![Pipeline Builder: revenue_pulse_pipeline](images/Day1/f101.jpg)
 
 画面 [41:30](https://youtu.be/msyDvZUYtxA?t=2490)：Pipeline Builder: revenue_pulse_pipeline
 
-![What did Snowflake announce at Expedition 2026?](images/Day1-流水稿/f139.jpg)
+![What did Snowflake announce at Expedition 2026?](images/Day1/f139.jpg)
 
 画面 [57:02](https://youtu.be/msyDvZUYtxA?t=3422)：What did Snowflake announce at Expedition 2026?
 
@@ -200,7 +200,7 @@ Somesh [?] 主讲 Hybrid Tables under the hood，解释 Snowflake 为何要构�
 - [1:06:43](https://youtu.be/msyDvZUYtxA?t=4003) 事务数据做分析需建复杂 ETL 管道再复制一份数据，反过来把分析数据通过 API 提供也要建管道，带来成本、延迟和工程量。
 - [1:08:24](https://youtu.be/msyDvZUYtxA?t=4104) 分析存储常落后于操作存储（多数公司每天拷贝一次），会延误业务功能和数据决策。
 
-![DAY 1 - Modernize Your Data Estate](images/Day1-流水稿/f158.jpg)
+![DAY 1 - Modernize Your Data Estate](images/Day1/f158.jpg)
 
 画面 [1:04:26](https://youtu.be/msyDvZUYtxA?t=3866)：DAY 1 - Modernize Your Data Estate
 
@@ -225,11 +225,11 @@ Somesh [?] 主讲 Hybrid Tables under the hood，解释 Snowflake 为何要构�
 - [1:15:02](https://youtu.be/msyDvZUYtxA?t=4502) 读取对比：OLTP 是小查询（按 customer ID 加 where 条件快速返回）；OLAP 是大分析，BI 仪表盘或 agent 等几秒返回是可接受的。
 - [1:16:01](https://youtu.be/msyDvZUYtxA?t=4561) 用户只需记住 hybrid 关键字，背后是 Snowflake 团队 2-3 年的研发工作。
 
-![Unistore](images/Day1-流水稿/f165.jpg)
+![Unistore](images/Day1/f165.jpg)
 
 画面 [1:07:18](https://youtu.be/msyDvZUYtxA?t=4038)：Unistore
 
-![Introducing Hybrid Tables](images/Day1-流水稿/f166.jpg)
+![Introducing Hybrid Tables](images/Day1/f166.jpg)
 
 画面 [1:08:56](https://youtu.be/msyDvZUYtxA?t=4136)：Introducing Hybrid Tables
 
@@ -247,11 +247,11 @@ Somesh [?] 主讲 Hybrid Tables under the hood，解释 Snowflake 为何要构�
 - [1:19:52](https://youtu.be/msyDvZUYtxA?t=4792) Snowflake 还让 FoundationDB 与 Blob storage 无缝协作：向 hybrid 表写数据时，后台异步把数据复制到 Blob storage 副本。
 - [1:20:08](https://youtu.be/msyDvZUYtxA?t=4808) Blob 副本使 hybrid 表可以快速进行高容量扫描和高容量写入，而无需同时锁住所有行。
 
-![Introducing Hybrid Tables](images/Day1-流水稿/f167.jpg)
+![Introducing Hybrid Tables](images/Day1/f167.jpg)
 
 画面 [1:12:58](https://youtu.be/msyDvZUYtxA?t=4378)：Introducing Hybrid Tables
 
-![Hybrid Tables — Under The Hood](images/Day1-流水稿/f170.jpg)
+![Hybrid Tables — Under The Hood](images/Day1/f170.jpg)
 
 画面 [1:25:36](https://youtu.be/msyDvZUYtxA?t=5136)：Hybrid Tables — Under The Hood
 
@@ -280,7 +280,7 @@ Somesh [?] 主讲 Hybrid Tables under the hood，解释 Snowflake 为何要构�
 - [1:30:44](https://youtu.be/msyDvZUYtxA?t=5444) 总结选型建议：先梳理清楚工作负载需求（查询量、并发、延迟），小操作、高并发、低延迟选 Hybrid Tables，大批量写入、仪表盘或 semantic view 场景选 OLAP（标准表）。
 - [1:31:35](https://youtu.be/msyDvZUYtxA?t=5495) 用户只需创建 Hybrid Tables，存储机制、offload scanning、DML、Stable Path 等全部由 Snowflake 自动管理。
 
-![Hybrid Tables — Under The Hood](images/Day1-流水稿/f172.jpg)
+![Hybrid Tables — Under The Hood](images/Day1/f172.jpg)
 
 画面 [1:28:08](https://youtu.be/msyDvZUYtxA?t=5288)：Hybrid Tables — Under The Hood
 
@@ -306,7 +306,7 @@ Somesh [?] 主讲 Hybrid Tables under the hood，解释 Snowflake 为何要构�
 - [1:43:01](https://youtu.be/msyDvZUYtxA?t=6181) 读写路由规则：当查询基数估计很大（如约 1 亿行）时，编译器会自动从 Blob Storage 提供数据；大规模 DML/写操作则从 Blob Storage 写向 FDB。
 - [1:47:26](https://youtu.be/msyDvZUYtxA?t=6446) 参加三天内任意一场（共五场）session 即可获得 attendance certificate，下周发到邮箱，未收到可联系主办方。
 
-![Build a Multi-Engine Stack on a Single Governed Data Copy](images/Day1-流水稿/f186.jpg)
+![Build a Multi-Engine Stack on a Single Governed Data Copy](images/Day1/f186.jpg)
 
 画面 [1:48:24](https://youtu.be/msyDvZUYtxA?t=6504)：Build a Multi-Engine Stack on a Single Governed Data Copy
 
@@ -334,7 +334,7 @@ Data Superhero Priyanka 主讲如何在单一受治理的数据副本上构建�
 - [1:57:04](https://youtu.be/msyDvZUYtxA?t=7024) 四份数据副本：Snowflake 副本（有 masking/RLS，Power BI 算出 87%）；lake 副本（仅 bucket 级 IAM 保护）；Arjun 的 Spark scratch 副本（未脱敏泄漏，算出 82%）；SFTP 每晚导出给合作伙伴（24 小时后就过期）。
 - [1:58:09](https://youtu.be/msyDvZUYtxA?t=7089) 后果：要维护 4 条独立 pipeline、4 份存储、4 套安全模型、一个指标的 3 种冲突定义，这就是 multi-engine mess。
 
-![Monday, 8:30am at SkyHop Air →](images/Day1-流水稿/f190.jpg)
+![Monday, 8:30am at SkyHop Air →](images/Day1/f190.jpg)
 
 画面 [1:51:58](https://youtu.be/msyDvZUYtxA?t=6718)：Monday, 8:30am at SkyHop Air →
 
@@ -356,7 +356,7 @@ Data Superhero Priyanka 主讲如何在单一受治理的数据副本上构建�
 - [2:05:45](https://youtu.be/msyDvZUYtxA?t=7545) 三大核心成果：完整上下文只捕获一次让 AI 成功；通用治理跨所有引擎持久生效；就地访问数据消除重复存储和 pipeline 成本。
 - [2:06:34](https://youtu.be/msyDvZUYtxA?t=7594) 四个构建块：Snowflake Storage for Apache Iceberg；Horizon Catalog 带来的通用治理；扩展互操作用例（Iceberg V3 支持半结构化、geo-spatial、CDC）；向任意工具（Flink、Spark 等）开放共享。
 
-![Interoperability Without Compromise](images/Day1-流水稿/f191.jpg)
+![Interoperability Without Compromise](images/Day1/f191.jpg)
 
 画面 [2:04:36](https://youtu.be/msyDvZUYtxA?t=7476)：Interoperability Without Compromise
 
@@ -376,7 +376,7 @@ Data Superhero Priyanka 主讲如何在单一受治理的数据副本上构建�
 - [2:13:37](https://youtu.be/msyDvZUYtxA?t=8017) Snowflake 托管 Iceberg 的 TCO 约 $23.3 每 TB 每月，不同地区略有差异，基本无运维开销。
 - [2:14:39](https://youtu.be/msyDvZUYtxA?t=8079) V3 还带来纳秒级时间戳、column-level default values 等特性；启用只需在建表时声明 Iceberg version 3，零重构。
 
-![We will make it real](images/Day1-流水稿/f192.jpg)
+![We will make it real](images/Day1/f192.jpg)
 
 画面 [2:06:14](https://youtu.be/msyDvZUYtxA?t=7574)：We will make it real
 
@@ -411,11 +411,11 @@ Data Superhero Priyanka 主讲如何在单一受治理的数据副本上构建�
 - [2:31:25](https://youtu.be/msyDvZUYtxA?t=9085) 语义层同样遵循该流程：定义 semantic view 时无需另写查询，语义表中还包含额外的表以支撑完整的航班等维度信息。
 - [2:31:55](https://youtu.be/msyDvZUYtxA?t=9115) load factor 定义在 semantic view 中只定义一次，BI 和 AI assistant 直接查询，结果始终保持一致。
 
-![Expanded Offering with Open Data Sharing](images/Day1-流水稿/f193.jpg)
+![Expanded Offering with Open Data Sharing](images/Day1/f193.jpg)
 
 画面 [2:20:12](https://youtu.be/msyDvZUYtxA?t=8412)：Expanded Offering with Open Data Sharing
 
-![skyhop_demo](images/Day1-流水稿/f196.jpg)
+![skyhop_demo](images/Day1/f196.jpg)
 
 画面 [2:29:28](https://youtu.be/msyDvZUYtxA?t=8968)：skyhop_demo
 
@@ -431,7 +431,7 @@ Data Superhero Priyanka 主讲如何在单一受治理的数据副本上构建�
 - [2:36:33](https://youtu.be/msyDvZUYtxA?t=9393) Catalog 是控制平面：Horizon 决定跨 Snowflake 和所有外部引擎谁能看到什么、访问什么；策略可由产品负责人团队定义，但定义必须在一处。
 - [2:37:01](https://youtu.be/msyDvZUYtxA?t=9421) 口号式总结：govern once，然后 trust your AI——有了统一的规则和定义，AI 读到的就是与其他人相同的受治理事实。
 
-![Final takeaways: one copy, many engines](images/Day1-流水稿/f199.jpg)
+![Final takeaways: one copy, many engines](images/Day1/f199.jpg)
 
 画面 [2:37:54](https://youtu.be/msyDvZUYtxA?t=9474)：Final takeaways: one copy, many engines
 
@@ -453,7 +453,7 @@ Snowflake 解决方案工程师 Irfan Likman 讲解如何用 Snowflake 优化 La
 - [2:42:43](https://youtu.be/msyDvZUYtxA?t=9763) 问题三语义碎片化：如 churn rate 在不同平台定义不同，AI 只能给出低保真度回答。
 - [2:43:14](https://youtu.be/msyDvZUYtxA?t=9794) 理想图景：单一受治理数据副本，任何引擎可读写，access 与 semantic context 随数据流动，不锁定单一厂商。
 
-![Final takeaways: one copy, many engines](images/Day1-流水稿/f199.jpg)
+![Final takeaways: one copy, many engines](images/Day1/f199.jpg)
 
 画面 [2:37:54](https://youtu.be/msyDvZUYtxA?t=9474)：Final takeaways: one copy, many engines
 
@@ -473,11 +473,11 @@ Snowflake 解决方案工程师 Irfan Likman 讲解如何用 Snowflake 优化 La
 - [2:49:18](https://youtu.be/msyDvZUYtxA?t=10158) 从零建外部 Iceberg 表需 30 多个步骤；Snowflake 答案是一条命令建表。
 - [2:49:38](https://youtu.be/msyDvZUYtxA?t=10178) Snowflake Storage for Apache Iceberg：集成弹性、私有连接、原生 fail-safe，经 Horizon Catalog 保持完全互操作。
 
-![Interoperability Without Compromise](images/Day1-流水稿/f205.jpg)
+![Interoperability Without Compromise](images/Day1/f205.jpg)
 
 画面 [2:45:14](https://youtu.be/msyDvZUYtxA?t=9914)：Interoperability Without Compromise
 
-![Access All Your Data In-Place](images/Day1-流水稿/f207.jpg)
+![Access All Your Data In-Place](images/Day1/f207.jpg)
 
 画面 [2:48:02](https://youtu.be/msyDvZUYtxA?t=10082)：Access All Your Data In-Place
 
@@ -504,15 +504,15 @@ Snowflake 解决方案工程师 Irfan Likman 讲解如何用 Snowflake 优化 La
 - [3:01:00](https://youtu.be/msyDvZUYtxA?t=10860) 用自然语言对 Glue、Unity 中的数据集提问；数据留在原 bucket，无任何移动。
 - [3:01:56](https://youtu.be/msyDvZUYtxA?t=10916) 核心信息：federate 到任意 catalog，直接与它对话，无需数据移动。
 
-![Snowflake Storage for Apache Iceberg™](images/Day1-流水稿/f209.jpg)
+![Snowflake Storage for Apache Iceberg™](images/Day1/f209.jpg)
 
 画面 [2:49:32](https://youtu.be/msyDvZUYtxA?t=10172)：Snowflake Storage for Apache Iceberg™
 
-![Always Open.](images/Day1-流水稿/f211.jpg)
+![Always Open.](images/Day1/f211.jpg)
 
 画面 [2:50:38](https://youtu.be/msyDvZUYtxA?t=10238)：Always Open. Progressively Simpler.
 
-![Snowflake Managed Iceberg on Customer Storage](images/Day1-流水稿/f212.jpg)
+![Snowflake Managed Iceberg on Customer Storage](images/Day1/f212.jpg)
 
 画面 [2:54:06](https://youtu.be/msyDvZUYtxA?t=10446)：Snowflake Managed Iceberg on Customer Storage
 
@@ -533,7 +533,7 @@ Snowflake 解决方案工程师 Irfan Likman 讲解如何用 Snowflake 优化 La
 - [3:08:46](https://youtu.be/msyDvZUYtxA?t=11326) 三种模式都是 Iceberg，完全可移植、开放、无锁定，是光谱而非锁定阶梯；今天 Connect、下月 Zero Ops 只需一条 SQL。
 - [3:09:02](https://youtu.be/msyDvZUYtxA?t=11342) Snowflake 的职责是在每一步降低运维负担，按用户的时间线给出更低开销路径。
 
-![MIGRATION PATHS & TCO](images/Day1-流水稿/f213.jpg)
+![MIGRATION PATHS & TCO](images/Day1/f213.jpg)
 
 画面 [3:03:18](https://youtu.be/msyDvZUYtxA?t=10998)：MIGRATION PATHS & TCO
 
@@ -549,15 +549,15 @@ Snowflake 解决方案工程师 Irfan Likman 讲解如何用 Snowflake 优化 La
 - [3:13:53](https://youtu.be/msyDvZUYtxA?t=11633) 反向验证：从 Databricks 向 Horizon Catalog 的表写入成功后再查询确认。
 - [3:14:21](https://youtu.be/msyDvZUYtxA?t=11661) 全程约五分钟建好 Managed Iceberg Tables 并通过 Horizon Catalog 分发，无需管理任何基础设施。
 
-![Demo: Zero-ops sneak peek!](images/Day1-流水稿/f216.jpg)
+![Demo: Zero-ops sneak peek!](images/Day1/f216.jpg)
 
 画面 [3:11:50](https://youtu.be/msyDvZUYtxA?t=11510)：Demo: Zero-ops sneak peek!
 
-![Summit 2026 demo.sql](images/Day1-流水稿/f217.jpg)
+![Summit 2026 demo.sql](images/Day1/f217.jpg)
 
 画面 [3:12:24](https://youtu.be/msyDvZUYtxA?t=11544)：Summit 2026 demo.sql
 
-![Demo: Zero-ops sneak peek!](images/Day1-流水稿/f218.jpg)
+![Demo: Zero-ops sneak peek!](images/Day1/f218.jpg)
 
 画面 [3:14:22](https://youtu.be/msyDvZUYtxA?t=11662)：Demo: Zero-ops sneak peek!
 
@@ -576,7 +576,7 @@ Snowflake 的 Noah（加入约两年半）接棒讲解 Horizon Context、Ontolog
 - [3:22:24](https://youtu.be/msyDvZUYtxA?t=12144) Horizon Catalog 是一个总括性概念，包含 Universal Search、RBAC、lineage、data quality 等能力，较新的还有 semantic views，并支持外部元数据与外部 agent/compute（呼应 Irfan 的演示）。
 - [3:23:23](https://youtu.be/msyDvZUYtxA?t=12203) Horizon Context 三个阶段：collection（从 Power BI、Tableau、Salesforce、Workday、SAP、数据库及 Snowflake 自身的表/列描述收集）、enrichment（lineage、表热度、semantic views、business ontology）、消费（Snowflake CoCo [?]、AI assistants、Cortex Agents、BI 工具）。
 
-![AI struggles with enterprise context](images/Day1-流水稿/f228.jpg)
+![AI struggles with enterprise context](images/Day1/f228.jpg)
 
 画面 [3:21:38](https://youtu.be/msyDvZUYtxA?t=12098)：AI struggles with enterprise context
 
@@ -594,11 +594,11 @@ Snowflake 的 Noah（加入约两年半）接棒讲解 Horizon Context、Ontolog
 - [3:29:46](https://youtu.be/msyDvZUYtxA?t=12586) Cortex Code 现在会使用已创建的 semantic views 以保证数字正确。
 - [3:30:04](https://youtu.be/msyDvZUYtxA?t=12604) Snowflake CoWork 本就绑定 semantic view 和 Cortex Search，新增 Agent Routing（co-work profiles）能力，可将问题路由到正确的 agent。
 
-![Collect: leverage built-in connectors to ingest metadata & logs](images/Day1-流水稿/f235.jpg)
+![Collect: leverage built-in connectors to ingest metadata & logs](images/Day1/f235.jpg)
 
 画面 [3:26:10](https://youtu.be/msyDvZUYtxA?t=12370)：Collect: leverage built-in connectors to ingest metadata & logs
 
-![End-to-end Lineage](images/Day1-流水稿/f240.jpg)
+![End-to-end Lineage](images/Day1/f240.jpg)
 
 画面 [3:29:12](https://youtu.be/msyDvZUYtxA?t=12552)：End-to-end Lineage
 
@@ -619,27 +619,27 @@ Snowflake 的 Noah（加入约两年半）接棒讲解 Horizon Context、Ontolog
 - [3:38:21](https://youtu.be/msyDvZUYtxA?t=13101) 支持 steward review and approval，由业务人员审核批准以确保 ontology 正确；同时为 analytics 和 AI 提供上下文，兼具业务 glossary 和 AI 问答支撑两种用途。
 - [3:38:50](https://youtu.be/msyDvZUYtxA?t=13130) 重要边界：Business Ontology 不是图数据库、MDM（Master Data Management）或正式 ontology inference engine 的替代品，也不替代 Semantic Views 或查询引擎，其作用是增强现有数据资产。
 
-![Enrich: cross-platform lineage, popularity, and semantic model understanding](images/Day1-流水稿/f237.jpg)
+![Enrich: cross-platform lineage, popularity, and semantic model understanding](images/Day1/f237.jpg)
 
 画面 [3:28:04](https://youtu.be/msyDvZUYtxA?t=12484)：Enrich: cross-platform lineage, popularity, and semantic model understanding
 
-![From how data is stored to what it means](images/Day1-流水稿/f244.jpg)
+![From how data is stored to what it means](images/Day1/f244.jpg)
 
 画面 [3:31:34](https://youtu.be/msyDvZUYtxA?t=12694)：From how data is stored to what it means
 
-![As AI moves from answers to actions, business rules must be explicit](images/Day1-流水稿/f246.jpg)
+![As AI moves from answers to actions, business rules must be explicit](images/Day1/f246.jpg)
 
 画面 [3:31:50](https://youtu.be/msyDvZUYtxA?t=12710)：As AI moves from answers to actions, business rules must be explicit
 
-![Business Ontology provides shared business meaning across agents and data models](images/Day1-流水稿/f250.jpg)
+![Business Ontology provides shared business meaning across agents and data models](images/Day1/f250.jpg)
 
 画面 [3:32:46](https://youtu.be/msyDvZUYtxA?t=12766)：Business Ontology provides shared business meaning across agents and data models
 
-![Business Ontology](images/Day1-流水稿/f256.jpg)
+![Business Ontology](images/Day1/f256.jpg)
 
 画面 [3:34:20](https://youtu.be/msyDvZUYtxA?t=12860)：Business Ontology
 
-![Business Ontology’s role](images/Day1-流水稿/f270.jpg)
+![Business Ontology’s role](images/Day1/f270.jpg)
 
 画面 [3:38:22](https://youtu.be/msyDvZUYtxA?t=13102)：Business Ontology’s role
 
@@ -661,19 +661,19 @@ Snowflake 的 Noah（加入约两年半）接棒讲解 Horizon Context、Ontolog
 - [3:45:08](https://youtu.be/msyDvZUYtxA?t=13508) Horizon 可索引并看到账户中的一切并提供基于角色的访问控制，Cortex Sense 则把上下文范围扩展到 Horizon 中全部内容，而不限于 Semantic Views 和 Ontology。
 - [3:45:38](https://youtu.be/msyDvZUYtxA?t=13538) 实际机制：agent 提问时优先使用 Horizon Context 中已显式编排（curated）的内容；若找不到（如未定义 NRR），则回退到 Cortex Sense，基于数据使用方式推断最可能的正确答案。
 
-![Business Ontology's role](images/Day1-流水稿/f265.jpg)
+![Business Ontology's role](images/Day1/f265.jpg)
 
 画面 [3:37:24](https://youtu.be/msyDvZUYtxA?t=13044)：Business Ontology's role
 
-![Business Ontology](images/Day1-流水稿/f269.jpg)
+![Business Ontology](images/Day1/f269.jpg)
 
 画面 [3:38:02](https://youtu.be/msyDvZUYtxA?t=13082)：Business Ontology
 
-![Layered context scales better](images/Day1-流水稿/f274.jpg)
+![Layered context scales better](images/Day1/f274.jpg)
 
 画面 [3:41:58](https://youtu.be/msyDvZUYtxA?t=13318)：Layered context scales better
 
-![Cortex Sense learns your entire business](images/Day1-流水稿/f275.jpg)
+![Cortex Sense learns your entire business](images/Day1/f275.jpg)
 
 画面 [3:42:40](https://youtu.be/msyDvZUYtxA?t=13360)：Cortex Sense learns your entire business
 
@@ -693,11 +693,11 @@ Snowflake 的 Noah（加入约两年半）接棒讲解 Horizon Context、Ontolog
 - [3:54:12](https://youtu.be/msyDvZUYtxA?t=14052) 建议用 Semantic Views 的 curation 过程来指导下一步引入什么上下文；把 agent 开放给他人使用后，观察 Cortex Code、Snowflake CoWork 的提问日志，了解用户查询什么、用了什么上下文，以此确定优先级。
 - [3:54:43](https://youtu.be/msyDvZUYtxA?t=14083) 如果 agent 把大量时间花在 orchestration（到处找东西），说明需要补充上下文、改进描述或调整 orchestration instructions，形成持续改进的循环。
 
-![How context layers work together for AI](images/Day1-流水稿/f278.jpg)
+![How context layers work together for AI](images/Day1/f278.jpg)
 
 画面 [3:49:48](https://youtu.be/msyDvZUYtxA?t=13788)：How context layers work together for AI
 
-![Horizon Catalog](images/Day1-流水稿/f284.jpg)
+![Horizon Catalog](images/Day1/f284.jpg)
 
 画面 [3:52:12](https://youtu.be/msyDvZUYtxA?t=13932)：Horizon Catalog
 
@@ -711,7 +711,7 @@ Snowflake 的 Noah（加入约两年半）接棒讲解 Horizon Context、Ontolog
 - [3:59:53](https://youtu.be/msyDvZUYtxA?t=14393) 关于外部 agent 调用 Cortex agent：若 synthesizer agent 在 Snowflake 外部，可通过 REST API 或 MCP 集成，构建 Snowflake MCP server，让外部 agent 访问 Cortex Sense、Business Ontology 和 semantic views，这是外部集成的最佳方式。
 - [4:00:28](https://youtu.be/msyDvZUYtxA?t=14428) Snowflake 内部已有原生的'synthesizer agent'：co-work profiles / agent routing，可定义 profile、orchestration instructions 并挂载多个 sub-agents。
 
-![How context layers work together for AI](images/Day1-流水稿/f281.jpg)
+![How context layers work together for AI](images/Day1/f281.jpg)
 
 画面 [3:51:18](https://youtu.be/msyDvZUYtxA?t=13878)：How context layers work together for AI
 
@@ -737,11 +737,11 @@ Snowflake 的 Noah（加入约两年半）接棒讲解 Horizon Context、Ontolog
 - [4:13:29](https://youtu.be/msyDvZUYtxA?t=15209) 需要的工具有：Cortex Code Desktop、Cortex Code CLI、Snowflake CLI、Node.js 和 NPM，需在本机安装
 - [4:14:10](https://youtu.be/msyDvZUYtxA?t=15250) Snowflake 新增 CoCo 入口，提供类似桌面环境，可直接在控制台粘贴并操作 GitHub repo；Alex 建议今天不要用它，本次全部本地运行
 
-![Build Full-Stack Apps with Snowflake App Runtime](images/Day1-流水稿/f323.jpg)
+![Build Full-Stack Apps with Snowflake App Runtime](images/Day1/f323.jpg)
 
 画面 [4:09:50](https://youtu.be/msyDvZUYtxA?t=14990)：Build Full-Stack Apps with Snowflake App Runtime
 
-![What You'll Learn](images/Day1-流水稿/f325.jpg)
+![What You'll Learn](images/Day1/f325.jpg)
 
 画面 [4:12:50](https://youtu.be/msyDvZUYtxA?t=15170)：What You'll Learn
 
@@ -765,31 +765,31 @@ Snowflake 的 Noah（加入约两年半）接棒讲解 Horizon Context、Ontolog
 - [4:23:30](https://youtu.be/msyDvZUYtxA?t=15810) 也可以把这些配置写进 ~/.snowflake 隐藏文件夹下的 connections.toml，让脚本每次自动切换，避免反复设置
 - [4:23:51](https://youtu.be/msyDvZUYtxA?t=15831) 该连接和角色不含 secrets，环境变量被 gitignore 排除，可放心使用
 
-![Build Full-Stack Apps with Snowflake App Runtime](images/Day1-流水稿/f327.jpg)
+![Build Full-Stack Apps with Snowflake App Runtime](images/Day1/f327.jpg)
 
 画面 [4:13:04](https://youtu.be/msyDvZUYtxA?t=15184)：Build Full-Stack Apps with Snowflake App Runtime
 
-![Overview](images/Day1-流水稿/f328.jpg)
+![Overview](images/Day1/f328.jpg)
 
 画面 [4:13:14](https://youtu.be/msyDvZUYtxA?t=15194)：Overview
 
-![After setup, you work as the dedicated SFQUICKSTART_CHURNGUARD_ROLE.](images/Day1-流水稿/f333.jpg)
+![After setup, you work as the dedicated SFQUICKSTART_CHURNGUARD_ROLE.](images/Day1/f333.jpg)
 
 画面 [4:14:06](https://youtu.be/msyDvZUYtxA?t=15246)：After setup, you work as the dedicated SFQUICKSTART_CHURNGUARD_ROLE.
 
-![Environment Setup](images/Day1-流水稿/f336.jpg)
+![Environment Setup](images/Day1/f336.jpg)
 
 画面 [4:14:50](https://youtu.be/msyDvZUYtxA?t=15290)：Environment Setup
 
-![Clone the Repository](images/Day1-流水稿/f343.jpg)
+![Clone the Repository](images/Day1/f343.jpg)
 
 画面 [4:16:20](https://youtu.be/msyDvZUYtxA?t=15380)：Clone the Repository
 
-![Add a Snowflake CLI Connection](images/Day1-流水稿/f346.jpg)
+![Add a Snowflake CLI Connection](images/Day1/f346.jpg)
 
 画面 [4:16:40](https://youtu.be/msyDvZUYtxA?t=15400)：Add a Snowflake CLI Connection
 
-![Run the Setup Scripts](images/Day1-流水稿/f352.jpg)
+![Run the Setup Scripts](images/Day1/f352.jpg)
 
 画面 [4:17:44](https://youtu.be/msyDvZUYtxA?t=15464)：Run the Setup Scripts
 
@@ -818,31 +818,31 @@ Snowflake 的 Noah（加入约两年半）接棒讲解 Horizon Context、Ontolog
 - [4:33:56](https://youtu.be/msyDvZUYtxA?t=16436) 模型选择模式：auto 自动为任务匹配合适模型；AutoIntelligent 偏好最强模型，auto-efficient 偏好更便宜的模型以平衡成本
 - [4:34:31](https://youtu.be/msyDvZUYtxA?t=16471) 还可设置 effort：强模型配合 low effort 即可快速完成简单任务，弱模型则需更多引导和迭代，核心是平衡成本
 
-![Run the Setup Scripts](images/Day1-流水稿/f360.jpg)
+![Run the Setup Scripts](images/Day1/f360.jpg)
 
 画面 [4:19:48](https://youtu.be/msyDvZUYtxA?t=15588)：Run the Setup Scripts
 
-![What each one does:](images/Day1-流水稿/f361.jpg)
+![What each one does:](images/Day1/f361.jpg)
 
 画面 [4:20:10](https://youtu.be/msyDvZUYtxA?t=15610)：What each one does:
 
-![Check the tables:](images/Day1-流水稿/f364.jpg)
+![Check the tables:](images/Day1/f364.jpg)
 
 画面 [4:20:34](https://youtu.be/msyDvZUYtxA?t=15634)：Check the tables:
 
-![Prepare Your Working Directory](images/Day1-流水稿/f366.jpg)
+![Prepare Your Working Directory](images/Day1/f366.jpg)
 
 画面 [4:21:00](https://youtu.be/msyDvZUYtxA?t=15660)：Prepare Your Working Directory
 
-![Environment Setup](images/Day1-流水稿/f368.jpg)
+![Environment Setup](images/Day1/f368.jpg)
 
 画面 [4:22:08](https://youtu.be/msyDvZUYtxA?t=15728)：Environment Setup
 
-![Iteration 1: Build the Data Explorer](images/Day1-流水稿/f381.jpg)
+![Iteration 1: Build the Data Explorer](images/Day1/f381.jpg)
 
 画面 [4:26:00](https://youtu.be/msyDvZUYtxA?t=15960)：Iteration 1: Build the Data Explorer
 
-![The Prompt](images/Day1-流水稿/f383.jpg)
+![The Prompt](images/Day1/f383.jpg)
 
 画面 [4:26:22](https://youtu.be/msyDvZUYtxA?t=15982)：The Prompt
 
@@ -947,7 +947,7 @@ Day 1 最后一场：主持人 Farhan 先做会务提醒（直播翻译、录播
 - [5:09:59](https://youtu.be/msyDvZUYtxA?t=18599) 背景：企业数据分散在多个平台、多个团队和多种工具中，即使数据是开放表格式，要让 AI 从中产出价值仍有挑战。
 - [5:11:13](https://youtu.be/msyDvZUYtxA?t=18673) 议程：为什么企业转向开放 lake house；Snowflake 如何落地开放存储；Iceberg 数据的读、写和管理实操；Horizon Catalog 作为跨引擎的统一治理层；并有现场 demo 展示互操作性。
 
-![Unlock the Full Potential of Your Data and AI with a Truly Open, Interoperable](images/Day1-流水稿/f454.jpg)
+![Unlock the Full Potential of Your Data and AI with a Truly Open, Interoperable](images/Day1/f454.jpg)
 
 画面 [5:08:10](https://youtu.be/msyDvZUYtxA?t=18490)：Unlock the Full Potential of Your Data and AI with a Truly Open, Interoperable Lakehouse
 
@@ -966,11 +966,11 @@ Day 1 最后一场：主持人 Farhan 先做会务提醒（直播翻译、录播
 - [5:17:03](https://youtu.be/msyDvZUYtxA?t=19023) 要点二：universal governance layer，用一个 catalog 治理所有表，整个生态只有'一个大脑'。
 - [5:17:17](https://youtu.be/msyDvZUYtxA?t=19037) 要点三：Capture the Complete Context，业务含义只定义一次，让所有 AI 工具以相同方式理解数据。
 
-![Enterprise AI Needs a Connected Foundation](images/Day1-流水稿/f467.jpg)
+![Enterprise AI Needs a Connected Foundation](images/Day1/f467.jpg)
 
 画面 [5:14:24](https://youtu.be/msyDvZUYtxA?t=18864)：Enterprise AI Needs a Connected Foundation
 
-![Build An Interoperable Data Foundation](images/Day1-流水稿/f474.jpg)
+![Build An Interoperable Data Foundation](images/Day1/f474.jpg)
 
 画面 [5:16:38](https://youtu.be/msyDvZUYtxA?t=18998)：Build An Interoperable Data Foundation
 
@@ -994,19 +994,19 @@ Day 1 最后一场：主持人 Farhan 先做会务提醒（直播翻译、录播
 - [5:24:58](https://youtu.be/msyDvZUYtxA?t=19498) connected：数据以开放的 Iceberg 格式存储，任何遵循 spec 的引擎都可在 Snowflake 上读写。
 - [5:25:16](https://youtu.be/msyDvZUYtxA?t=19516) trusted：面向受治理工作负载构建，masking policies、访问控制、lineage 等策略无论用 Snowflake 计算还是外部引擎访问数据都全程生效，演示中会重点展示。
 
-![Enterprise AI Needs a Connected Foundation](images/Day1-流水稿/f471.jpg)
+![Enterprise AI Needs a Connected Foundation](images/Day1/f471.jpg)
 
 画面 [5:16:00](https://youtu.be/msyDvZUYtxA?t=18960)：Enterprise AI Needs a Connected Foundation
 
-![Build An Interoperable Data Foundation](images/Day1-流水稿/f480.jpg)
+![Build An Interoperable Data Foundation](images/Day1/f480.jpg)
 
 画面 [5:18:38](https://youtu.be/msyDvZUYtxA?t=19118)：Build An Interoperable Data Foundation
 
-![Interoperability Without Compromise](images/Day1-流水稿/f482.jpg)
+![Interoperability Without Compromise](images/Day1/f482.jpg)
 
 画面 [5:19:50](https://youtu.be/msyDvZUYtxA?t=19190)：Interoperability Without Compromise
 
-![Snowflake + Open Source Ecosystem](images/Day1-流水稿/f484.jpg)
+![Snowflake + Open Source Ecosystem](images/Day1/f484.jpg)
 
 画面 [5:23:42](https://youtu.be/msyDvZUYtxA?t=19422)：Snowflake + Open Source Ecosystem
 
@@ -1029,19 +1029,19 @@ Day 1 最后一场：主持人 Farhan 先做会务提醒（直播翻译、录播
 - [5:34:44](https://youtu.be/msyDvZUYtxA?t=20084) WAP (Write-Audit-Publish)：相当于数据的 pull request，新数据先落入分支，经检查审批后才进入最终表，此功能即将更新 [?]。
 - [5:35:30](https://youtu.be/msyDvZUYtxA?t=20130) Autonomous Pipeline Repair：AI agent 自动发现损坏的管道并建议修复，人工审批即可，即 human-in-the-loop 加 human-on-the-loop。
 
-![Construct a Unified Trust Boundary for Data and AI](images/Day1-流水稿/f486.jpg)
+![Construct a Unified Trust Boundary for Data and AI](images/Day1/f486.jpg)
 
 画面 [5:25:48](https://youtu.be/msyDvZUYtxA?t=19548)：Construct a Unified Trust Boundary for Data and AI
 
-![Connect When You Can, Move When You Must](images/Day1-流水稿/f487.jpg)
+![Connect When You Can, Move When You Must](images/Day1/f487.jpg)
 
 画面 [5:27:00](https://youtu.be/msyDvZUYtxA?t=19620)：Connect When You Can, Move When You Must
 
-![Connect When You Can, Move When You Must](images/Day1-流水稿/f488.jpg)
+![Connect When You Can, Move When You Must](images/Day1/f488.jpg)
 
 画面 [5:29:30](https://youtu.be/msyDvZUYtxA?t=19770)：Connect When You Can, Move When You Must
 
-![Connect across table "types"](images/Day1-流水稿/f490.jpg)
+![Connect across table "types"](images/Day1/f490.jpg)
 
 画面 [5:31:34](https://youtu.be/msyDvZUYtxA?t=19894)：Connect across table "types"
 
@@ -1054,15 +1054,15 @@ Day 1 最后一场：主持人 Farhan 先做会务提醒（直播翻译、录播
 - [5:38:12](https://youtu.be/msyDvZUYtxA?t=20292) Adaptive Compute 基准：吞吐比 Gen 1 warehouse 高 2.2x、比 Gen 2 高 1.8x；DML 密集负载比 Gen 1 快 3.x、比 Gen 2 快 1.5x。
 - [5:39:01](https://youtu.be/msyDvZUYtxA?t=20341) Control 层：account overview 统一查看花费去向，budgets 设置消费限额，cost anomalies 识别异常尖峰，便于解释与及时干预。
 
-![Consume Using Any Surface](images/Day1-流水稿/f492.jpg)
+![Consume Using Any Surface](images/Day1/f492.jpg)
 
 画面 [5:36:50](https://youtu.be/msyDvZUYtxA?t=20210)：Consume Using Any Surface
 
-![Consume Any Workload with Optimized Compute](images/Day1-流水稿/f494.jpg)
+![Consume Any Workload with Optimized Compute](images/Day1/f494.jpg)
 
 画面 [5:37:00](https://youtu.be/msyDvZUYtxA?t=20220)：Consume Any Workload with Optimized Compute
 
-![Consume Adaptive Compute](images/Day1-流水稿/f497.jpg)
+![Consume Adaptive Compute](images/Day1/f497.jpg)
 
 画面 [5:37:36](https://youtu.be/msyDvZUYtxA?t=20256)：Consume Adaptive Compute
 
@@ -1080,7 +1080,7 @@ Day 1 最后一场：主持人 Farhan 先做会务提醒（直播翻译、录播
 - [5:46:43](https://youtu.be/msyDvZUYtxA?t=20803) Monitor：Trust Monitor 提供持续数据质量监控和端到端 lineage，可直接定位数据不汇总等问题的根因（RCA），无需额外写代码或建仪表板。
 - [5:47:31](https://youtu.be/msyDvZUYtxA?t=20851) Horizon Catalog 提供全面审计历史：无论查询来自 Snowflake、外部引擎还是 AI agent，access history 都存在 Snowflake 中可回答审计追问。
 
-![Managing Access at Scale with ABAC](images/Day1-流水稿/f509.jpg)
+![Managing Access at Scale with ABAC](images/Day1/f509.jpg)
 
 画面 [5:44:30](https://youtu.be/msyDvZUYtxA?t=20670)：Managing Access at Scale with ABAC
 
@@ -1110,7 +1110,7 @@ Day 1 最后一场：主持人 Farhan 先做会务提醒（直播翻译、录播
 - [6:01:40](https://youtu.be/msyDvZUYtxA?t=21700) Demo 总结：无论 Iceberg 表由外部 catalog 还是 Snowflake 管理，均实现了互操作；且无论通过 Iceberg Rescan Plan API 还是 Snowflake Connector for Spark，策略执行都一致。
 - [6:03:32](https://youtu.be/msyDvZUYtxA?t=21812) Dev Days 还有 Day 2 和 Day 3，将继续聚焦 AI 话题；Day 1 的互操作性主题到此结束。
 
-![Connect Snowflake to your Iceberg Ecosystem](images/Day1-流水稿/f489.jpg)
+![Connect Snowflake to your Iceberg Ecosystem](images/Day1/f489.jpg)
 
 画面 [5:29:44](https://youtu.be/msyDvZUYtxA?t=19784)：Connect Snowflake to your Iceberg Ecosystem
 

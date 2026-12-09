@@ -25,7 +25,7 @@ date: 2026-12-08
 - Spark、Trino 等引擎可经 Iceberg REST 读写 Snowflake 托管的 Iceberg 表，治理策略依然生效。
 - 治理定义一次即处处生效，无论 SQL、agent 还是外部引擎访问。
 
-![Both SQL and Python Models](images/Day2-总结稿/f063.jpg)
+![Both SQL and Python Models](images/Day2/f063.jpg)
 *[26:44](https://youtu.be/SEtvVtmC9rs?t=1604) dbt 同一 pipeline 中可混用 SQL Model 与 Python DataFrame Model*
 
 ### dbt 是 Snowflake 数据工程的标准，SQL 与 Python 可混用
@@ -42,7 +42,7 @@ date: 2026-12-08
 - Cortex Sense（private preview）自动从数据使用方式补齐业务上下文，开箱即用。
 - 内部基准：CoCo/CoWork 加上 Cortex Sense 后难题准确率从 47.1% 升到 **86.3%**，成本仅略增。
 
-![Context drives quality and token efficiency](images/Day2-总结稿/f163.jpg)
+![Context drives quality and token efficiency](images/Day2/f163.jpg)
 *[41:57](https://youtu.be/SEtvVtmC9rs?t=2517) 上下文显著提升 agent 准确率而成本相近*
 
 - demo：同一营收问题，直查原始表的 agent 把退货和取消订单也算进去。
@@ -59,7 +59,7 @@ date: 2026-12-08
 - demo：调用自定义 Revenue Report Skill，一句话生成与语义视图口径一致的受治理 dashboard。
 - agent 不能替代生产级部署工具，始终保留 human in the loop。
 
-![Snowflake CoCo: The AI Coding Agent for Builders](images/Day2-总结稿/f211.jpg)
+![Snowflake CoCo: The AI Coding Agent for Builders](images/Day2/f211.jpg)
 *[47:21](https://youtu.be/SEtvVtmC9rs?t=2841) Cortex Code 定位：从想法到构建部署，数据不离开安全边界*
 
 ### Q&A
@@ -83,7 +83,7 @@ date: 2026-12-08
 - Embedding 模型是影响相关性的最大杠杆；有领域微调模型可 Bring-Your-Own-Vectors，索引零 embedding 成本。
 - 建议过滤列（region、文档类型）加为 attributes，排序可用 named scoring profile 固化复用。
 
-![Native vs Assembled Pipelines](images/Day2-总结稿/f314.jpg)
+![Native vs Assembled Pipelines](images/Day2/f314.jpg)
 *[1:12:25](https://youtu.be/SEtvVtmC9rs?t=4345) 原生单一引擎与自建六步管线的对比*
 
 ### 成本与运维要点
@@ -107,7 +107,7 @@ date: 2026-12-08
 - Batch Search 不走 re-ranker；2000 条以内用交互式 API 更快。
 - 写好列描述对质量影响最大，agent 依赖它决定过滤和提取。
 
-![From Retrieval to Analysis](images/Day2-总结稿/f350.jpg)
+![From Retrieval to Analysis](images/Day2/f350.jpg)
 *[1:25:52](https://youtu.be/SEtvVtmC9rs?t=5152) 从检索到 RAG 到分析的三层能力对比*
 
 ### 管道与落地路径
@@ -119,7 +119,7 @@ date: 2026-12-08
 - 落地三原则：先验证价值再扩平台；并非所有内容都该进索引；治理要跟随派生数据而非只看文件。
 - 起步建议用已知答案的真实文档验证，这是判断管线质量最快的方法。
 
-![The Unstructured Data Pipeline](images/Day2-总结稿/f368.jpg)
+![The Unstructured Data Pipeline](images/Day2/f368.jpg)
 *[1:30:55](https://youtu.be/SEtvVtmC9rs?t=5455) 非结构化数据管道的两类输出*
 
 ### Q&A
@@ -145,10 +145,10 @@ date: 2026-12-08
 - Search service 要设置 Attributes 供 agent 过滤，否则同名术语跨领域会返回混杂结果。
 - 还可接 MCP（双向）、自定义 procedure/UDF、code execution 等工具。
 
-![Tool: Cortex Sense, Business Ontology and Semantic Views](images/Day2-总结稿/f464.jpg)
+![Tool: Cortex Sense, Business Ontology and Semantic Views](images/Day2/f464.jpg)
 *[1:53:14](https://youtu.be/SEtvVtmC9rs?t=6794) 三层互补：Cortex Sense 推断上下文、Business Ontology 拥有业务含义、Semantic Views 执行受治理计算*
 
-![3.](images/Day2-总结稿/f523.jpg)
+![3.](images/Day2/f523.jpg)
 *[2:12:25](https://youtu.be/SEtvVtmC9rs?t=7945) Attributes 是 agent 可用的过滤列，加了 filter 才能命中正确文档*
 
 ### 上生产四步与权限
@@ -158,7 +158,7 @@ date: 2026-12-08
 - 创建方式有 Snowsight UI、REST API、SQL 三种，产出同一个 agent 对象。
 - orchestration budget 限制时间和 token，防止模型异常时无限运行。
 
-![Taking an agent to production: Four steps](images/Day2-总结稿/f476.jpg)
+![Taking an agent to production: Four steps](images/Day2/f476.jpg)
 *[2:02:06](https://youtu.be/SEtvVtmC9rs?t=7326) 版本、访问、可观测、评估是上生产的固定四步*
 
 ### Demo：Acme Retail Assistant
@@ -175,7 +175,7 @@ date: 2026-12-08
 - 四个指标：Answer correctness、Tool execution、Logical consistency、Tool selection，可跨版本比较。
 - 评估不做实时监控、不修复 agent，效果受限于 ground truth 质量；某题 0.67 分是因答案漏了细节。
 
-![RETAIL_ASSISTANT › Retail_analytics_eval](images/Day2-总结稿/f508.jpg)
+![RETAIL_ASSISTANT › Retail_analytics_eval](images/Day2/f508.jpg)
 *[2:09:45](https://youtu.be/SEtvVtmC9rs?t=7785) 评估结果示例：correctness 0.93，但 tool selection 只有 0.50，可逐题下钻找原因*
 
 ## 4. 利用 Horizon Catalog 为智能体驱动型 AI 实现数据发掘与语义上下文（2:34:35 – 3:12:42）
@@ -190,7 +190,7 @@ date: 2026-12-08
 - 上下文散落在数据库、云存储、BI、代码库和专家头脑里，形成 Context Silo。
 - 仅集中还不够，还需关联信息并教 agent 如何解读，这正是 context engineering 要解决的问题。
 
-![AI struggles with enterprise context](images/Day2-总结稿/f648.jpg)
+![AI struggles with enterprise context](images/Day2/f648.jpg)
 *[1:35:10](https://youtu.be/SEtvVtmC9rs?t=5710) 上下文散落各处、无单一事实来源的示意*
 
 ### Horizon Context：Collect → Enrich → Activate
@@ -201,7 +201,7 @@ date: 2026-12-08
 - Semantic View Autopilot 可把 Tableau 或 Power BI 已建模的语义直接导入为 Semantic View。
 - 全程遵循「AI suggests, people certify」，由 steward 审批或编辑。
 
-![Enrich: End-to-end Lineage](images/Day2-总结稿/f669.jpg)
+![Enrich: End-to-end Lineage](images/Day2/f669.jpg)
 *[1:40:18](https://youtu.be/SEtvVtmC9rs?t=6018) 跨平台列级血缘通过解析查询日志与血缘 API 生成*
 
 ### Activate：搜索驱动，且不止服务 AI
@@ -235,7 +235,7 @@ date: 2026-12-08
 - 协作的七大理由核心是网络效应、治理与 grounding，共享智能比数据护城河更有价值。
 - 数据产品不只是数据集，还包含业务语义、搜索上下文、agent 动作与安全共享。
 
-![The AI + Multimodal Flywheel](images/Day2-总结稿/f884.jpg)
+![The AI + Multimodal Flywheel](images/Day2/f884.jpg)
 
 *[3:19:58](https://youtu.be/SEtvVtmC9rs?t=11998) AI 与多模态数据相互增强的飞轮*
 
@@ -256,7 +256,7 @@ date: 2026-12-08
 - 结构化数据走语义视图（**14** 个受治理指标）回答 what，非结构化走 Cortex Search（**28** 条证据）回答 why。
 - Cortex Search 原生可用，无需自建向量库和分块策略；服务建好后还须为 agent 显式激活。
 
-![Step 2 \| Transform Content into Auditable AI Insights](images/Day2-总结稿/f949.jpg)
+![Step 2 \| Transform Content into Auditable AI Insights](images/Day2/f949.jpg)
 
 *[3:37:09](https://youtu.be/SEtvVtmC9rs?t=13029) 每种模态经 AI SQL function 变成可审计的结构化洞察*
 
@@ -267,7 +267,7 @@ date: 2026-12-08
 - Agent 整合了发票、司机备注、货架照片、CCTV 与西语来电，乳制品销售环比下降 **69%**。
 - 根因有二：签收了超温的供应商热交付且冷柜一周未修，且是全网唯一一次热交付。
 
-![Store 104 Cold-Chain Failure Last Week](images/Day2-总结稿/f916.jpg)
+![Store 104 Cold-Chain Failure Last Week](images/Day2/f916.jpg)
 
 *[3:28:41](https://youtu.be/SEtvVtmC9rs?t=12521) 一次提问返回跨模态、有证据支撑的根因分析*
 
@@ -277,7 +277,7 @@ date: 2026-12-08
 - 共享以 zero-copy 方式进行，刻意排除原始音频、未脱敏转写和原始表，PII 不离开提供方。
 - share 是账户级对象，可在组织内外复用，支持五种消费方式（direct share、marketplace、reader account 等）。
 
-![Step 5 \| Share the Entire AI-Ready Product](images/Day2-总结稿/f959.jpg)
+![Step 5 \| Share the Entire AI-Ready Product](images/Day2/f959.jpg)
 
 *[3:39:03](https://youtu.be/SEtvVtmC9rs?t=13143) 整个 agent 与依赖对象以 zero-copy 方式受治理共享*
 
@@ -300,7 +300,7 @@ date: 2026-12-08
 - 数据和上下文才是差异化来源，catalog 是可用性、上下文、治理和成本的交汇点。
 - AI-ready 平台四大能力（Data、Context、Cost Management、Governance）相互依赖，包裹在 Trust 之下。
 
-![Why Are We Talking About Catalogs?](images/Day2-总结稿/f1099.jpg)
+![Why Are We Talking About Catalogs?](images/Day2/f1099.jpg)
 *[4:01:06](https://youtu.be/SEtvVtmC9rs?t=14466) 商品化模型加通用上下文只能得到商品化输出，数据和上下文才是 alpha*
 
 ### 从跨云复制到本地写入、全局治理
@@ -317,7 +317,7 @@ date: 2026-12-08
 - Cloudflare R2 自带 Iceberg REST catalog，Horizon 可直接对接，该功能约一个月前 GA。
 - 不一定用 R2，任何 S3 兼容存储（如 on-prem 的 MinIO）都可以。
 
-![Local Writes on R2.](images/Day2-总结稿/f1113.jpg)
+![Local Writes on R2.](images/Day2/f1113.jpg)
 *[4:07:49](https://youtu.be/SEtvVtmC9rs?t=14869) 新架构：三区域本地写 R2，Horizon 做统一全球治理，无需复制副本*
 
 ### 演示结果与实现要点
@@ -329,7 +329,7 @@ date: 2026-12-08
 - 演示中途因忘了创建 role grants 报权限错误，说明 grants 配置非常关键。
 - 本地 DuckDB 以 Arrow 流式消费统一 Secure View，查询约 **2 秒**完成。
 
-![Edge Producers → R2 Catalog → Unified Governance via Horizon](images/Day2-总结稿/f1211.jpg)
+![Edge Producers → R2 Catalog → Unified Governance via Horizon](images/Day2/f1211.jpg)
 *[4:23:22](https://youtu.be/SEtvVtmC9rs?t=15802) 整体架构：区域边缘写入方 → R2 Catalog → Horizon 统一治理、零拷贝消费*
 
 ### 边界与经验教训
@@ -338,7 +338,7 @@ date: 2026-12-08
 - DuckDB 直连 Horizon 的 Iceberg REST Catalog 未成功，讲者认为理论可行、计划找 PM 跟进；当前经 Snowflake Connector 消费仍保留 Secure View 与 masking 的全部收益 ⚠️。
 - 全局视图不必暴露所有行，业务单元可在本地先做聚合，保留各自的本地 catalog。
 
-![Two Practical Learnings Along the Way](images/Day2-总结稿/f1215.jpg)
+![Two Practical Learnings Along the Way](images/Day2/f1215.jpg)
 *[4:25:43](https://youtu.be/SEtvVtmC9rs?t=15943) Location Hints 不等于 Jurisdictions，合规要靠后者*
 
 ### Q&A
@@ -364,7 +364,7 @@ date: 2026-12-08
 | 数据泄漏 | Point-in-time correctness |
 | 训练/预测不一致 | 单一版本化定义 |
 
-![THE FEATURE STORE](images/Day2-总结稿/f1313.jpg)
+![THE FEATURE STORE](images/Day2/f1313.jpg)
 *[4:51:09](https://youtu.be/SEtvVtmC9rs?t=17469) 四大痛点与对应能力的对照总览。*
 
 ### Feature View 是核心，托管刷新可选
@@ -380,7 +380,7 @@ date: 2026-12-08
 - Model monitor 把评分数据与基线对比，按特征和预测报告 drift，**每天**刷新一次，可接入自动重训练管道。
 - 所有对象都是 securable，lineage 可从生产模型向上游追溯到源表，治理控制随之自然获得。
 
-![See the multi-environment reference architecture](images/Day2-总结稿/f1307.jpg)
+![See the multi-environment reference architecture](images/Day2/f1307.jpg)
 *[4:50:47](https://youtu.be/SEtvVtmC9rs?t=17447) 多环境参考架构：只有批准的版本才进入 PROD。*
 
 ### Q&A

@@ -43,11 +43,11 @@ Arthur Apalis 开始 Data Engineering for AI 演讲，题目为 dbt Projects、S
 - [19:59](https://youtu.be/SEtvVtmC9rs?t=1199) 该架构 gold 层只有业务级聚合而缺少下钻所需细粒度数据，违反 Kimball 101，这种排列并不好。
 - [20:14](https://youtu.be/SEtvVtmC9rs?t=1214) 现代化不由文件夹命名决定，而由平台能力（compute、storage、features）定义，随后介绍 Snowflake 推荐参考架构。
 
-![Data Engineering for AI](images/Day2-流水稿/f028.jpg)
+![Data Engineering for AI](images/Day2/f028.jpg)
 
 画面 [16:46](https://youtu.be/SEtvVtmC9rs?t=1006)：Data Engineering for AI
 
-![Modern DE Myth](images/Day2-流水稿/f042.jpg)
+![Modern DE Myth](images/Day2/f042.jpg)
 
 画面 [19:40](https://youtu.be/SEtvVtmC9rs?t=1180)：Modern DE Myth
 
@@ -63,15 +63,15 @@ Arthur Apalis 开始 Data Engineering for AI 演讲，题目为 dbt Projects、S
 - [23:53](https://youtu.be/SEtvVtmC9rs?t=1433) Context 层提供 search、lineage、data quality、Semantic Views，让人和 agent 理解数据含义并判断是否可信。
 - [24:08](https://youtu.be/SEtvVtmC9rs?t=1448) Governance 包括 platform governance：access control、AI governance、AI security 与 guardrails；所有应用（Snowflake SQL、CoCo、CoWork、Spark、通过 MCP 的 agent）共享同一上下文和规则，治理框架定义一次处处生效。
 
-![Data Engineering Simplified](images/Day2-流水稿/f040.jpg)
+![Data Engineering Simplified](images/Day2/f040.jpg)
 
 画面 [18:37](https://youtu.be/SEtvVtmC9rs?t=1117)：Data Engineering Simplified
 
-![Snowflake Reference Architecture](images/Day2-流水稿/f044.jpg)
+![Snowflake Reference Architecture](images/Day2/f044.jpg)
 
 画面 [20:25](https://youtu.be/SEtvVtmC9rs?t=1225)：Snowflake Reference Architecture
 
-![SNOWFLAKE HORIZON CATALOG](images/Day2-流水稿/f045.jpg)
+![SNOWFLAKE HORIZON CATALOG](images/Day2/f045.jpg)
 
 画面 [23:03](https://youtu.be/SEtvVtmC9rs?t=1383)：SNOWFLAKE HORIZON CATALOG
 
@@ -84,19 +84,19 @@ Arthur Apalis 开始 Data Engineering for AI 演讲，题目为 dbt Projects、S
 - [27:24](https://youtu.be/SEtvVtmC9rs?t=1644) Python model 通过 Snowpark 原生在 Snowflake 内执行，已存在几年；好处包括：声明式 pipeline、Snowpark 原生运行、SQL 与 Python 无缝互操作、解锁高级分析。
 - [28:33](https://youtu.be/SEtvVtmC9rs?t=1713) Python model 需定义 def model(dbt, session)，转换逻辑只需返回一个 DataFrame；点击 Run 后 Snowflake 把 Python 逻辑包装成匿名存储过程执行，最终 DataFrame 自动物化为目标表，全程在 Snowpark 中无缝运行。
 
-![SNOWFLAKE HORIZON CATALOG](images/Day2-流水稿/f054.jpg)
+![SNOWFLAKE HORIZON CATALOG](images/Day2/f054.jpg)
 
 画面 [24:44](https://youtu.be/SEtvVtmC9rs?t=1484)：SNOWFLAKE HORIZON CATALOG
 
-![Data Engineering in Snowflake](images/Day2-流水稿/f058.jpg)
+![Data Engineering in Snowflake](images/Day2/f058.jpg)
 
 画面 [25:18](https://youtu.be/SEtvVtmC9rs?t=1518)：Data Engineering in Snowflake
 
-![Declarative Pipelines](images/Day2-流水稿/f062.jpg)
+![Declarative Pipelines](images/Day2/f062.jpg)
 
 画面 [26:10](https://youtu.be/SEtvVtmC9rs?t=1570)：Declarative Pipelines
 
-![Both SQL and Python Models](images/Day2-流水稿/f063.jpg)
+![Both SQL and Python Models](images/Day2/f063.jpg)
 
 画面 [26:44](https://youtu.be/SEtvVtmC9rs?t=1604)：Both SQL and Python Models
 
@@ -112,15 +112,15 @@ Arthur Apalis 开始 Data Engineering for AI 演讲，题目为 dbt Projects、S
 - [32:06](https://youtu.be/SEtvVtmC9rs?t=1926) 画面显示 dbt project definition：DBT_VERSION='2.0.0'、DEFAULT_TARGET='dev'、EXTERNAL_ACCESS_INTEGRATIONS=(DBT_HUB_ACCESS)。
 - [32:22](https://youtu.be/SEtvVtmC9rs?t=1942) 无需手写 SQL，只需运行 4 个 Python 脚本就创建了 4 张表，FCT_ORDER_SUMMARY 有 47,550 行、1.4MB，owner 为 SYSADMIN。
 
-![Benefits of using dbt with Python](images/Day2-流水稿/f067.jpg)
+![Benefits of using dbt with Python](images/Day2/f067.jpg)
 
 画面 [27:40](https://youtu.be/SEtvVtmC9rs?t=1660)：Benefits of using dbt with Python
 
-![How dbt Python Models Work](images/Day2-流水稿/f074.jpg)
+![How dbt Python Models Work](images/Day2/f074.jpg)
 
 画面 [28:20](https://youtu.be/SEtvVtmC9rs?t=1700)：How dbt Python Models Work
 
-![dbt Demo!](images/Day2-流水稿/f076.jpg)
+![dbt Demo!](images/Day2/f076.jpg)
 
 画面 [29:22](https://youtu.be/SEtvVtmC9rs?t=1762)：dbt Demo!
 
@@ -137,7 +137,7 @@ Arthur Apalis 开始 Data Engineering for AI 演讲，题目为 dbt Projects、S
 - [36:23](https://youtu.be/SEtvVtmC9rs?t=2183) 查询 Semantic View 的主要方法是 SEMANTIC_VIEW() 子句，指定 DIMENSIONS 和 METRICS，输出可用于 joins、PIVOT 和 CTEs；Alternate Syntax 可像标准视图一样查询（指标用 AGG() 包裹），但不支持 joins、窗口函数、PIVOT、QUALIFY。
 - [36:39](https://youtu.be/SEtvVtmC9rs?t=2199) Snowflake 根据定义自动生成 joins 和聚合；也可把 Semantic View 当普通表查询，指标用 AGGREGATE 函数包裹复用定义；Cortex Agents 和 BI 工具查询同一对象，所有人得到一致答案。
 
-![The future of semantic context is interoperable](images/Day2-流水稿/f133.jpg)
+![The future of semantic context is interoperable](images/Day2/f133.jpg)
 
 画面 [34:56](https://youtu.be/SEtvVtmC9rs?t=2096)：The future of semantic context is interoperable
 
@@ -154,7 +154,7 @@ Arthur Apalis 开始 Data Engineering for AI 演讲，题目为 dbt Projects、S
 - [40:29](https://youtu.be/SEtvVtmC9rs?t=2429) Activate 层将同一份上下文提供给 Cortex Agents、CoCo、CoWork、BI 工具和第三方应用。
 - [40:40](https://youtu.be/SEtvVtmC9rs?t=2440) 底层 Horizon Catalog 统一执行访问控制、数据保护和 AI guardrails，治理在 Snowflake 定义一次、处处生效。
 
-![Build Governed Data Products For AI & BI](images/Day2-流水稿/f156.jpg)
+![Build Governed Data Products For AI & BI](images/Day2/f156.jpg)
 
 画面 [39:15](https://youtu.be/SEtvVtmC9rs?t=2355)：Build Governed Data Products For AI & BI
 
@@ -169,7 +169,7 @@ Arthur Apalis 开始 Data Engineering for AI 演讲，题目为 dbt Projects、S
 - [41:57](https://youtu.be/SEtvVtmC9rs?t=2517) 成本对比：Frontier Coding Agent + SQL MCP 每 prompt $1.76、每月 $78.08；CoCo/CoWork $0.49/$18.81；CoCo/CoWork + Cortex Sense $0.59/$19.47，精度远高且成本相近。
 - [42:06](https://youtu.be/SEtvVtmC9rs?t=2526) Cortex Sense 省去每次模型调用中昂贵的 schema 重新发现，降低成本与延迟，并通过自动元数据映射节省开发和分析时间。
 
-![Context drives quality and token efficiency](images/Day2-流水稿/f163.jpg)
+![Context drives quality and token efficiency](images/Day2/f163.jpg)
 
 画面 [41:57](https://youtu.be/SEtvVtmC9rs?t=2517)：Context drives quality and token efficiency
 
@@ -210,7 +210,7 @@ Arthur Apalis 开始 Data Engineering for AI 演讲，题目为 dbt Projects、S
 - [49:04](https://youtu.be/SEtvVtmC9rs?t=2944) 可用界面：CoCo CLI、Snowsight 中的 CoCo、CoCo Desktop & Mobile、VS Code 扩展、Claude Code 插件和 Excel 插件。
 - [49:06](https://youtu.be/SEtvVtmC9rs?t=2946) CoCo 可作为 VS Code 或 Claude Code 插件安装；Excel 的 CoCo 插件最近进入 public preview，可在 Excel 体验中使用 Snowflake Compute 能力。
 
-![Snowflake CoCo: The AI Coding Agent for Builders](images/Day2-流水稿/f211.jpg)
+![Snowflake CoCo: The AI Coding Agent for Builders](images/Day2/f211.jpg)
 
 画面 [47:21](https://youtu.be/SEtvVtmC9rs?t=2841)：Snowflake CoCo: The AI Coding Agent for Builders
 
@@ -290,23 +290,23 @@ Arthur Apalis 开始 Data Engineering for AI 演讲，题目为 dbt Projects、S
 - [1:09:05](https://youtu.be/SEtvVtmC9rs?t=4145) 单个 Cortex Agent 可自行决定哪类问题用哪个工具，并可组合多个工具回答复杂多步问题。
 - [1:09:23](https://youtu.be/SEtvVtmC9rs?t=4163) 画面 Session Map：Part 1 The Search Stack（Full Text Search、Vector、Hybrid 及四种使用方式），Part 2 The Search Pipeline（Ingest → Parse → Materialise → Apply）；本段先深入 The Search Stack。
 
-![The Snowflake Search Stack: Unstructured Data for Agentic AI at Scale](images/Day2-流水稿/f282.jpg)
+![The Snowflake Search Stack: Unstructured Data for Agentic AI at Scale](images/Day2/f282.jpg)
 
 画面 [1:03:35](https://youtu.be/SEtvVtmC9rs?t=3815)：The Snowflake Search Stack: Unstructured Data for Agentic AI at Scale
 
-![THE SNOWFLAKE SEARCH STACK](images/Day2-流水稿/f286.jpg)
+![THE SNOWFLAKE SEARCH STACK](images/Day2/f286.jpg)
 
 画面 [1:05:05](https://youtu.be/SEtvVtmC9rs?t=3905)：THE SNOWFLAKE SEARCH STACK
 
-![There is no AI strategy without a data strategy.](images/Day2-流水稿/f294.jpg)
+![There is no AI strategy without a data strategy.](images/Day2/f294.jpg)
 
 画面 [1:06:17](https://youtu.be/SEtvVtmC9rs?t=3977)：There is no AI strategy without a data strategy. There is no data strategy without an unstructured data strategy.
 
-![State of Unstructured Data](images/Day2-流水稿/f295.jpg)
+![State of Unstructured Data](images/Day2/f295.jpg)
 
 画面 [1:06:51](https://youtu.be/SEtvVtmC9rs?t=4011)：State of Unstructured Data
 
-![Making Unstructured Data Agent-Ready](images/Day2-流水稿/f301.jpg)
+![Making Unstructured Data Agent-Ready](images/Day2/f301.jpg)
 
 画面 [1:07:55](https://youtu.be/SEtvVtmC9rs?t=4075)：Making Unstructured Data Agent-Ready
 
@@ -326,19 +326,19 @@ Arthur Apalis 开始 Data Engineering for AI 演讲，题目为 dbt Projects、S
 - [1:13:12](https://youtu.be/SEtvVtmC9rs?t=4392) Cortex Search 运行在 Snowflake 账户内，复用统一的 role-based access control。
 - [1:13:20](https://youtu.be/SEtvVtmC9rs?t=4400) 会写 SQL 就能创建服务，无需专门的搜索团队；也可通过 Snowsight UI 引导创建，或让 CoWork 帮忙构建。
 
-![Session Map](images/Day2-流水稿/f306.jpg)
+![Session Map](images/Day2/f306.jpg)
 
 画面 [1:09:27](https://youtu.be/SEtvVtmC9rs?t=4167)：Session Map
 
-![From Unstructured to Consumable Data](images/Day2-流水稿/f309.jpg)
+![From Unstructured to Consumable Data](images/Day2/f309.jpg)
 
 画面 [1:10:10](https://youtu.be/SEtvVtmC9rs?t=4210)：From Unstructured to Consumable Data
 
-![Search in Snowflake](images/Day2-流水稿/f312.jpg)
+![Search in Snowflake](images/Day2/f312.jpg)
 
 画面 [1:10:58](https://youtu.be/SEtvVtmC9rs?t=4258)：Search in Snowflake
 
-![Native vs Assembled Pipelines](images/Day2-流水稿/f314.jpg)
+![Native vs Assembled Pipelines](images/Day2/f314.jpg)
 
 画面 [1:12:25](https://youtu.be/SEtvVtmC9rs?t=4345)：Native vs Assembled Pipelines
 
@@ -354,11 +354,11 @@ Arthur Apalis 开始 Data Engineering for AI 演讲，题目为 dbt Projects、S
 - [1:16:00](https://youtu.be/SEtvVtmC9rs?t=4560) 索引建好后可按查询调优 ranking 而无需重建：numeric boost、time decay、component weights，diversity 参数防止一篇长文档占满结果。
 - [1:16:27](https://youtu.be/SEtvVtmC9rs?t=4587) 合适的组合可保存为 named scoring profile 供所有应用和 agent 使用；可对单个查询关闭 re-ranker 降低延迟，但牺牲质量。
 
-![Vectors Are Vectors](images/Day2-流水稿/f315.jpg)
+![Vectors Are Vectors](images/Day2/f315.jpg)
 
 画面 [1:13:39](https://youtu.be/SEtvVtmC9rs?t=4419)：Vectors Are Vectors
 
-![Multi-Index Search Services](images/Day2-流水稿/f320.jpg)
+![Multi-Index Search Services](images/Day2/f320.jpg)
 
 画面 [1:14:58](https://youtu.be/SEtvVtmC9rs?t=4498)：Multi-Index Search Services
 
@@ -372,7 +372,7 @@ Arthur Apalis 开始 Data Engineering for AI 演讲，题目为 dbt Projects、S
 - [1:17:51](https://youtu.be/SEtvVtmC9rs?t=4671) 成本四部分：warehouse 仅在源数据变更刷新时消耗 credits；Embeddings 按 token 计费且只对新增或变更的行收费。
 - [1:18:08](https://youtu.be/SEtvVtmC9rs?t=4688) Serve 按索引数据每 GB 每月计费，只要服务存在就收费即使无人查询——最需要关注的成本项，也是 Auto-Suspend 重要的原因；第四部分是索引存储，按标准费率计费。
 
-![Running It In Production](images/Day2-流水稿/f330.jpg)
+![Running It In Production](images/Day2/f330.jpg)
 
 画面 [1:16:45](https://youtu.be/SEtvVtmC9rs?t=4605)：Running It In Production
 
@@ -389,7 +389,7 @@ Arthur Apalis 开始 Data Engineering for AI 演讲，题目为 dbt Projects、S
 - [1:23:02](https://youtu.be/SEtvVtmC9rs?t=4982) 增加副本数可缩短运行时间，但总成本不变（机器小时数相同）；不走 re-ranker，query embedding 仍计费。
 - [1:23:29](https://youtu.be/SEtvVtmC9rs?t=5009) 若查询量在 2000 条以内，交互式 API 可能更快，Batch Search 真正面向大规模批处理。
 
-![The Cortex Search Stack](images/Day2-流水稿/f331.jpg)
+![The Cortex Search Stack](images/Day2/f331.jpg)
 
 画面 [1:18:42](https://youtu.be/SEtvVtmC9rs?t=4722)：The Cortex Search Stack
 
@@ -409,11 +409,11 @@ Arthur Apalis 开始 Data Engineering for AI 演讲，题目为 dbt Projects、S
 - [1:26:53](https://youtu.be/SEtvVtmC9rs?t=5213) 实践建议二：写好 column descriptions，agent 依赖它们决定过滤和提取什么，文档称这是对质量影响最大的事情。
 - [1:27:08](https://youtu.be/SEtvVtmC9rs?t=5228) Nikolai 在 Summit 的对比图：四种方法（Claude Code、Cortex Code、标准 RAG agent、带 Analytical Search 的 Cortex Agent）都跑在 Claude Opus 4.6 上，差异来自方法而非模型。
 
-![From Retrieval to Analysis](images/Day2-流水稿/f350.jpg)
+![From Retrieval to Analysis](images/Day2/f350.jpg)
 
 画面 [1:25:52](https://youtu.be/SEtvVtmC9rs?t=5152)：From Retrieval to Analysis
 
-![Quality State-of-the-art Multi-hop Reasoning over Unstructured Data](images/Day2-流水稿/f351.jpg)
+![Quality State-of-the-art Multi-hop Reasoning over Unstructured Data](images/Day2/f351.jpg)
 
 画面 [1:27:11](https://youtu.be/SEtvVtmC9rs?t=5231)：Quality State-of-the-art Multi-hop Reasoning over Unstructured Data
 
@@ -428,7 +428,7 @@ Arthur Apalis 开始 Data Engineering for AI 演讲，题目为 dbt Projects、S
 - [1:28:37](https://youtu.be/SEtvVtmC9rs?t=5317) OfficeQA Pro 使用严格的确定性评判器、无误差容限；各方法都超过基线但差距较小
 - [1:28:48](https://youtu.be/SEtvVtmC9rs?t=5328) 标准 RAG 对很多问题已经够用，agent 只在需要时切换到 Analytical Search；当问题需要整个语料时，方法比所用模型更重要
 
-![Quality State-of-the-art Multi-hop Reasoning over Unstructured Data](images/Day2-流水稿/f351.jpg)
+![Quality State-of-the-art Multi-hop Reasoning over Unstructured Data](images/Day2/f351.jpg)
 
 画面 [1:27:11](https://youtu.be/SEtvVtmC9rs?t=5231)：Quality State-of-the-art Multi-hop Reasoning over Unstructured Data
 
@@ -462,7 +462,7 @@ Arthur Apalis 开始 Data Engineering for AI 演讲，题目为 dbt Projects、S
 - [1:34:12](https://youtu.be/SEtvVtmC9rs?t=5652) 整页流程总结：Ingest（External Stage、Internal Stage、Openflow）→ Transform（解析与 AI 函数富化）→ Materialize（Cortex Search 的 Searchable 数据或表/视图的 Queryable 数据）→ Apply（Agents、应用、Dashboards）
 - [1:34:45](https://youtu.be/SEtvVtmC9rs?t=5685) 整个流程从摄取到 agent 都在 Snowflake 平台内，统一治理与成本模型，无需交付到其他平台，更易管理
 
-![Native Unstructured Data Processing](images/Day2-流水稿/f377.jpg)
+![Native Unstructured Data Processing](images/Day2/f377.jpg)
 
 画面 [1:34:09](https://youtu.be/SEtvVtmC9rs?t=5649)：Native Unstructured Data Processing
 
@@ -487,7 +487,7 @@ Arthur Apalis 开始 Data Engineering for AI 演讲，题目为 dbt Projects、S
 - [1:38:41](https://youtu.be/SEtvVtmC9rs?t=5921) agent 先展示执行计划，再对结果集做剪枝，然后通过 SQL 调用 AI 函数
 - [1:38:52](https://youtu.be/SEtvVtmC9rs?t=5932) 响应是基于全部相关文档（而非仅 top 结果）生成的 2025 年逐月出版物图表，如 Topic Evolution Insights 所示
 
-![Running It In Production](images/Day2-流水稿/f330.jpg)
+![Running It In Production](images/Day2/f330.jpg)
 
 画面 [1:16:45](https://youtu.be/SEtvVtmC9rs?t=4605)：Running It In Production
 
@@ -530,7 +530,7 @@ Sujan Ghosh（Principal Support Engineer）讲解如何构建、运行并评估 
 - [1:49:08](https://youtu.be/SEtvVtmC9rs?t=6548) 第三部分讲如何运行 agent，并借助 observability 和 evaluation 追踪、评估 agent 的每一步
 - [1:49:18](https://youtu.be/SEtvVtmC9rs?t=6558) 最后讲如何在你已有的项目中实现同样的方案
 
-![BUILDING, GROUNDING AND EVALUATING AI AGENTS ON SNOWFLAKE](images/Day2-流水稿/f454.jpg)
+![BUILDING, GROUNDING AND EVALUATING AI AGENTS ON SNOWFLAKE](images/Day2/f454.jpg)
 
 画面 [1:48:18](https://youtu.be/SEtvVtmC9rs?t=6498)：BUILDING, GROUNDING AND EVALUATING AI AGENTS ON SNOWFLAKE
 
@@ -540,7 +540,7 @@ Sujan Ghosh（Principal Support Engineer）讲解如何构建、运行并评估 
 - [1:49:26](https://youtu.be/SEtvVtmC9rs?t=6566) 通过 YAML / JSON 定义 agent spec：Model 指定编排用 LLM（如 auto 或 claude-sonnet-4-6）；Instructions 分三类：system（角色定位）、orchestration（工具路由）、response（输出格式）
 - [1:49:29](https://youtu.be/SEtvVtmC9rs?t=6569) Cortex Agents 是一个 LLM orchestrator，是 Snowflake 中的一个对象，自带 RBAC、版本和 traces
 
-![What is a Cortex Agent?](images/Day2-流水稿/f460.jpg)
+![What is a Cortex Agent?](images/Day2/f460.jpg)
 
 画面 [1:49:26](https://youtu.be/SEtvVtmC9rs?t=6566)：What is a Cortex Agent?
 
@@ -559,11 +559,11 @@ Sujan Ghosh（Principal Support Engineer）讲解如何构建、运行并评估 
 - [1:52:48](https://youtu.be/SEtvVtmC9rs?t=6768) 组织使用的业务术语、同义词、已验证查询等以 YAML 文件形式捕获在 semantic view 中
 - [1:53:02](https://youtu.be/SEtvVtmC9rs?t=6782) 使用 semantic view 的原因：同一问题被反复提问时应返回相同的确定性答案，而不是猜测
 
-![Tool: Cortex Analyst and semantic views](images/Day2-流水稿/f462.jpg)
+![Tool: Cortex Analyst and semantic views](images/Day2/f462.jpg)
 
 画面 [1:51:46](https://youtu.be/SEtvVtmC9rs?t=6706)：Tool: Cortex Analyst and semantic views
 
-![Tool: Cortex Sense, Business Ontology and Semantic Views](images/Day2-流水稿/f464.jpg)
+![Tool: Cortex Sense, Business Ontology and Semantic Views](images/Day2/f464.jpg)
 
 画面 [1:53:14](https://youtu.be/SEtvVtmC9rs?t=6794)：Tool: Cortex Sense, Business Ontology and Semantic Views
 
@@ -581,7 +581,7 @@ Sujan Ghosh（Principal Support Engineer）讲解如何构建、运行并评估 
 - [1:53:21](https://youtu.be/SEtvVtmC9rs?t=6801) 讲者提出疑问：表和 schema 那么多，不可能为每张表都创建 semantic view
 - [1:53:34](https://youtu.be/SEtvVtmC9rs?t=6814) 为此 Snowflake 推出新功能 Cortex Sense 和 Business Ontology，今天刚进入 public preview 并陆续推出，预计到一月中旬对所有客户完全可用
 
-![Tool: Cortex Sense, Business Ontology and Semantic Views](images/Day2-流水稿/f464.jpg)
+![Tool: Cortex Sense, Business Ontology and Semantic Views](images/Day2/f464.jpg)
 
 画面 [1:53:14](https://youtu.be/SEtvVtmC9rs?t=6794)：Tool: Cortex Sense, Business Ontology and Semantic Views
 
@@ -592,7 +592,7 @@ Sujan Ghosh（Principal Support Engineer）讲解如何构建、运行并评估 
 - [1:54:30](https://youtu.be/SEtvVtmC9rs?t=6870) Cortex Sense 通过阅读所有文档学习，将 draft ontology 呈现给 Business Ontology
 - [1:54:45](https://youtu.be/SEtvVtmC9rs?t=6885) Business Ontology 是定义所有业务术语的单一仓库，是业务实体及其关系的受治理模型，以概念化、有组织的方式覆盖整个业务域
 
-![Tool: Cortex Sense, Business Ontology and Semantic Views](images/Day2-流水稿/f464.jpg)
+![Tool: Cortex Sense, Business Ontology and Semantic Views](images/Day2/f464.jpg)
 
 画面 [1:53:14](https://youtu.be/SEtvVtmC9rs?t=6794)：Tool: Cortex Sense, Business Ontology and Semantic Views
 
@@ -605,7 +605,7 @@ Sujan Ghosh（Principal Support Engineer）讲解如何构建、运行并评估 
 - [1:56:28](https://youtu.be/SEtvVtmC9rs?t=6988) 性能也更好：Cortex 引擎只使用单一索引，没有 subagent 参与，因此没有多 subagent 带来的延迟，回答更快
 - [1:56:46](https://youtu.be/SEtvVtmC9rs?t=7006) 结论：需要规模化并在不同团队间共享同一套术语时，就应使用 Cortex Sense 和 Business Ontology
 
-![Tool: Cortex Search and RAG](images/Day2-流水稿/f466.jpg)
+![Tool: Cortex Search and RAG](images/Day2/f466.jpg)
 
 画面 [1:57:01](https://youtu.be/SEtvVtmC9rs?t=7021)：Tool: Cortex Search and RAG
 
@@ -625,7 +625,7 @@ Sujan Ghosh（Principal Support Engineer）讲解如何构建、运行并评估 
 - [1:58:27](https://youtu.be/SEtvVtmC9rs?t=7107) RAG 即 Retrieve、Augment、Generate：用户提问针对组织特定文档时，先检索这些文档作为上下文传给 LLM，由 LLM 只基于选中的文档生成答案。
 - [1:59:16](https://youtu.be/SEtvVtmC9rs?t=7156) 使用 Cortex Search service 时，chunking 最关键，chunk 大小建议约 500 字符。
 
-![Tool: Cortex Search and RAG](images/Day2-流水稿/f466.jpg)
+![Tool: Cortex Search and RAG](images/Day2/f466.jpg)
 
 画面 [1:57:01](https://youtu.be/SEtvVtmC9rs?t=7021)：Tool: Cortex Search and RAG
 
@@ -636,7 +636,7 @@ Sujan Ghosh（Principal Support Engineer）讲解如何构建、运行并评估 
 - [1:59:26](https://youtu.be/SEtvVtmC9rs?t=7166) Cortex Agent 还可使用自定义工具（procedure/UDF）、Charts（data_to_chart）、Web search（公共网页）、Code execution（sandbox 中的 Python）等。
 - [2:00:14](https://youtu.be/SEtvVtmC9rs?t=7214) Code execution 工具用于 agent 回答前在 sandbox 中执行 Python 做临时计算。
 
-![Tool: MCP and others](images/Day2-流水稿/f469.jpg)
+![Tool: MCP and others](images/Day2/f469.jpg)
 
 画面 [1:59:31](https://youtu.be/SEtvVtmC9rs?t=7171)：Tool: MCP and others
 
@@ -654,11 +654,11 @@ Sujan Ghosh（Principal Support Engineer）讲解如何构建、运行并评估 
 - [2:02:54](https://youtu.be/SEtvVtmC9rs?t=7374) Evaluation 对 agent 的答案打 0 到 1 的分数，满意即可上线生产。
 - [2:03:10](https://youtu.be/SEtvVtmC9rs?t=7390) 不满意则回到版本，修改 prompt、model、tool 或 instruction，循环直到得到期望答案。
 
-![Architecture: AI agents on Snowflake](images/Day2-流水稿/f474.jpg)
+![Architecture: AI agents on Snowflake](images/Day2/f474.jpg)
 
 画面 [2:00:28](https://youtu.be/SEtvVtmC9rs?t=7228)：Architecture: AI agents on Snowflake
 
-![Taking an agent to production: Four steps](images/Day2-流水稿/f476.jpg)
+![Taking an agent to production: Four steps](images/Day2/f476.jpg)
 
 画面 [2:02:06](https://youtu.be/SEtvVtmC9rs?t=7326)：Taking an agent to production: Four steps
 
@@ -676,15 +676,15 @@ Sujan Ghosh（Principal Support Engineer）讲解如何构建、运行并评估 
 - [2:05:58](https://youtu.be/SEtvVtmC9rs?t=7558) Custom tool 三步：CREATE OR REPLACE PROCEDURE 写逻辑（示例 ORDER_STATUS 查询订单状态），GRANT USAGE 授权给角色，再像其他工具一样配置进 agent。
 - [2:06:17](https://youtu.be/SEtvVtmC9rs?t=7577) Custom tool 的定位：当其他工具覆盖不到特定场景时才需要自己写。
 
-![Creating an agent: Three ways](images/Day2-流水稿/f480.jpg)
+![Creating an agent: Three ways](images/Day2/f480.jpg)
 
 画面 [2:03:29](https://youtu.be/SEtvVtmC9rs?t=7409)：Creating an agent: Three ways
 
-![Create an agent with SQL](images/Day2-流水稿/f486.jpg)
+![Create an agent with SQL](images/Day2/f486.jpg)
 
 画面 [2:03:59](https://youtu.be/SEtvVtmC9rs?t=7439)：Create an agent with SQL
 
-![Create and call an agent with the REST API](images/Day2-流水稿/f487.jpg)
+![Create and call an agent with the REST API](images/Day2/f487.jpg)
 
 画面 [2:05:09](https://youtu.be/SEtvVtmC9rs?t=7509)：Create and call an agent with the REST API
 
@@ -709,27 +709,27 @@ Sujan Ghosh（Principal Support Engineer）讲解如何构建、运行并评估 
 - [2:10:00](https://youtu.be/SEtvVtmC9rs?t=7800) UI 中右键 worksheet 也可创建 semantic view，共三种方式：Create with CoCo（推荐，自动发现 schema 生成）、Create with Autopilot（分步向导，无需 YAML）、Start blank（直接写 YAML）。
 - [2:10:15](https://youtu.be/SEtvVtmC9rs?t=7815) 语义视图是静态的，只覆盖已定义的数值计算；缺失的内容不会给出答案。
 
-![Custom tools: Agent calls procedure or UDF](images/Day2-流水稿/f490.jpg)
+![Custom tools: Agent calls procedure or UDF](images/Day2/f490.jpg)
 
 画面 [2:05:40](https://youtu.be/SEtvVtmC9rs?t=7540)：Custom tools: Agent calls procedure or UDF
 
-![DEMO: ACME RETAIL ASSISTANT](images/Day2-流水稿/f491.jpg)
+![DEMO: ACME RETAIL ASSISTANT](images/Day2/f491.jpg)
 
 画面 [2:06:28](https://youtu.be/SEtvVtmC9rs?t=7588)：DEMO: ACME RETAIL ASSISTANT
 
-![The demo scenario: Acme Retail Assistant](images/Day2-流水稿/f494.jpg)
+![The demo scenario: Acme Retail Assistant](images/Day2/f494.jpg)
 
 画面 [2:06:50](https://youtu.be/SEtvVtmC9rs?t=7610)：The demo scenario: Acme Retail Assistant
 
-![The demo data: 3 tables and 5 policy documents](images/Day2-流水稿/f496.jpg)
+![The demo data: 3 tables and 5 policy documents](images/Day2/f496.jpg)
 
 画面 [2:07:41](https://youtu.be/SEtvVtmC9rs?t=7661)：The demo data: 3 tables and 5 policy documents
 
-![BUILDING THE AGENT'S TOOLS](images/Day2-流水稿/f498.jpg)
+![BUILDING THE AGENT'S TOOLS](images/Day2/f498.jpg)
 
 画面 [2:08:10](https://youtu.be/SEtvVtmC9rs?t=7690)：BUILDING THE AGENT'S TOOLS
 
-![1.](images/Day2-流水稿/f500.jpg)
+![1.](images/Day2/f500.jpg)
 
 画面 [2:08:20](https://youtu.be/SEtvVtmC9rs?t=7700)：1. Structured data: Semantic view RETAIL_ANALYTICS
 
@@ -754,15 +754,15 @@ Sujan Ghosh（Principal Support Engineer）讲解如何构建、运行并评估 
 - [2:14:07](https://youtu.be/SEtvVtmC9rs?t=8047) 加 POLICY_TYPE=Warranty 的 filter 后，只返回 Acme Retail Product Warranty Policy 的正确结果（如 Acme Protect 延保内容）。
 - [2:14:14](https://youtu.be/SEtvVtmC9rs?t=8054) 至此已创建两个工具：Semantic View 和 Cortex Search 服务（POLICY_SEARCH）。
 
-![Agent_demo_sfcsupport2.sql](images/Day2-流水稿/f504.jpg)
+![Agent_demo_sfcsupport2.sql](images/Day2/f504.jpg)
 
 画面 [2:08:51](https://youtu.be/SEtvVtmC9rs?t=7731)：Agent_demo_sfcsupport2.sql
 
-![RETAIL_ASSISTANT › Retail_analytics_eval](images/Day2-流水稿/f508.jpg)
+![RETAIL_ASSISTANT › Retail_analytics_eval](images/Day2/f508.jpg)
 
 画面 [2:09:45](https://youtu.be/SEtvVtmC9rs?t=7785)：RETAIL_ASSISTANT › Retail_analytics_eval
 
-![3.](images/Day2-流水稿/f524.jpg)
+![3.](images/Day2/f524.jpg)
 
 画面 [2:12:25](https://youtu.be/SEtvVtmC9rs?t=7945)：3. Improving search results: Attributes and Filters
 
@@ -780,19 +780,19 @@ Sujan Ghosh（Principal Support Engineer）讲解如何构建、运行并评估 
 - [2:14:43](https://youtu.be/SEtvVtmC9rs?t=8083) 指令路由规则：数值类问题（counts、revenue、returns）走 retail_data → Cortex Analyst；规则类问题（return window、fees、warranty）走 policy_docs → Cortex Search；两类都涉及时先用 retail_data，再用 policy_docs，最后合并回答。
 - [2:14:48](https://youtu.be/SEtvVtmC9rs?t=8088) 其他指令：System 设定为 Acme Retail 运营助手（2025 数据）；Response 要求简短表格、引用确切规则并注明文档来源；示例问题为 2025 Q3 电子品类退货单数及退货窗口。
 
-![Cortex Search > Playground](images/Day2-流水稿/f534.jpg)
+![Cortex Search > Playground](images/Day2/f534.jpg)
 
 画面 [2:14:07](https://youtu.be/SEtvVtmC9rs?t=8047)：Cortex Search > Playground
 
-![3.](images/Day2-流水稿/f536.jpg)
+![3.](images/Day2/f536.jpg)
 
 画面 [2:14:17](https://youtu.be/SEtvVtmC9rs?t=8057)：3. Improving search results: Attributes and Filters
 
-![RUNNING THE AGENT](images/Day2-流水稿/f538.jpg)
+![RUNNING THE AGENT](images/Day2/f538.jpg)
 
 画面 [2:14:26](https://youtu.be/SEtvVtmC9rs?t=8066)：RUNNING THE AGENT
 
-![4.](images/Day2-流水稿/f542.jpg)
+![4.](images/Day2/f542.jpg)
 
 画面 [2:14:48](https://youtu.be/SEtvVtmC9rs?t=8088)：4. The agent: Tools and Instructions
 
@@ -803,7 +803,7 @@ Sujan Ghosh（Principal Support Engineer）讲解如何构建、运行并评估 
 - [2:15:36](https://youtu.be/SEtvVtmC9rs?t=8136) Response instructions 要求简洁、数值结果用表格、退货率以百分比报告、引用 policy_docs。
 - [2:15:40](https://youtu.be/SEtvVtmC9rs?t=8140) 指令中还设置了 token budget（orchestration budget），避免 agent 无限运行。
 
-![RETAIL_ASSISTANT](images/Day2-流水稿/f544.jpg)
+![RETAIL_ASSISTANT](images/Day2/f544.jpg)
 
 画面 [2:15:21](https://youtu.be/SEtvVtmC9rs?t=8121)：RETAIL_ASSISTANT
 
@@ -824,11 +824,11 @@ Sujan Ghosh（Principal Support Engineer）讲解如何构建、运行并评估 
 - [2:17:33](https://youtu.be/SEtvVtmC9rs?t=8253) 发布到 production 前先在 staging 测试；出问题可随时回滚。
 - [2:18:42](https://youtu.be/SEtvVtmC9rs?t=8322) SHOW VERSIONS 显示 RETAIL_ASSISTANT 目前有三个版本，分别标记为 production 和 staging，staging 为默认版本。
 
-![Agent_demo_Building_Grounding_Evaluating_AI_Agents_2026-11-28.sql](images/Day2-流水稿/f550.jpg)
+![Agent_demo_Building_Grounding_Evaluating_AI_Agents_2026-11-28.sql](images/Day2/f550.jpg)
 
 画面 [2:16:47](https://youtu.be/SEtvVtmC9rs?t=8207)：Agent_demo_Building_Grounding_Evaluating_AI_Agents_2026-11-28.sql
 
-![5.](images/Day2-流水稿/f552.jpg)
+![5.](images/Day2/f552.jpg)
 
 画面 [2:17:04](https://youtu.be/SEtvVtmC9rs?t=8224)：5. Versions: Release a change in agent without ri
 
@@ -841,7 +841,7 @@ Sujan Ghosh（Principal Support Engineer）讲解如何构建、运行并评估 
 - [2:18:13](https://youtu.be/SEtvVtmC9rs?t=8293) 应以真实角色测试，而非 ACCOUNTADMIN。
 - [2:18:52](https://youtu.be/SEtvVtmC9rs?t=8332) 演示从三种界面运行 agent，首先是 SQL worksheet：使用 DATA_AGENT 函数执行 agent，传入用户问题（如 Electronics Q3 2025 退货数量与退货窗口），用 LATERAL FLATTEN 解析返回 JSON 中的 text 内容。
 
-![6.](images/Day2-流水稿/f554.jpg)
+![6.](images/Day2/f554.jpg)
 
 画面 [2:17:48](https://youtu.be/SEtvVtmC9rs?t=8268)：6. Access: What a user's role needs
 
@@ -864,15 +864,15 @@ Sujan Ghosh（Principal Support Engineer）讲解如何构建、运行并评估 
 - [2:21:16](https://youtu.be/SEtvVtmC9rs?t=8476) 用 Execute AI Evaluation 表函数评估回答是否正确，获取评估数据
 - [2:21:26](https://youtu.be/SEtvVtmC9rs?t=8486) Demo 示例展示每个问题消耗的 credits 和总耗时
 
-![New Chat](images/Day2-流水稿/f557.jpg)
+![New Chat](images/Day2/f557.jpg)
 
 画面 [2:19:53](https://youtu.be/SEtvVtmC9rs?t=8393)：New Chat
 
-![Electronics Returns Q3 2025 and Policy](images/Day2-流水稿/f560.jpg)
+![Electronics Returns Q3 2025 and Policy](images/Day2/f560.jpg)
 
 画面 [2:20:09](https://youtu.be/SEtvVtmC9rs?t=8409)：Electronics Returns Q3 2025 and Policy
 
-![Part 3 Overview: Observe and evaluate the agent](images/Day2-流水稿/f566.jpg)
+![Part 3 Overview: Observe and evaluate the agent](images/Day2/f566.jpg)
 
 画面 [2:20:41](https://youtu.be/SEtvVtmC9rs?t=8441)：Part 3 Overview: Observe and evaluate the agent
 
@@ -884,7 +884,7 @@ Sujan Ghosh（Principal Support Engineer）讲解如何构建、运行并评估 
 - [2:22:20](https://youtu.be/SEtvVtmC9rs?t=8540) 层级关系：Thread 对应整段对话，Turn 对应单个问题，Span 是每个问题内的具体活动
 - [2:22:34](https://youtu.be/SEtvVtmC9rs?t=8554) 观测数据可展示 trace、成本、错误、版本和延迟
 
-![7.](images/Day2-流水稿/f568.jpg)
+![7.](images/Day2/f568.jpg)
 
 画面 [2:21:44](https://youtu.be/SEtvVtmC9rs?t=8504)：7. Observability: What happened, how long, how much
 
@@ -895,7 +895,7 @@ Sujan Ghosh（Principal Support Engineer）讲解如何构建、运行并评估 
 - [2:23:43](https://youtu.be/SEtvVtmC9rs?t=8623) 三个问题分别来自 CoWork、Agent Studio 和 SQL Worksheet，结果中 interface 字段标识来源（cowork、agent_admin_ui、sql_function）
 - [2:23:53](https://youtu.be/SEtvVtmC9rs?t=8633) 查询结果同时显示每个问题的 token 用量、token credits 和延迟（如 12.3s、11.4s）
 
-![Agent_demo_Building_Grounding_Evaluating_AI_Agents_2026-11-28.sql](images/Day2-流水稿/f576.jpg)
+![Agent_demo_Building_Grounding_Evaluating_AI_Agents_2026-11-28.sql](images/Day2/f576.jpg)
 
 画面 [2:23:45](https://youtu.be/SEtvVtmC9rs?t=8625)：Agent_demo_Building_Grounding_Evaluating_AI_Agents_2026-11-28.sql
 
@@ -912,11 +912,11 @@ Sujan Ghosh（Principal Support Engineer）讲解如何构建、运行并评估 
 - [2:26:26](https://youtu.be/SEtvVtmC9rs?t=8786) 结论：token cost 为 0 说明模型根本没有执行，原因要么是模型不可用，要么是用户没有模型访问权限（本例是未授权）
 - [2:26:41](https://youtu.be/SEtvVtmC9rs?t=8801) 以上即用 AI observability events 表函数做 troubleshooting 的完整流程
 
-![Agent_demo_Building_Grounding_Evaluating_AI_Agents_2026-11-28.sql](images/Day2-流水稿/f584.jpg)
+![Agent_demo_Building_Grounding_Evaluating_AI_Agents_2026-11-28.sql](images/Day2/f584.jpg)
 
 画面 [2:25:29](https://youtu.be/SEtvVtmC9rs?t=8729)：Agent_demo_Building_Grounding_Evaluating_AI_Agents_2026-11-28.sql
 
-![Agent_demo_Building_Grounding_Evaluating_](images/Day2-流水稿/f592.jpg)
+![Agent_demo_Building_Grounding_Evaluating_](images/Day2/f592.jpg)
 
 画面 [2:26:11](https://youtu.be/SEtvVtmC9rs?t=8771)：Agent_demo_Building_Grounding_Evaluating_
 
@@ -938,15 +938,15 @@ Sujan Ghosh（Principal Support Engineer）讲解如何构建、运行并评估 
 - [2:29:32](https://youtu.be/SEtvVtmC9rs?t=8972) 对比 agent 回答与 ground truth：agent 回答中缺少 'out of 600' 这一信息，因此正确性得分为 67%
 - [2:29:48](https://youtu.be/SEtvVtmC9rs?t=8988) 在对 agent 回答满意之前，要持续评估并调整 agent 的指令和模型，测试充分后才能发布到生产
 
-![-- SLIDE 22: tools and instructions (hybrid question)](images/Day2-流水稿/f572.jpg)
+![-- SLIDE 22: tools and instructions (hybrid question)](images/Day2/f572.jpg)
 
 画面 [2:22:52](https://youtu.be/SEtvVtmC9rs?t=8572)：-- SLIDE 22: tools and instructions (hybrid question)
 
-![8.](images/Day2-流水稿/f599.jpg)
+![8.](images/Day2/f599.jpg)
 
 画面 [2:26:58](https://youtu.be/SEtvVtmC9rs?t=8818)：8. Evaluation: Test the agent before you ship it
 
-![Evaluation results: What the scores mean](images/Day2-流水稿/f602.jpg)
+![Evaluation results: What the scores mean](images/Day2/f602.jpg)
 
 画面 [2:27:47](https://youtu.be/SEtvVtmC9rs?t=8867)：Evaluation results: What the scores mean
 
@@ -956,19 +956,19 @@ Sujan Ghosh（Principal Support Engineer）讲解如何构建、运行并评估 
 - [2:30:01](https://youtu.be/SEtvVtmC9rs?t=9001) 全场总结：先构建语义层和各类工具（Semantic View、MCP Connector、Cortex Search 等 grounding 数据），再创建带编排指令与模型的 agent
 - [2:30:17](https://youtu.be/SEtvVtmC9rs?t=9017) 发布流程：给版本、授权、运行、评估答案正确性，满意后再发布到生产环境；随后进入问答环节
 
-![Part 3 Overview: Observe and evaluate the agent](images/Day2-流水稿/f604.jpg)
+![Part 3 Overview: Observe and evaluate the agent](images/Day2/f604.jpg)
 
 画面 [2:28:04](https://youtu.be/SEtvVtmC9rs?t=8884)：Part 3 Overview: Observe and evaluate the agent
 
-![Agent_demo_Building_Grounding_Evaluating_AI_Agents_2026-11-28.sql](images/Day2-流水稿/f605.jpg)
+![Agent_demo_Building_Grounding_Evaluating_AI_Agents_2026-11-28.sql](images/Day2/f605.jpg)
 
 画面 [2:28:18](https://youtu.be/SEtvVtmC9rs?t=8898)：Agent_demo_Building_Grounding_Evaluating_AI_Agents_2026-11-28.sql
 
-![Agent_demo_sfcsupport2.sql](images/Day2-流水稿/f608.jpg)
+![Agent_demo_sfcsupport2.sql](images/Day2/f608.jpg)
 
 画面 [2:28:29](https://youtu.be/SEtvVtmC9rs?t=8909)：Agent_demo_sfcsupport2.sql
 
-![Takeaways](images/Day2-流水稿/f616.jpg)
+![Takeaways](images/Day2/f616.jpg)
 
 画面 [2:29:54](https://youtu.be/SEtvVtmC9rs?t=8994)：Takeaways
 
@@ -995,19 +995,19 @@ Sujan Ghosh（Principal Support Engineer）讲解如何构建、运行并评估 
 - [2:39:03](https://youtu.be/SEtvVtmC9rs?t=9543) 即使集中也不够，还需关联各类信息并教 agent 解读，否则出现 Context Silo 问题。
 - [2:39:13](https://youtu.be/SEtvVtmC9rs?t=9553) 画面：上下文散落在 Databases、Cloud Storage、Code & Repositories 等各处，把原始元数据转成可用上下文需持续投入。
 
-![DATA DISCOVERY AND SEMANTIC CONTEXT FOR AGENTIC AI WITH HORIZON CATALOG](images/Day2-流水稿/f635.jpg)
+![DATA DISCOVERY AND SEMANTIC CONTEXT FOR AGENTIC AI WITH HORIZON CATALOG](images/Day2/f635.jpg)
 
 画面 [2:34:47](https://youtu.be/SEtvVtmC9rs?t=9287)：DATA DISCOVERY AND SEMANTIC CONTEXT FOR AGENTIC AI WITH HORIZON CATALOG
 
-![Enabling your AI Agents to give answers and take actions you can trust](images/Day2-流水稿/f638.jpg)
+![Enabling your AI Agents to give answers and take actions you can trust](images/Day2/f638.jpg)
 
 画面 [2:35:42](https://youtu.be/SEtvVtmC9rs?t=9342)：Enabling your AI Agents to give answers and take actions you can trust
 
-![What you want to do is simple](images/Day2-流水稿/f643.jpg)
+![What you want to do is simple](images/Day2/f643.jpg)
 
 画面 [2:36:51](https://youtu.be/SEtvVtmC9rs?t=9411)：What you want to do is simple
 
-![AI struggles with enterprise context](images/Day2-流水稿/f648.jpg)
+![AI struggles with enterprise context](images/Day2/f648.jpg)
 
 画面 [2:38:30](https://youtu.be/SEtvVtmC9rs?t=9510)：AI struggles with enterprise context
 
@@ -1024,23 +1024,23 @@ Sujan Ghosh（Principal Support Engineer）讲解如何构建、运行并评估 
 - [2:42:36](https://youtu.be/SEtvVtmC9rs?t=9756) 第三步 Activate：将上下文分发给人类、BI、AI 等多种消费者。
 - [2:42:51](https://youtu.be/SEtvVtmC9rs?t=9771) Horizon Context 解决 Context Silo 问题：统一收集、增强为洞察、再分发。
 
-![Why AI needs your context](images/Day2-流水稿/f645.jpg)
+![Why AI needs your context](images/Day2/f645.jpg)
 
 画面 [2:37:21](https://youtu.be/SEtvVtmC9rs?t=9441)：Why AI needs your context
 
-![Select Star](images/Day2-流水稿/f652.jpg)
+![Select Star](images/Day2/f652.jpg)
 
 画面 [2:39:31](https://youtu.be/SEtvVtmC9rs?t=9571)：Select Star
 
-![Horizon Catalog](images/Day2-流水稿/f654.jpg)
+![Horizon Catalog](images/Day2/f654.jpg)
 
 画面 [2:40:27](https://youtu.be/SEtvVtmC9rs?t=9627)：Horizon Catalog
 
-![Snowflake Horizon Catalog: Built for Trusted Answers](images/Day2-流水稿/f656.jpg)
+![Snowflake Horizon Catalog: Built for Trusted Answers](images/Day2/f656.jpg)
 
 画面 [2:40:56](https://youtu.be/SEtvVtmC9rs?t=9656)：Snowflake Horizon Catalog: Built for Trusted Answers
 
-![Introducing Horizon Context](images/Day2-流水稿/f658.jpg)
+![Introducing Horizon Context](images/Day2/f658.jpg)
 
 画面 [2:41:36](https://youtu.be/SEtvVtmC9rs?t=9696)：Introducing Horizon Context
 
@@ -1052,11 +1052,11 @@ Sujan Ghosh（Principal Support Engineer）讲解如何构建、运行并评估 
 - [2:44:22](https://youtu.be/SEtvVtmC9rs?t=9862) 采集后 Universal Search 与 Horizon Catalog 可展示 Snowflake 之外的数据，如 Power BI 血缘、dbt 模型服务 Tableau 报表、Postgres 数据源，全部在单一界面呈现。
 - [2:44:38](https://youtu.be/SEtvVtmC9rs?t=9878) agent 或人类都能通过搜索获取整个数据资产的上下文。
 
-![Collect: leverage built-in connectors to ingest metadata & logs](images/Day2-流水稿/f659.jpg)
+![Collect: leverage built-in connectors to ingest metadata & logs](images/Day2/f659.jpg)
 
 画面 [2:43:10](https://youtu.be/SEtvVtmC9rs?t=9790)：Collect: leverage built-in connectors to ingest metadata & logs
 
-![Browse and Search Across Your Entire Data Estate](images/Day2-流水稿/f663.jpg)
+![Browse and Search Across Your Entire Data Estate](images/Day2/f663.jpg)
 
 画面 [2:44:23](https://youtu.be/SEtvVtmC9rs?t=9863)：Browse and Search Across Your Entire Data Estate
 
@@ -1075,15 +1075,15 @@ Sujan Ghosh（Principal Support Engineer）讲解如何构建、运行并评估 
 - [2:48:49](https://youtu.be/SEtvVtmC9rs?t=10129) AI 会建议描述、PII 分类、tags、列级血缘、质量检查及 Semantic View Autopilot。
 - [2:49:21](https://youtu.be/SEtvVtmC9rs?t=10161) 总体模式是 "AI suggests, people certify"，人类 steward 始终在环审批或编辑。
 
-![How Snowflake enriches context](images/Day2-流水稿/f665.jpg)
+![How Snowflake enriches context](images/Day2/f665.jpg)
 
 画面 [2:44:58](https://youtu.be/SEtvVtmC9rs?t=9898)：How Snowflake enriches context
 
-![Enrich:End-to-end Lineage](images/Day2-流水稿/f672.jpg)
+![Enrich:End-to-end Lineage](images/Day2/f672.jpg)
 
 画面 [2:47:02](https://youtu.be/SEtvVtmC9rs?t=10022)：Enrich:End-to-end Lineage
 
-![Enrich: Semantic model understanding](images/Day2-流水稿/f680.jpg)
+![Enrich: Semantic model understanding](images/Day2/f680.jpg)
 
 画面 [2:48:01](https://youtu.be/SEtvVtmC9rs?t=10081)：Enrich: Semantic model understanding
 
@@ -1129,7 +1129,7 @@ Sujan Ghosh（Principal Support Engineer）讲解如何构建、运行并评估 
 - [2:59:17](https://youtu.be/SEtvVtmC9rs?t=10757) CUSTOMER_ID 列带有 PII 标签和 MASK_PI_STRING 掩码策略，按角色访问时看到掩码后的值。
 - [2:59:33](https://youtu.be/SEtvVtmC9rs?t=10773) 掩码按角色生效：演示者角色看到的是掩码后的乱码而非明文；列描述当前为空。
 
-![Metadata Connectors](images/Day2-流水稿/f661.jpg)
+![Metadata Connectors](images/Day2/f661.jpg)
 
 画面 [2:44:10](https://youtu.be/SEtvVtmC9rs?t=9850)：Metadata Connectors
 
@@ -1141,7 +1141,7 @@ Sujan Ghosh（Principal Support Engineer）讲解如何构建、运行并评估 
 - [3:00:19](https://youtu.be/SEtvVtmC9rs?t=10819) 点击保存后提示“12 descriptions have been saved”，流程为 AI 建议、人工批准；表级别描述同样可用此方式生成。
 - [3:00:32](https://youtu.be/SEtvVtmC9rs?t=10832) 表级别还有 Snowflake 原生自动附带的增强信息：认证标签（certification）、流行度分数，以及 domain（LENDING）和 data layer（MART）等标签，帮助消费者定位数据。
 
-![Enrich: Popularity and Certification](images/Day2-流水稿/f668.jpg)
+![Enrich: Popularity and Certification](images/Day2/f668.jpg)
 
 画面 [2:46:06](https://youtu.be/SEtvVtmC9rs?t=9966)：Enrich: Popularity and Certification
 
@@ -1164,7 +1164,7 @@ Sujan Ghosh（Principal Support Engineer）讲解如何构建、运行并评估 
 - [3:03:26](https://youtu.be/SEtvVtmC9rs?t=11006) Access 页签属于治理功能而非 enrichment：Applied policies 有 MASK_PII_STRING 掩码策略（对风险分析师以外的角色屏蔽 PII 字符串）；Privileges 含 ACCOUNTADMIN/DBT_ROLE 的 OWNERSHIP、TABLEAU_ROLE 的 SELECT；还有近 30 天访问历史。
 - [3:03:28](https://youtu.be/SEtvVtmC9rs?t=11008) 若数据集由 ETL pipeline 管理，Copy history 页签还能看到加载历史；本次演示为一次性创建，故显示 No copies found。
 
-![Enrich:End-to-end Lineage](images/Day2-流水稿/f672.jpg)
+![Enrich:End-to-end Lineage](images/Day2/f672.jpg)
 
 画面 [2:47:02](https://youtu.be/SEtvVtmC9rs?t=10022)：Enrich:End-to-end Lineage
 
@@ -1179,7 +1179,7 @@ Sujan Ghosh（Principal Support Engineer）讲解如何构建、运行并评估 
 - [3:05:36](https://youtu.be/SEtvVtmC9rs?t=11136) 语义视图就绪后可直接到 playground 提问（如“解释这个数据集”），enrichment 立刻见效，无需花大量时间手工构建。
 - [3:05:52](https://youtu.be/SEtvVtmC9rs?t=11152) 回顾：Collect（推拉信息）与 Enrich（Semantic View Autopilot、Lineage、Data Quality、Popularity score 等启发式）已讲完，最后一步是 Activate（激活使用）。
 
-![Enrich: Semantic model understanding](images/Day2-流水稿/f680.jpg)
+![Enrich: Semantic model understanding](images/Day2/f680.jpg)
 
 画面 [2:48:01](https://youtu.be/SEtvVtmC9rs?t=10081)：Enrich: Semantic model understanding
 
@@ -1199,7 +1199,7 @@ Sujan Ghosh（Principal Support Engineer）讲解如何构建、运行并评估 
 - [3:09:04](https://youtu.be/SEtvVtmC9rs?t=11344) Agent 生成了按产品统计月度 arrears 趋势的 SQL，给出业务洞察：商业贷款和中高风险借款人驱动，2025 年 10 月拖欠率 14.1%，拖欠余额 $3.78M。
 - [3:09:20](https://youtu.be/SEtvVtmC9rs?t=11360) certified 标签来自 Enrich 阶段的标记，由此完成从 Collect、Enrich 到 Activate 的闭环，演示结束。
 
-![Browse and Search Across Your Entire Data Estate](images/Day2-流水稿/f663.jpg)
+![Browse and Search Across Your Entire Data Estate](images/Day2/f663.jpg)
 
 画面 [2:44:23](https://youtu.be/SEtvVtmC9rs?t=9863)：Browse and Search Across Your Entire Data Estate
 
@@ -1215,7 +1215,7 @@ Sujan Ghosh（Principal Support Engineer）讲解如何构建、运行并评估 
 - [3:12:19](https://youtu.be/SEtvVtmC9rs?t=11539) 观众提问：Horizon Catalog 是否支持 Iceberg REST specification？回答：原生支持 Iceberg REST Catalog，Snowflake managed 和 externally managed 两种模式都支持。
 - [3:12:42](https://youtu.be/SEtvVtmC9rs?t=11562) Snowflake 文档中有受支持引擎列表，如 Spark、Flink、Trino 等。
 
-![Metadata Connectors](images/Day2-流水稿/f661.jpg)
+![Metadata Connectors](images/Day2/f661.jpg)
 
 画面 [2:44:10](https://youtu.be/SEtvVtmC9rs?t=9850)：Metadata Connectors
 
@@ -1248,23 +1248,23 @@ Sujan Ghosh（Principal Support Engineer）讲解如何构建、运行并评估 
 - [3:22:29](https://youtu.be/SEtvVtmC9rs?t=12149) 五步：1 Onboard Multimodal Data (Access or Ingest)；2 Transform with AI (Extract, Enrich & Store)；3 Enable AI Consumption (Semantics & Context)；4 Activate via Agents (Agents & Orchestration)；5 Share Securely (Data Products, Agents & Collaboration)；外加 Data & AI Governance 贯穿全局
 - [3:24:25](https://youtu.be/SEtvVtmC9rs?t=12265) Components of Collaboration：可共享 Data、Code、Agents、Metadata、Documentation；共享对象包括内部团队及 Clients、Partners、Vendors、Franchises、Regulators；共享应 Secure、Resilient、Automated、Observable、Discoverable、Interoperable、Cost-Effective、Compliant
 
-![How to Build and Share AI-Powered Multimodal Data Products](images/Day2-流水稿/f870.jpg)
+![How to Build and Share AI-Powered Multimodal Data Products](images/Day2/f870.jpg)
 
 画面 [3:13:57](https://youtu.be/SEtvVtmC9rs?t=11637)：How to Build and Share AI-Powered Multimodal Data Products
 
-![Build and Share AI-Powered Multimodal Data Products](images/Day2-流水稿/f878.jpg)
+![Build and Share AI-Powered Multimodal Data Products](images/Day2/f878.jpg)
 
 画面 [3:15:38](https://youtu.be/SEtvVtmC9rs?t=11738)：Build and Share AI-Powered Multimodal Data Products
 
-![Why AI-Powered Multimodal Data Product](images/Day2-流水稿/f882.jpg)
+![Why AI-Powered Multimodal Data Product](images/Day2/f882.jpg)
 
 画面 [3:17:32](https://youtu.be/SEtvVtmC9rs?t=11852)：Why AI-Powered Multimodal Data Product
 
-![The AI + Multimodal Flywheel](images/Day2-流水稿/f884.jpg)
+![The AI + Multimodal Flywheel](images/Day2/f884.jpg)
 
 画面 [3:19:58](https://youtu.be/SEtvVtmC9rs?t=11998)：The AI + Multimodal Flywheel
 
-![What Does It Take to Build?](images/Day2-流水稿/f890.jpg)
+![What Does It Take to Build?](images/Day2/f890.jpg)
 
 画面 [3:22:29](https://youtu.be/SEtvVtmC9rs?t=12149)：What Does It Take to Build?
 
@@ -1282,23 +1282,23 @@ Sujan Ghosh（Principal Support Engineer）讲解如何构建、运行并评估 
 - [3:27:11](https://youtu.be/SEtvVtmC9rs?t=12431) 演示界面为 FreshMart Store Ops Copilot，提供 Get Morning Brief、Key metrics check-in 等自动化及示例问题
 - [3:28:08](https://youtu.be/SEtvVtmC9rs?t=12488) 自然语言问题最终交给 Cortex Agent 处理，它汇总多个源系统给出答案
 
-![Why Collaborate?](images/Day2-流水稿/f886.jpg)
+![Why Collaborate?](images/Day2/f886.jpg)
 
 画面 [3:21:08](https://youtu.be/SEtvVtmC9rs?t=12068)：Why Collaborate?
 
-![Components of Collaboration](images/Day2-流水稿/f892.jpg)
+![Components of Collaboration](images/Day2/f892.jpg)
 
 画面 [3:24:25](https://youtu.be/SEtvVtmC9rs?t=12265)：Components of Collaboration
 
-![BUILDING ON SNOWFLAKE](images/Day2-流水稿/f894.jpg)
+![BUILDING ON SNOWFLAKE](images/Day2/f894.jpg)
 
 画面 [3:24:39](https://youtu.be/SEtvVtmC9rs?t=12279)：BUILDING ON SNOWFLAKE
 
-![The Business Challenge at Metro Flagship](images/Day2-流水稿/f895.jpg)
+![The Business Challenge at Metro Flagship](images/Day2/f895.jpg)
 
 画面 [3:25:04](https://youtu.be/SEtvVtmC9rs?t=12304)：The Business Challenge at Metro Flagship
 
-![Good morning, Somen What insights can I help with?](images/Day2-流水稿/f912.jpg)
+![Good morning, Somen What insights can I help with?](images/Day2/f912.jpg)
 
 画面 [3:27:11](https://youtu.be/SEtvVtmC9rs?t=12431)：Good morning, Somen What insights can I help with?
 
@@ -1321,11 +1321,11 @@ Sujan Ghosh（Principal Support Engineer）讲解如何构建、运行并评估 
 - [3:31:31](https://youtu.be/SEtvVtmC9rs?t=12691) 修冷柜建议：升级至维修商和区域经理，用备用或租赁冷藏挂车过渡；追查为何传感器告警未得到 SOP 要求的 2 小时和 4 小时响应
 - [3:31:31](https://youtu.be/SEtvVtmC9rs?t=12691) 后续可追问：store 104 每日乳制品超标时长/在架率/销售趋势，PRODUCE、BAKERY、FROZEN 是否也受影响，其他门店从 TRK-17 收货的温度合规情况
 
-![The Business Challenge at Metro Flagship](images/Day2-流水稿/f908.jpg)
+![The Business Challenge at Metro Flagship](images/Day2/f908.jpg)
 
 画面 [3:26:59](https://youtu.be/SEtvVtmC9rs?t=12419)：The Business Challenge at Metro Flagship
 
-![The Answer: Evidence-Backed and Actionable](images/Day2-流水稿/f958.jpg)
+![The Answer: Evidence-Backed and Actionable](images/Day2/f958.jpg)
 
 画面 [3:38:44](https://youtu.be/SEtvVtmC9rs?t=13124)：The Answer: Evidence-Backed and Actionable
 
@@ -1349,15 +1349,15 @@ Sujan Ghosh（Principal Support Engineer）讲解如何构建、运行并评估 
 - [3:39:03](https://youtu.be/SEtvVtmC9rs?t=13143) FRESHMART_STORE_OPS_DP 以 zero-copy 方式作为受治理的实时产品共享，包含 Cortex Agent、Semantic View、Cortex Search 服务、安全的 lost-sales UDF 和 6 张精选表，不复制数据、不暴露敏感原始内容
 - [3:40:18](https://youtu.be/SEtvVtmC9rs?t=13218) 所有模态落在同一个加密 stage：CSV → COPY INTO TABLE，IoT NDJSON → VARIANT（alerts 保持 ARRAY），PDF/图片/视频/音频 → 通过 TO_FILE() 存为 FILE 数据类型
 
-![From Challenges to Solutions](images/Day2-流水稿/f942.jpg)
+![From Challenges to Solutions](images/Day2/f942.jpg)
 
 画面 [3:31:54](https://youtu.be/SEtvVtmC9rs?t=12714)：From Challenges to Solutions
 
-![Architecture: One Platform, Every Modality](images/Day2-流水稿/f946.jpg)
+![Architecture: One Platform, Every Modality](images/Day2/f946.jpg)
 
 画面 [3:32:33](https://youtu.be/SEtvVtmC9rs?t=12753)：Architecture: One Platform, Every Modality
 
-![Step 2 | Transform Content into Auditable AI Insights](images/Day2-流水稿/f949.jpg)
+![Step 2 | Transform Content into Auditable AI Insights](images/Day2/f949.jpg)
 
 画面 [3:37:09](https://youtu.be/SEtvVtmC9rs?t=13029)：Step 2 | Transform Content into Auditable AI Insights
 
@@ -1378,7 +1378,7 @@ Sujan Ghosh（Principal Support Engineer）讲解如何构建、运行并评估 
 - [3:41:52](https://youtu.be/SEtvVtmC9rs?t=13312) 画面模态映射表：PDFs → AI_PARSE_DOCUMENT (LAYOUT) → AI_CLASSIFY → AI_EXTRACT → DOC_INSIGHTS；Shelf images → AI_COMPLETE vision + JSON schema → SHELF_AUDIT；CCTV video → AI_COMPLETE gemini-3.7-flash (video) → CCTV_INSIGHTS；Spanish call → AI_TRANSCRIBE → AI_TRANSLATE → AI_REDACT → AI_SENTIMENT / AI_CLASSIFY / AI_FILTER → AI_COMPLETE → CALL_TRANSCRIPTS（受限）→ CALL_INSIGHTS；Reviews → AI_TRANSLATE · AI_SENTIMENT · AI_CLASSIFY · AI_FILTER → REVIEWS_ENRICHED；IoT JSON → FLATTEN / path notation（无需 AI）→ COLD_CHAIN_DAILY。
 - [3:41:59](https://youtu.be/SEtvVtmC9rs?t=13319) 图像与 CCTV 视频用 AI_COMPLETE，音频通话用 AI_TRANSCRIBE，还可做情感分析，产物分别存入独立表。
 
-![Step 2 | Transform Content into Auditable AI Insights](images/Day2-流水稿/f949.jpg)
+![Step 2 | Transform Content into Auditable AI Insights](images/Day2/f949.jpg)
 
 画面 [3:37:09](https://youtu.be/SEtvVtmC9rs?t=13029)：Step 2 | Transform Content into Auditable AI Insights
 
@@ -1414,7 +1414,7 @@ Sujan Ghosh（Principal Support Engineer）讲解如何构建、运行并评估 
 - [3:46:08](https://youtu.be/SEtvVtmC9rs?t=13568) 画面：agent 对 store 104 冷链故障的回答给出修复与再培训建议，并主动提出设置每周一早间全店报告，还展示后续追问示例（如 PRODUCE/BAKERY/FROZEN 是否也受影响）。
 - [3:46:19](https://youtu.be/SEtvVtmC9rs?t=13579) 画面：agent 可通过 Snowflake Intelligence、Agents REST API 或 SNOWFLAKE.CORTEX.DATA_AGENT_RUN 访问；agent 用字面量参数逐店调用 ESTIMATE_LOST_SALES（如 104 Riverside、101 Downtown、108 Lakeview、112 Desert Ridge、117 Harbor Point）。
 
-![The Answer: Evidence-Backed and Actionable](images/Day2-流水稿/f958.jpg)
+![The Answer: Evidence-Backed and Actionable](images/Day2/f958.jpg)
 
 画面 [3:38:44](https://youtu.be/SEtvVtmC9rs?t=13124)：The Answer: Evidence-Backed and Actionable
 
@@ -1431,7 +1431,7 @@ Sujan Ghosh（Principal Support Engineer）讲解如何构建、运行并评估 
 - [3:47:54](https://youtu.be/SEtvVtmC9rs?t=13674) 画面：流程回顾为五步——ONBOARD、UNDERSTAND、CONTEXTUALIZE、ACT、SHARE。
 - [3:48:15](https://youtu.be/SEtvVtmC9rs?t=13695) 回顾近 30 分钟内容：如何接入数据集、理解数据集、用 AI 能力做上下文化、并基于理解做出知情决策和行动，最后是安全共享。
 
-![WHAT DOES IT TAKE TO BUILD & SHARE?](images/Day2-流水稿/f888.jpg)
+![WHAT DOES IT TAKE TO BUILD & SHARE?](images/Day2/f888.jpg)
 
 画面 [3:22:20](https://youtu.be/SEtvVtmC9rs?t=12140)：WHAT DOES IT TAKE TO BUILD & SHARE?
 
@@ -1476,11 +1476,11 @@ Somen 议题收尾后，主持人 Louis 引出下一场：由 Andrew 的高级�
 - [4:01:53](https://youtu.be/SEtvVtmC9rs?t=14513) 通用模型加上随意拼凑的通用上下文，只会得到商品化的输出，无法构成竞争优势。
 - [4:02:04](https://youtu.be/SEtvVtmC9rs?t=14524) 讲 catalog 的意义在于如何构建竞争优势（alpha）。
 
-![Your Data, Your Rules: Horizon Brings Iceberg to Any Storage](images/Day2-流水稿/f1098.jpg)
+![Your Data, Your Rules: Horizon Brings Iceberg to Any Storage](images/Day2/f1098.jpg)
 
 画面 [4:00:46](https://youtu.be/SEtvVtmC9rs?t=14446)：Your Data, Your Rules: Horizon Brings Iceberg to Any Storage
 
-![Why Are We Talking About Catalogs?](images/Day2-流水稿/f1102.jpg)
+![Why Are We Talking About Catalogs?](images/Day2/f1102.jpg)
 
 画面 [4:01:09](https://youtu.be/SEtvVtmC9rs?t=14469)：Why Are We Talking About Catalogs?
 
@@ -1497,11 +1497,11 @@ Somen 议题收尾后，主持人 Louis 引出下一场：由 Andrew 的高级�
 - [4:04:45](https://youtu.be/SEtvVtmC9rs?t=14685) 本次用例聚焦三点：数据随处可用、以 Row Access Policies 和 Dynamic Masking 实现治理与访问控制、存储与出网成本管理（R2 在此登场）。
 - [4:05:18](https://youtu.be/SEtvVtmC9rs?t=14718) 用例设定：一家在美国、欧洲、澳大利亚设有业务单元的跨国组织，需满足数据主权（数据留在各自地理区域）和运营独立（如 COVID 和伊朗战争造成的供应链中断），同时仍需要一个组织级的 AI 分析统一治理视图。
 
-![What You Need for an AI-Ready Platform](images/Day2-流水稿/f1104.jpg)
+![What You Need for an AI-Ready Platform](images/Day2/f1104.jpg)
 
 画面 [4:03:33](https://youtu.be/SEtvVtmC9rs?t=14613)：What You Need for an AI-Ready Platform
 
-![One Multinational Organization.](images/Day2-流水稿/f1109.jpg)
+![One Multinational Organization.](images/Day2/f1109.jpg)
 
 画面 [4:05:19](https://youtu.be/SEtvVtmC9rs?t=14719)：One Multinational Organization. Autonomous Regional Business Units.
 
@@ -1519,11 +1519,11 @@ Somen 议题收尾后，主持人 Louis 引出下一场：由 Andrew 的高级�
 - [4:09:21](https://youtu.be/SEtvVtmC9rs?t=14961) 由一个全局的 Snowflake Horizon Catalog 对接所有本地区域 catalog，全局治理（Row Access Policies、Masking）集中放在 Horizon Catalog 中执行。
 - [4:09:52](https://youtu.be/SEtvVtmC9rs?t=14992) 因为构建在 R2 之上，整个方案受益于 zero copy、zero egress，是两家公司不同能力组合出的独特组合。
 
-![The Standard Snowflake Architecture: Cross-Cloud Replication, Not Zero Copy](images/Day2-流水稿/f1112.jpg)
+![The Standard Snowflake Architecture: Cross-Cloud Replication, Not Zero Copy](images/Day2/f1112.jpg)
 
 画面 [4:06:31](https://youtu.be/SEtvVtmC9rs?t=14791)：The Standard Snowflake Architecture: Cross-Cloud Replication, Not Zero Copy
 
-![Local Writes on R2.](images/Day2-流水稿/f1113.jpg)
+![Local Writes on R2.](images/Day2/f1113.jpg)
 
 画面 [4:07:49](https://youtu.be/SEtvVtmC9rs?t=14869)：Local Writes on R2. Global Governance via Horizon Catalog.
 
@@ -1547,19 +1547,19 @@ Somen 议题收尾后，主持人 Louis 引出下一场：由 Andrew 的高级�
 - [4:13:34](https://youtu.be/SEtvVtmC9rs?t=15214) 说明这一步只是为之前看到的三地区 bucket 写入各业务单元的初始数据。
 - [4:14:09](https://youtu.be/SEtvVtmC9rs?t=15249) EU 也写入成功：order_count 3，total_aud 874.7，event_count 200，avg_latency_ms 29.5，脚本显示 Done!
 
-![Three Regional DuckDB Writers.](images/Day2-流水稿/f1116.jpg)
+![Three Regional DuckDB Writers.](images/Day2/f1116.jpg)
 
 画面 [4:10:09](https://youtu.be/SEtvVtmC9rs?t=15009)：Three Regional DuckDB Writers. Zero Central Bottleneck.
 
-![Settings](images/Day2-流水稿/f1125.jpg)
+![Settings](images/Day2/f1125.jpg)
 
 画面 [4:11:29](https://youtu.be/SEtvVtmC9rs?t=15089)：Settings
 
-![01_seed_au.sql](images/Day2-流水稿/f1129.jpg)
+![01_seed_au.sql](images/Day2/f1129.jpg)
 
 画面 [4:11:48](https://youtu.be/SEtvVtmC9rs?t=15108)：01_seed_au.sql
 
-![/seed_r2_with_duckdb.sh seed all](images/Day2-流水稿/f1138.jpg)
+![/seed_r2_with_duckdb.sh seed all](images/Day2/f1138.jpg)
 
 画面 [4:13:05](https://youtu.be/SEtvVtmC9rs?t=15185)：/seed_r2_with_duckdb.sh seed all
 
@@ -1588,15 +1588,15 @@ Somen 议题收尾后，主持人 Louis 引出下一场：由 Andrew 的高级�
 - [4:19:22](https://youtu.be/SEtvVtmC9rs?t=15562) 脚本正在创建 external volume、catalog integration 等，输出显示 R2_EU_CATALOG_INT、AU/US_EDGE_LAKEHOUSE 等创建成功。
 - [4:19:40](https://youtu.be/SEtvVtmC9rs?t=15580) 脚本末尾跑验证查询确认数据齐全：US order_count 3、total_aud 854.15、event_count 200、avg_latency_ms 31.5；EU order_count 3、total_aud 874.7、event_count 200、avg_latency_ms 29.5。
 
-![github.com/krishbox/ollo/blob/main/snowflake/storage/sql/01_seed_au.sql](images/Day2-流水稿/f1132.jpg)
+![github.com/krishbox/ollo/blob/main/snowflake/storage/sql/01_seed_au.sql](images/Day2/f1132.jpg)
 
 画面 [4:12:15](https://youtu.be/SEtvVtmC9rs?t=15135)：github.com/krishbox/ollo/blob/main/snowflake/storage/sql/01_seed_au.sql
 
-![github.com/krishbox/ollo/tree/main/snowflake/storage/sql](images/Day2-流水稿/f1134.jpg)
+![github.com/krishbox/ollo/tree/main/snowflake/storage/sql](images/Day2/f1134.jpg)
 
 画面 [4:12:27](https://youtu.be/SEtvVtmC9rs?t=15147)：github.com/krishbox/ollo/tree/main/snowflake/storage/sql
 
-![ollo/snowflake/storage on main via v3.13.10](images/Day2-流水稿/f1135.jpg)
+![ollo/snowflake/storage on main via v3.13.10](images/Day2/f1135.jpg)
 
 画面 [4:12:41](https://youtu.be/SEtvVtmC9rs?t=15161)：ollo/snowflake/storage on main via v3.13.10
 
@@ -1628,11 +1628,11 @@ Somen 议题收尾后，主持人 Louis 引出下一场：由 Andrew 的高级�
 - [4:25:45](https://youtu.be/SEtvVtmC9rs?t=15945) 经验教训一：Location Hints 不等于 Jurisdictions——Location Hints（如 APAC、WNAM、WEUR）只是 best-effort 的延迟优化偏好，不构成合规保证；Jurisdictions（如 eu）则强制保证该法律区域内的物理存储和处理边界。
 - [4:26:12](https://youtu.be/SEtvVtmC9rs?t=15972) 主权合规建议：数据驻留是监管要求时务必使用 Jurisdictions，Location Hints 只用于性能调优。
 
-![Edge Producers → R2 Catalog → Unified Governance via Horizon](images/Day2-流水稿/f1212.jpg)
+![Edge Producers → R2 Catalog → Unified Governance via Horizon](images/Day2/f1212.jpg)
 
 画面 [4:23:22](https://youtu.be/SEtvVtmC9rs?t=15802)：Edge Producers → R2 Catalog → Unified Governance via Horizon
 
-![Two Practical Learnings Along the Way](images/Day2-流水稿/f1215.jpg)
+![Two Practical Learnings Along the Way](images/Day2/f1215.jpg)
 
 画面 [4:25:43](https://youtu.be/SEtvVtmC9rs?t=15943)：Two Practical Learnings Along the Way
 
@@ -1642,7 +1642,7 @@ Somen 议题收尾后，主持人 Louis 引出下一场：由 Andrew 的高级�
 - [4:26:44](https://youtu.be/SEtvVtmC9rs?t=16004) 演示中最终通过 Snowflake Connector 连接 Horizon 与 Snowflake 账户，仍获得 Secure View 及各表上 masking 的全部收益
 - [4:27:16](https://youtu.be/SEtvVtmC9rs?t=16036) 主持人 Louis 指出演示中临时修复的问题源于 role-based access control 的角色定义与授权，说明 grants 非常重要
 
-![Two Practical Learnings Along the Way](images/Day2-流水稿/f1215.jpg)
+![Two Practical Learnings Along the Way](images/Day2/f1215.jpg)
 
 画面 [4:25:43](https://youtu.be/SEtvVtmC9rs?t=15943)：Two Practical Learnings Along the Way
 
@@ -1652,11 +1652,11 @@ Somen 议题收尾后，主持人 Louis 引出下一场：由 Andrew 的高级�
 - [4:27:07](https://youtu.be/SEtvVtmC9rs?t=16027) 代码与幻灯片在 GitHub：github.com/krishbox/ollo，路径 snowflake/storage/
 - [4:31:26](https://youtu.be/SEtvVtmC9rs?t=16286) 讲者表示代码在个人 GitHub（github.com/krishbox/ollo），发现问题可以提 issue 甚至提 PR
 
-![Local Writes on R2.](images/Day2-流水稿/f1113.jpg)
+![Local Writes on R2.](images/Day2/f1113.jpg)
 
 画面 [4:07:49](https://youtu.be/SEtvVtmC9rs?t=14869)：Local Writes on R2. Global Governance via Horizon Catalog.
 
-![Edge Producers → R2 Catalog → Unified Governance via Horizon](images/Day2-流水稿/f1212.jpg)
+![Edge Producers → R2 Catalog → Unified Governance via Horizon](images/Day2/f1212.jpg)
 
 画面 [4:23:22](https://youtu.be/SEtvVtmC9rs?t=15802)：Edge Producers → R2 Catalog → Unified Governance via Horizon
 
@@ -1671,7 +1671,7 @@ Somen 议题收尾后，主持人 Louis 引出下一场：由 Andrew 的高级�
 - [4:29:53](https://youtu.be/SEtvVtmC9rs?t=16193) 本地写入且不拷贝数据，没有 ETL 拷贝延迟，也没有复制延迟；唯一无法避免的是跨地理访问（如在 US 访问 AU 数据）的网络延迟
 - [4:30:16](https://youtu.be/SEtvVtmC9rs?t=16216) 数据写入本地 R2 后立即可被其他地区访问，无需等待批处理复制
 
-![R2 Object Storage](images/Day2-流水稿/f1120.jpg)
+![R2 Object Storage](images/Day2/f1120.jpg)
 
 画面 [4:10:38](https://youtu.be/SEtvVtmC9rs?t=15038)：R2 Object Storage
 
@@ -1699,15 +1699,15 @@ Somen 议题收尾后，主持人 Louis 引出下一场：由 Andrew 的高级�
 - [4:53:42](https://youtu.be/SEtvVtmC9rs?t=17622) 该 lab 环境对观众开放三天，可随时自行完成；环境可复现，且有 reset 能力，跟不上可事后自己重做。
 - [4:54:38](https://youtu.be/SEtvVtmC9rs?t=17678) 讲者建议想深入了解概念的观众回到 Lab 指南文档，其中有详细的文字说明和分步图表。
 
-![VHOL: Online Feature Store](images/Day2-流水稿/f1243.jpg)
+![VHOL: Online Feature Store](images/Day2/f1243.jpg)
 
 画面 [4:37:08](https://youtu.be/SEtvVtmC9rs?t=16628)：VHOL: Online Feature Store
 
-![MLOPS WITH THE SNOWFLAKE FEATURE STORE](images/Day2-流水稿/f1249.jpg)
+![MLOPS WITH THE SNOWFLAKE FEATURE STORE](images/Day2/f1249.jpg)
 
 画面 [4:38:40](https://youtu.be/SEtvVtmC9rs?t=16720)：MLOPS WITH THE SNOWFLAKE FEATURE STORE
 
-![LAB – FROM FEATURES TO A MONITORED MODEL](images/Day2-流水稿/f1257.jpg)
+![LAB – FROM FEATURES TO A MONITORED MODEL](images/Day2/f1257.jpg)
 
 画面 [4:41:35](https://youtu.be/SEtvVtmC9rs?t=16895)：LAB – FROM FEATURES TO A MONITORED MODEL
 
@@ -1732,31 +1732,31 @@ Somen 议题收尾后，主持人 Louis 引出下一场：由 Andrew 的高级�
 - [4:50:33](https://youtu.be/SEtvVtmC9rs?t=17433) 指导文档中有折叠块包含更详细内容，例如 Snowflake 完整成熟的 MLOps 参考架构和 Snowflake Machine Learning Platform 的端到端能力，供课后自行阅读。
 - [4:50:47](https://youtu.be/SEtvVtmC9rs?t=17447) 画面给出多环境参考架构：数据科学家在 DEV 中实验，CI/CD（如 GitHub Actions）在 STAGE 训练并检查候选模型，只有批准的版本才进入 PROD 提供预测并监控；每个环境有独立的 database、Feature Store 和 Model Registry，但受同一套治理控制。
 
-![MLOPS WITH THE SNOWFLAKE FEATURE STORE](images/Day2-流水稿/f1254.jpg)
+![MLOPS WITH THE SNOWFLAKE FEATURE STORE](images/Day2/f1254.jpg)
 
 画面 [4:40:53](https://youtu.be/SEtvVtmC9rs?t=16853)：MLOPS WITH THE SNOWFLAKE FEATURE STORE
 
-![MLOPS WITH SNOWFLAKE FEATURE STORE - APAC DEV DAY 2026](images/Day2-流水稿/f1260.jpg)
+![MLOPS WITH SNOWFLAKE FEATURE STORE - APAC DEV DAY 2026](images/Day2/f1260.jpg)
 
 画面 [4:41:54](https://youtu.be/SEtvVtmC9rs?t=16914)：MLOPS WITH SNOWFLAKE FEATURE STORE - APAC DEV DAY 2026
 
-![MLOPS WITH SNOWFLAKE FEATURE STORE - APAC DEV DAY 2026](images/Day2-流水稿/f1271.jpg)
+![MLOPS WITH SNOWFLAKE FEATURE STORE - APAC DEV DAY 2026](images/Day2/f1271.jpg)
 
 画面 [4:43:26](https://youtu.be/SEtvVtmC9rs?t=17006)：MLOPS WITH SNOWFLAKE FEATURE STORE - APAC DEV DAY 2026
 
-![Home](images/Day2-流水稿/f1280.jpg)
+![Home](images/Day2/f1280.jpg)
 
 画面 [4:43:45](https://youtu.be/SEtvVtmC9rs?t=17025)：Home
 
-![MLOPS WITH THE SNOWFLAKE FEATURE STORE](images/Day2-流水稿/f1293.jpg)
+![MLOPS WITH THE SNOWFLAKE FEATURE STORE](images/Day2/f1293.jpg)
 
 画面 [4:44:51](https://youtu.be/SEtvVtmC9rs?t=17091)：MLOPS WITH THE SNOWFLAKE FEATURE STORE
 
-![MLOPS ON SNOWFLAKE](images/Day2-流水稿/f1300.jpg)
+![MLOPS ON SNOWFLAKE](images/Day2/f1300.jpg)
 
 画面 [4:47:25](https://youtu.be/SEtvVtmC9rs?t=17245)：MLOPS ON SNOWFLAKE
 
-![See the multi-environment reference architecture](images/Day2-流水稿/f1307.jpg)
+![See the multi-environment reference architecture](images/Day2/f1307.jpg)
 
 画面 [4:50:47](https://youtu.be/SEtvVtmC9rs?t=17447)：See the multi-environment reference architecture
 
@@ -1771,11 +1771,11 @@ Somen 议题收尾后，主持人 Louis 引出下一场：由 Andrew 的高级�
 - [4:52:19](https://youtu.be/SEtvVtmC9rs?t=17539) 数据泄漏（data leakage）指未来数据混入训练集，导致预测时这些数据点不可用、模型性能下降，用 point-in-time correctness 解决。
 - [4:52:50](https://youtu.be/SEtvVtmC9rs?t=17570) 不一致问题：训练与预测时业务逻辑不同会产生 training/serving skew，Feature Store 通过单一版本化定义解决。
 
-![MLOPS WITH THE SNOWFLAKE FEATURE STORE](images/Day2-流水稿/f1298.jpg)
+![MLOPS WITH THE SNOWFLAKE FEATURE STORE](images/Day2/f1298.jpg)
 
 画面 [4:46:30](https://youtu.be/SEtvVtmC9rs?t=17190)：MLOPS WITH THE SNOWFLAKE FEATURE STORE
 
-![THE FEATURE STORE](images/Day2-流水稿/f1316.jpg)
+![THE FEATURE STORE](images/Day2/f1316.jpg)
 
 画面 [4:51:15](https://youtu.be/SEtvVtmC9rs?t=17475)：THE FEATURE STORE
 
@@ -1801,11 +1801,11 @@ Somen 议题收尾后，主持人 Louis 引出下一场：由 Andrew 的高级�
 - [5:00:50](https://youtu.be/SEtvVtmC9rs?t=18050) 出问题时可用 notebook 内置的 AI 助手（Cortex Assistant），它了解当前 notebook 内容；本次 lab 不使用。
 - [5:00:58](https://youtu.be/SEtvVtmC9rs?t=18058) 画面显示运行结果：Session ready: ACCOUNTADMIN / FRAUD_OFS_DEMO_DB，snowflake-ml-python 版本 2.10.0，会话时区设为 UTC 以保证 Feature Store 时间戳读写一致。
 
-![Home](images/Day2-流水稿/f1333.jpg)
+![Home](images/Day2/f1333.jpg)
 
 画面 [4:54:22](https://youtu.be/SEtvVtmC9rs?t=17662)：Home
 
-![fraud_feature_store_ml.ipynb](images/Day2-流水稿/f1476.jpg)
+![fraud_feature_store_ml.ipynb](images/Day2/f1476.jpg)
 
 画面 [5:21:33](https://youtu.be/SEtvVtmC9rs?t=19293)：fraud_feature_store_ml.ipynb
 
@@ -1831,11 +1831,11 @@ Somen 议题收尾后，主持人 Louis 引出下一场：由 Andrew 的高级�
 - [5:04:12](https://youtu.be/SEtvVtmC9rs?t=18252) 演示在 FRAUD_OFS_DEMO_DB 中创建名为 FEATURE_STORE 的 schema（Step 2.4）。
 - [5:04:36](https://youtu.be/SEtvVtmC9rs?t=18276) 讲师展示 Feature Store schema 创建完成后，Snowflake 自动开始往里放一些元数据表（如快照表，用于追踪数据随时间的变化），对用户不透明且无需理解。
 
-![STEP 2.3: EXPLORE THE SOURCE DATA](images/Day2-流水稿/f1340.jpg)
+![STEP 2.3: EXPLORE THE SOURCE DATA](images/Day2/f1340.jpg)
 
 画面 [4:54:46](https://youtu.be/SEtvVtmC9rs?t=17686)：STEP 2.3: EXPLORE THE SOURCE DATA
 
-![2.3 Explore the Source Data](images/Day2-流水稿/f1350.jpg)
+![2.3 Explore the Source Data](images/Day2/f1350.jpg)
 
 画面 [4:57:30](https://youtu.be/SEtvVtmC9rs?t=17850)：2.3 Explore the Source Data
 
@@ -1902,7 +1902,7 @@ Somen 议题收尾后，主持人 Louis 引出下一场：由 Andrew 的高级�
 - [5:22:44](https://youtu.be/SEtvVtmC9rs?t=19364) Compare 视图含 Charts / Details / Artifacts / Logs 等标签页，Metrics 下展示 test_auc、test_avg_precision、validation_0:aucpr 等指标的柱状图，可按 deep/shallow candidate 区分，支持 Configure axes
 - [5:22:57](https://youtu.be/SEtvVtmC9rs?t=19377) 可直接看到 test AUC、AUCPR 等指标来比较模型，这正是数据科学家花大量时间做的事——判断哪个模型最好
 
-![fraud_feature_store_ml.ipynb](images/Day2-流水稿/f1476.jpg)
+![fraud_feature_store_ml.ipynb](images/Day2/f1476.jpg)
 
 画面 [5:21:33](https://youtu.be/SEtvVtmC9rs?t=19293)：fraud_feature_store_ml.ipynb
 
@@ -1937,7 +1937,7 @@ Somen 议题收尾后，主持人 Louis 引出下一场：由 Andrew 的高级�
 - [5:29:36](https://youtu.be/SEtvVtmC9rs?t=19776) 预览评分结果：每笔交易包含时间戳、真实标签、全部特征以及最终的欺诈可能性预测值。
 - [5:29:53](https://youtu.be/SEtvVtmC9rs?t=19793) 这些功能也可通过 SQL 使用，与 Python 中完成的操作等价。
 
-![fraud_feature_store_ml.ipynb](images/Day2-流水稿/f1476.jpg)
+![fraud_feature_store_ml.ipynb](images/Day2/f1476.jpg)
 
 画面 [5:21:33](https://youtu.be/SEtvVtmC9rs?t=19293)：fraud_feature_store_ml.ipynb
 
