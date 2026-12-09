@@ -493,7 +493,7 @@
 
 ---
 
-## 7. 🧪 VHOL:Online Feature Store(4:37:04 – 5:28:33,转写中断)
+## 7. 🧪 VHOL:Online Feature Store(4:37:04 – 5:34:51)
 
 > 官方议程要点:动手实验:基于 key 的低延迟特征检索,端到端实时 ML 推理工作流
 
@@ -539,14 +539,15 @@
 |6 生成训练数据集|以交易为 **spine**(交易 ID、客户 ID、时间戳),附上特征|特征刷新频率不同,无法精确匹配时间戳;系统自动做点时间正确的 join,生成**不可变、带版本**的数据集;后台是一个 ASOF JOIN 大查询|5:15:39–5:19:35|
 |7 Experiments|记录 XGBoost 超参、AUC、AUCPR、参数与模型|多次实验可并排比较|5:19:50–5:23:03|
 |8 Model Registry|版本化模型,暴露 predict、predict_proba、explain 等接口|用 **alias**(如 production)标记晋级,下游应用按 alias 取模型,版本可变|5:23:07–5:26:39|
-|9 解释与预测|SHAP 解释、在 holdout 上预测|从 registry 取 production 模型,直接用数据集推理|5:26:45–5:28:33|
+|9 解释与预测|SHAP 解释、在 holdout 上预测|holdout 评分要用与训练完全相同的特征版本(`load_feature_views_from_dataset` 返回 Dataset 记录的确切版本),以新交易为 spine 做点时间 join,`mv.run` 经 PRODUCTION alias 在 warehouse 上评分;模型是 secure object,可加 RBAC;explain 也可在 SQL 里调用|5:26:45–5:30:34|
+|10 血缘与监控|ML Lineage、Model Monitor|lineage 自动记录模型到训练集、experiments、feature views、源表的链路,`GET_LINEAGE` 可追溯;Model Monitor 用 baseline 数据集(训练时点)对比 source 数据集(预测时点),每天刷新,按列按天给出漂移值,可监控 AUCPR 并接入自动重训|5:30:41–5:34:33|
 
 ### 7.4 转写覆盖范围
 
-- ⚠️ 转写大约在 **5:28:33** 中断,停在 holdout 预测阶段。
-- 议程写的"基于 key 的低延迟特征检索、端到端实时 ML 推理(online feature store)"**没有被覆盖**,讲者只在 5:12:31 提到 online serving 是高级能力之一。
+- 转写完整覆盖到实验结束(**5:34:51**),包括 holdout 评分、SQL 里的 explain、模型血缘和 Model Monitor。
+- 议程写的"基于 key 的低延迟特征检索、端到端实时 ML 推理(online feature store)"**没有展开**,讲者只在 5:12:31 提到 online serving 是高级能力之一。
 
-**💡 归纳**:这场的结构清晰:先讲四个痛点,再用九个步骤逐个对应;"点时间 join + 不可变版本数据集"是最能体现 feature store 价值的一步。
+**💡 归纳**:这场的结构清晰:先讲四个痛点,再用十个步骤逐个对应;"点时间 join + 不可变版本数据集"是最能体现 feature store 价值的一步。
 
 ---
 
