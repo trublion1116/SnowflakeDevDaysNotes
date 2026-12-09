@@ -11,6 +11,8 @@ date: 2026-12-08
 > 环节名称、级别和官方要点取自官方议程；「视频时间」是它在录像里的实际位置。
 > 说明：转写是语音识别结果，个别产品名和数字可能有误，存疑处用「⚠️」标出，完整细节见 notes.md。
 
+<a id="session-1"></a>
+
 ## 1. 面向 AI 的数据工程：dbt 项目、语义视图（Semantic Views）与 Snowflake CoCo（15:58 – 1:01:42）
 
 > 官方议程要点：dbt 里 SQL + Python DataFrame；开放语义倡议 Open Semantic Initiative（OSI）；语义视图生命周期管理；CoCo 现场加速 dbt 开发；Snowflake CLI 自动化部署
@@ -67,6 +69,8 @@ date: 2026-12-08
 - dbt 为何在 Snowflake 如此流行？→ 它让数据工程复用软件工程的 SDLC 方法，且跨平台可用。
 - dbt projects 要额外付费吗？→ 不需要，托管在 Snowflake 内，无单独 license。
 - 什么时候需要 Business Ontology？→ 单一业务线的小企业可能不需要，大型组织对定义有分歧时才关键，它把各 domain 的定义落实到 Semantic Views。
+
+<a id="session-2"></a>
 
 ## 2. Snowflake 搜索技术栈：用于大型智能体驱动型 AI 的非结构化数据（1:03:52 – 1:45:38）
 
@@ -128,6 +132,8 @@ date: 2026-12-08
 - 文档持续更新时如何确保返回最新信息？→ 按用例设置 target lag，源变化频繁就设得更激进，月度报告类无需如此；可通过 UI 或 logging tables 查看索引状态和最近刷新时间。
 - （补充举例）医疗等行业已有预构建的 biomedical research 类 Knowledge Extensions，具体名称未确认 ⚠️
 
+<a id="session-3"></a>
+
 ## 3. 在 Snowflake 上构建 AI 智能体、提供事实依据（Grounding）并进行评估（1:48:44 – 2:30:17）
 
 > 官方议程要点：Cortex Agents = Cortex Analyst（结构化）+ Cortex Search（文档）；智能体指令、版本 / 权限 / 性能；生产级 RAG：分块、来源引用；可观测性与内置评估
@@ -178,6 +184,8 @@ date: 2026-12-08
 ![RETAIL_ASSISTANT › Retail_analytics_eval](images/Day2/f508.jpg)
 *[2:09:45](https://youtu.be/SEtvVtmC9rs?t=7785) 评估结果示例：correctness 0.93，但 tool selection 只有 0.50，可逐题下钻找原因*
 
+<a id="session-4"></a>
+
 ## 4. 利用 Horizon Catalog 为智能体驱动型 AI 实现数据发掘与语义上下文（2:34:35 – 3:12:42）
 
 > 官方议程要点：什么是「AI 就绪型数据」；quality-aware 上下文喂给智能体；外部数据编目、端到端血缘、自动文档与语义建模
@@ -221,6 +229,8 @@ date: 2026-12-08
 ### Q&A
 
 - Horizon Catalog 是否支持 Iceberg REST specification？→ 原生支持，Snowflake managed 与 externally managed 两种模式都支持，引擎如 Spark、Flink、Trino 均可对接。
+
+<a id="session-5"></a>
 
 ## 5. 如何构建与共享 AI 驱动的多模态数据产品（3:13:55 – 3:58:07）
 
@@ -287,6 +297,8 @@ date: 2026-12-08
 - 视频和音频格式是否支持？→ MP4、WAV 等可无缝摄取到 stage 并用 AI SQL function 分析，模型与 context window 见官方文档。
 - Business Ontology 是什么状态？→ 刚进入 public preview，正逐区域推出，为同一业务问题提供治理后的统一答案。
 
+<a id="session-6"></a>
+
 ## 6. 您的数据，您的规则：Horizon 将 Iceberg 引入任意存储（3:58:22 – 4:31:26）
 
 > 官方议程要点：官网未给简介，现场记
@@ -346,6 +358,8 @@ date: 2026-12-08
 - 跨区域元数据与策略如何同步？→ 策略统一放在中心 Horizon Catalog，生产上用 Terraform 等工具推送变更，即「策略统一、数据隔离」。
 - 跨区延迟怎么办？→ 本地写入无 ETL 与复制延迟，写入后立即可跨区访问，只剩无法避免的网络延迟；Cloudflare 边缘节点可分发数据 ⚠️。
 - 单点故障？→ 各区域保留本地 catalog 与数据，本地业务单元自主控制共享范围。
+
+<a id="session-7"></a>
 
 ## 7. 线上动手实验（VHOL）：Online Feature Store（4:37:21 – 5:38:30）
 

@@ -19,6 +19,8 @@ date: 2026-12-08
 6. [4:04:36](https://youtu.be/msyDvZUYtxA?t=14676) Alex 上手实验：在 Snowflake 构建全栈应用
 7. [5:04:42](https://youtu.be/msyDvZUYtxA?t=18282) Veenu 分享开场：构建开放可互操作的 Lake House
 
+<a id="topic-1"></a>
+
 ## 1. 主题演讲：Agentic Enterprise 四大支柱与数据基础
 
 ### 概要
@@ -185,6 +187,7 @@ Travis Murphy 主讲 what's new and what's next，先说明产品发布节奏（
 
 画面 [57:02](https://youtu.be/msyDvZUYtxA?t=3422)：What did Snowflake announce at Expedition 2026?
 
+<a id="topic-2"></a>
 
 ## 2. Hybrid Tables 技术深潜：统一 OLTP 与 OLAP
 
@@ -310,6 +313,7 @@ Somesh [?] 主讲 Hybrid Tables under the hood，解释 Snowflake 为何要构�
 
 画面 [1:48:24](https://youtu.be/msyDvZUYtxA?t=6504)：Build a Multi-Engine Stack on a Single Governed Data Copy
 
+<a id="topic-3"></a>
 
 ## 3. Priyanka 分享：单一受治理数据副本上的多引擎架构
 
@@ -435,6 +439,7 @@ Data Superhero Priyanka 主讲如何在单一受治理的数据副本上构建�
 
 画面 [2:37:54](https://youtu.be/msyDvZUYtxA?t=9474)：Final takeaways: one copy, many engines
 
+<a id="topic-4"></a>
 
 ## 4. Irfan 分享：用 Iceberg on Snowflake 优化 Lake House 与 TCO
 
@@ -561,6 +566,7 @@ Snowflake 解决方案工程师 Irfan Likman 讲解如何用 Snowflake 优化 La
 
 画面 [3:14:22](https://youtu.be/msyDvZUYtxA?t=11662)：Demo: Zero-ops sneak peek!
 
+<a id="topic-5"></a>
 
 ## 5. Noah 分享：Horizon Context 打通语义与元数据
 
@@ -715,6 +721,7 @@ Snowflake 的 Noah（加入约两年半）接棒讲解 Horizon Context、Ontolog
 
 画面 [3:51:18](https://youtu.be/msyDvZUYtxA?t=13878)：How context layers work together for AI
 
+<a id="topic-6"></a>
 
 ## 6. Alex 上手实验：在 Snowflake 构建全栈应用
 
@@ -929,6 +936,7 @@ Snowflake 的 Noah（加入约两年半）接棒讲解 Horizon Context、Ontolog
 - [4:59:43](https://youtu.be/msyDvZUYtxA?t=17983) 重新部署时 agent 不再询问确认：指令写明重新部署到同一 application service URL，被视为明确授权。
 - [5:01:38](https://youtu.be/msyDvZUYtxA?t=18098) section 3 建议观众自行按 quickstart 完成；完成后可用一条命令清理实验环境中的全部资源。
 
+<a id="topic-7"></a>
 
 ## 7. Veenu 分享开场：构建开放可互操作的 Lake House
 

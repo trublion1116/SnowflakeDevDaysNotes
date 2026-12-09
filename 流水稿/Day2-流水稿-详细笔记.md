@@ -24,6 +24,8 @@ date: 2026-12-08
 11. [3:58:22](https://youtu.be/SEtvVtmC9rs?t=14302) Horizon Catalog 与 Apache Iceberg：开放数据与统一治理
 12. [4:37:21](https://youtu.be/SEtvVtmC9rs?t=16641) Snowflake 上的模型生命周期：Feature Store 与 Model Registry 实操
 
+<a id="topic-1"></a>
+
 ## 1. Data Engineering for AI：dbt Projects、Semantic Views 与 Cortex
 
 ### 概要
@@ -266,6 +268,7 @@ Arthur Apalis 开始 Data Engineering for AI 演讲，题目为 dbt Projects、S
 - [1:01:11](https://youtu.be/SEtvVtmC9rs?t=3671) 以 Snowflake 内部为例：客户对销售（辖区内组织）、财务（活跃合同方）、营销（可接收邮件的组织）含义各不相同，仅靠 Semantic Views 管理会非常复杂。
 - [1:01:42](https://youtu.be/SEtvVtmC9rs?t=3702) Business Ontology 可可视化各领域的客户定义及其关联，并将定义落实到 Semantic Views，让 agent 和业务人员都理解报表和仪表盘该用什么。
 
+<a id="topic-2"></a>
 
 ## 2. Snowflake Search Stack：为 Agentic AI 检索非结构化数据
 
@@ -516,6 +519,7 @@ Arthur Apalis 开始 Data Engineering for AI 演讲，题目为 dbt Projects、S
 - [1:44:50](https://youtu.be/SEtvVtmC9rs?t=6290) 可查看 Cortex Search 服务保留的日志，通过 UI 或直接查询 logging tables 了解服务当前状态
 - [1:45:38](https://youtu.be/SEtvVtmC9rs?t=6338) Andrew 举例：医疗等行业有预构建的生物医学研究（语音识别，具体名称 [?]）等 Knowledge Extensions
 
+<a id="topic-3"></a>
 
 ## 3. 在 Snowflake 上构建、接地与评估 AI Agents
 
@@ -544,6 +548,7 @@ Sujan Ghosh（Principal Support Engineer）讲解如何构建、运行并评估 
 
 画面 [1:49:26](https://youtu.be/SEtvVtmC9rs?t=6566)：What is a Cortex Agent?
 
+<a id="topic-4"></a>
 
 ## 4. Cortex Analyst：基于语义视图的 Text-to-SQL
 
@@ -567,6 +572,7 @@ Sujan Ghosh（Principal Support Engineer）讲解如何构建、运行并评估 
 
 画面 [1:53:14](https://youtu.be/SEtvVtmC9rs?t=6794)：Tool: Cortex Sense, Business Ontology and Semantic Views
 
+<a id="topic-5"></a>
 
 ## 5. Cortex Sense 与 Business Ontology：三层互补的语义建模
 
@@ -609,6 +615,7 @@ Sujan Ghosh（Principal Support Engineer）讲解如何构建、运行并评估 
 
 画面 [1:57:01](https://youtu.be/SEtvVtmC9rs?t=7021)：Tool: Cortex Search and RAG
 
+<a id="topic-6"></a>
 
 ## 6. Cortex Search、RAG 与 MCP：处理非结构化数据和外部工具
 
@@ -766,6 +773,7 @@ Sujan Ghosh（Principal Support Engineer）讲解如何构建、运行并评估 
 
 画面 [2:12:25](https://youtu.be/SEtvVtmC9rs?t=7945)：3. Improving search results: Attributes and Filters
 
+<a id="topic-7"></a>
 
 ## 7. 运行 Agent：配置工具与编排指令
 
@@ -845,6 +853,7 @@ Sujan Ghosh（Principal Support Engineer）讲解如何构建、运行并评估 
 
 画面 [2:17:48](https://youtu.be/SEtvVtmC9rs?t=8268)：6. Access: What a user's role needs
 
+<a id="topic-8"></a>
 
 ## 8. AI Observability and Evaluation：监控与评估 agent
 
@@ -972,6 +981,7 @@ Sujan Ghosh（Principal Support Engineer）讲解如何构建、运行并评估 
 
 画面 [2:29:54](https://youtu.be/SEtvVtmC9rs?t=8994)：Takeaways
 
+<a id="topic-9"></a>
 
 ## 9. Horizon Catalog：为 Agent 提供数据发现与语义上下文
 
@@ -1219,6 +1229,7 @@ Sujan Ghosh（Principal Support Engineer）讲解如何构建、运行并评估 
 
 画面 [2:44:10](https://youtu.be/SEtvVtmC9rs?t=9850)：Metadata Connectors
 
+<a id="topic-10"></a>
 
 ## 10. 构建与共享 AI 驱动的多模态数据产品
 
@@ -1459,6 +1470,7 @@ Sujan Ghosh（Principal Support Engineer）讲解如何构建、运行并评估 
 - [3:57:52](https://youtu.be/SEtvVtmC9rs?t=14272) Business Ontology 提供关系，Semantic view 提供如何从各领域获取答案；两者之外的内容由 Cortex Sense 处理。
 - [3:58:07](https://youtu.be/SEtvVtmC9rs?t=14287) Cortex Sense 类似一种隐式 ontology，基于日志和使用模式自动构建。
 
+<a id="topic-11"></a>
 
 ## 11. Horizon Catalog 与 Apache Iceberg：开放数据与统一治理
 
@@ -1675,6 +1687,7 @@ Somen 议题收尾后，主持人 Louis 引出下一场：由 Andrew 的高级�
 
 画面 [4:10:38](https://youtu.be/SEtvVtmC9rs?t=15038)：R2 Object Storage
 
+<a id="topic-12"></a>
 
 ## 12. Snowflake 上的模型生命周期：Feature Store 与 Model Registry 实操
 

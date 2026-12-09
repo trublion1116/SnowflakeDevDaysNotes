@@ -29,6 +29,8 @@
 
 ---
 
+<a id="session-1"></a>
+
 ## 1. 面向 AI 的数据工程:dbt + Semantic Views + CoCo(0:14:30 – 1:02:54)
 
 > 官方议程要点:dbt 里 SQL + Python DataFrame;Open Semantic Initiative(OSI);语义视图生命周期;CoCo 现场加速 dbt 开发;Snowflake CLI 部署
@@ -119,6 +121,8 @@
 **💡 归纳**:本场的主线是"定义前置":先把口径写进平台(Semantic View),再用代码流程发布(DCM),最后才谈用 AI 加速(CoCo)。20M vs 16M 是这条主线的证据。
 
 ---
+
+<a id="session-2"></a>
 
 ## 2. Snowflake 搜索技术栈:非结构化数据(1:03:42 – 1:46:22)
 
@@ -232,6 +236,8 @@
 
 ---
 
+<a id="session-3"></a>
+
 ## 3. 构建 AI 智能体、Grounding 与评估(1:47:00 – 2:31:52)
 
 > 官方议程要点:Cortex Agents = Cortex Analyst(结构化)+ Cortex Search(文档);生产级 RAG:分块 / 来源引用;可观测性与内置评估
@@ -315,6 +321,8 @@
 
 ---
 
+<a id="session-4"></a>
+
 ## 4. Horizon Catalog:数据发掘与语义上下文(2:34:35 – 3:13:12)
 
 > 官方议程要点:什么是「AI 就绪型数据」;quality-aware 上下文喂给智能体;外部数据编目、血缘、自动文档与语义建模
@@ -384,6 +392,8 @@
 
 ---
 
+<a id="session-5"></a>
+
 ## 5. 构建与共享 AI 驱动的多模态数据产品(3:13:55 – 3:59:12)
 
 > 官方议程要点:catalog-linked database + 开放表格式;打包语义视图 / Cortex Search / 托管 MCP;安全共享
@@ -436,6 +446,8 @@
 **💡 归纳**:这场的价值在"可复制的流程":各模态对应的 AI 函数、what 与 why 分别由 Analyst 与 Search 回答、共享时必须连带依赖对象。
 
 ---
+
+<a id="session-6"></a>
 
 ## 6. 你的数据,你的规则:Horizon 将 Iceberg 引入任意存储(3:59:17 – 4:33:05)
 
@@ -492,6 +504,8 @@
 **💡 归纳**:这场的结构是"需求 → 旧方案代价 → 新架构 → 现场验证 → 边界",讲者自己列出的未验证点(DuckDB 直连、location hints)比较坦率,可直接作为评估清单。
 
 ---
+
+<a id="session-7"></a>
 
 ## 7. 🧪 VHOL:Online Feature Store(4:37:04 – 5:34:51)
 

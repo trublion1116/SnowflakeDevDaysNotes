@@ -20,6 +20,8 @@
 
 ---
 
+<a id="session-1"></a>
+
 ## 1. Keynote：What's new, what's next（05:00–1:01:00）
 
 > 与官方摘要的差异：官方摘要写的是用 Cortex / Snowpark / Streamlit / Snowflake Intelligence 构建受治理的 AI 应用与智能体；字幕里 Travis 讲的产品重心是 **CoCo（Cortex Code）与 CoWork**，没有出现 "Snowflake Intelligence" 一词（⚠️ 可能是产品命名变化或 ASR 未转出，请对照视频确认）。治理 / 性能 / 成本三者兼顾，在字幕里对应"可信 AI、规模化、成本可控"三个主题。
@@ -99,6 +101,8 @@
 
 ---
 
+<a id="session-2"></a>
+
 ## 2. Hybrid Tables Under the Hood（1:05:00–1:45:00）
 
 **为什么做**：OLTP 与 OLAP 两套系统意味着两套安全治理、ETL 管道、数据延迟。Unistore / Hybrid Tables 把二者合在一处：减少 ETL、统一 RBAC 与脱敏、降低延迟。
@@ -144,6 +148,8 @@
 *[1:30:29](https://youtu.be/msyDvZUYtxA?t=5429) QPS 与延迟结果*
 
 ---
+
+<a id="session-3"></a>
 
 ## 3. 在单一受治理副本上构建多引擎栈（1:48:00–2:38:00）
 
@@ -194,6 +200,8 @@
 
 ---
 
+<a id="session-4"></a>
+
 ## 4. 优化 Lakehouse 与降低 TCO（2:40:00–3:19:00）
 
 **为什么要互操作**：复制数据会带来成本（管道、存储、重复上下文使每次推理更贵）、治理（策略不随数据走）、语义碎片化（同一指标在不同平台含义不同）。
@@ -233,6 +241,8 @@
 *[3:06:58](https://youtu.be/msyDvZUYtxA?t=11218) TCO 对比*
 
 ---
+
+<a id="session-5"></a>
 
 ## 5. Horizon Context、Business Ontology、Cortex Sense（3:20:00–4:01:00）
 
@@ -277,6 +287,8 @@
 
 ---
 
+<a id="session-6"></a>
+
 ## 6. 用 Snowflake App Runtime 构建全栈应用（动手实验，4:04:00–5:04:00）
 
 本场官方 Session 的主题是 **Snowflake App Runtime**（字幕里对应 quickstart "Build full-stack apps with Snowflake Runtime"）：在本地用 CoCo 构建数据层、中间层、前端，并叠加 AI，流程是 describe → build → deploy → iterate。
@@ -307,6 +319,8 @@
 *[4:56:39](https://youtu.be/msyDvZUYtxA?t=17799) 行动看板*
 
 ---
+
+<a id="session-7"></a>
 
 ## 7. 开放、可互操作的 Lakehouse 与统一治理（5:05:00–6:07:00）
 
@@ -367,6 +381,8 @@
 ---
 
 ---
+
+<a id="session-8"></a>
 
 ## 8. 相关官方资料（敏感数据分类）
 

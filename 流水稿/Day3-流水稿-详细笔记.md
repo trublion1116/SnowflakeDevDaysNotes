@@ -25,10 +25,10 @@ date: 2026-12-09
 12. [2:47:25](https://youtu.be/Je3JeVtKfhY?t=10045) Snowflake AI & ML APIs：让数据为 AI 就绪
 13. [2:50:53](https://youtu.be/Je3JeVtKfhY?t=10253) 演示：基于 Cortex Agent API 的 DashBot Slack 应用
 14. [3:10:39](https://youtu.be/Je3JeVtKfhY?t=11439) Agentic ML in Action：Anudeep 讲解用 Snowflake CoCo 训练、部署与监控模型
-15. [3:44:53](https://youtu.be/Je3JeVtKfhY?t=13493) 客户案例视频：Farmer's 用 Snowflake 实现数据驱动供应链
-16. [3:50:09](https://youtu.be/Je3JeVtKfhY?t=13809) 客户案例视频：Mandai Wildlife Group 用 Snowflake 支持保护使命
-17. [3:56:30](https://youtu.be/Je3JeVtKfhY?t=14190) Can Your Warehouse Serve 1,000 Humans and Agents a Minute?：C
-18. [4:39:29](https://youtu.be/Je3JeVtKfhY?t=16769) VHOL：用 Data Mirroring 从 Postgres 实时复制数据到 Snowflake
+15. [3:56:30](https://youtu.be/Je3JeVtKfhY?t=14190) Can Your Warehouse Serve 1,000 Humans and Agents a Minute?：C
+16. [4:39:29](https://youtu.be/Je3JeVtKfhY?t=16769) VHOL：用 Data Mirroring 从 Postgres 实时复制数据到 Snowflake
+
+<a id="topic-1"></a>
 
 ## 1. Snowflake-Managed MCP 最佳实践：开场与议程
 
@@ -154,6 +154,8 @@ Day 3 首个 session，由 Snowflake Solution Engineer Jarry Chen（常驻墨尔
 画面 [38:48](https://youtu.be/Je3JeVtKfhY?t=2328)：Authentication Best Practices
 
 
+<a id="topic-2"></a>
+
 ## 2. MCP 架构模式：集中式与分布式服务器设计
 
 ### 概要
@@ -246,6 +248,8 @@ Day 3 首个 session，由 Snowflake Solution Engineer Jarry Chen（常驻墨尔
 画面 [29:19](https://youtu.be/Je3JeVtKfhY?t=1759)：Seamless Integration Between AI Models And External Data Sources Or Tools
 
 
+<a id="topic-3"></a>
+
 ## 3. MCP Connectors：从 Snowflake 连接外部运营工具
 
 ### 概要
@@ -326,6 +330,8 @@ Day 3 首个 session，由 Snowflake Solution Engineer Jarry Chen（常驻墨尔
 画面 [35:09](https://youtu.be/Je3JeVtKfhY?t=2109)：Governing the Agentic Enterprise with a Centralized MCP Gateway
 
 
+<a id="topic-4"></a>
+
 ## 4. 外部 AI 客户端接入 Snowflake Managed MCP：Claude 与 Cursor
 
 ### 概要
@@ -368,6 +374,8 @@ Day 3 首个 session，由 Snowflake Solution Engineer Jarry Chen（常驻墨尔
 
 画面 [41:08](https://youtu.be/Je3JeVtKfhY?t=2468)：AI Is Transforming Every Vertical and Function. And It’s Doing It Fast.
 
+
+<a id="topic-5"></a>
 
 ## 5. 演示：用 Agent Studio 将 Investigator Agents 经 MCP 暴露给外部工具
 
@@ -440,6 +448,8 @@ Day 3 首个 session，由 Snowflake Solution Engineer Jarry Chen（常驻墨尔
 
 画面 [45:05](https://youtu.be/Je3JeVtKfhY?t=2705)：Servers
 
+
+<a id="topic-6"></a>
 
 ## 6. 演示：在 MCP Servers 页面启用 Canva 外部 MCP Server
 
@@ -520,6 +530,8 @@ Day 3 首个 session，由 Snowflake Solution Engineer Jarry Chen（常驻墨尔
 
 画面 [50:52](https://youtu.be/Je3JeVtKfhY?t=3052)：Best Practices for Snowflake-Managed MCP Setup and Integration
 
+
+<a id="topic-7"></a>
 
 ## 7. Modernising Legacy Pipelines with AI Agent：演讲开场
 
@@ -757,6 +769,8 @@ Kanad Jadhav（Snowflake Support 技术负责人）开场，宣布本节将从�
 画面 [1:23:46](https://youtu.be/Je3JeVtKfhY?t=5026)：Modernising Legacy Pipelines with AI Agent
 
 
+<a id="topic-8"></a>
+
 ## 8. 遗留流水线演讲结束：Q&A 与主持人回顾
 
 ### 概要
@@ -807,6 +821,8 @@ Kanad Jadhav 的演示结束，主持人 Travis Murphy 回顾了从遗留迁移�
 
 画面 [1:35:47](https://youtu.be/Je3JeVtKfhY?t=5747)：Modernising Legacy Pipelines with an AI Coding Agent: From Legacy SQL to AI-Ready Data on Snowflake
 
+
+<a id="topic-9"></a>
 
 ## 9. Build and Deploy Apps at Lightning Speed：Tony Schofield 演讲开场
 
@@ -982,6 +998,8 @@ Kanad Jadhav 的演示结束，主持人 Travis Murphy 回顾了从遗留迁移�
 画面 [1:38:20](https://youtu.be/Je3JeVtKfhY?t=5900)：Snowflake Apps Are Data-Intensive Apps Built and Deployed on the Platform That Connects All Your Data
 
 
+<a id="topic-10"></a>
+
 ## 10. Agentic Native Apps：为应用添加 Cortex Agent 聊天面板
 
 ### 概要
@@ -1128,6 +1146,8 @@ Tony 讲解 Native Apps 正走向 Agentic：用自然语言交互替代文档和
 
 画面 [2:07:36](https://youtu.be/Je3JeVtKfhY?t=7656)：DEMO: AGENTIC NATIVE APPS
 
+
+<a id="topic-11"></a>
 
 ## 11. The Agentic Enterprise：Felix Chow 分享开场
 
@@ -1294,6 +1314,8 @@ Data Superhero Felix Chow（Workware Group 数据平台架构师，隶属 Westfa
 画面 [2:46:34](https://youtu.be/Je3JeVtKfhY?t=9994)：CoCo: The State of the Art for Data Engineering
 
 
+<a id="topic-12"></a>
+
 ## 12. Snowflake AI & ML APIs：让数据为 AI 就绪
 
 ### 概要
@@ -1370,6 +1392,8 @@ Felix Chow 介绍支撑 CoWork、CoCo 与 Agents 的底层 API：Cortex AI Funct
 
 画面 [2:50:30](https://youtu.be/Je3JeVtKfhY?t=10230)：AI Is Transforming Every Vertical and Function And It’s Doing It Fast.
 
+
+<a id="topic-13"></a>
 
 ## 13. 演示：基于 Cortex Agent API 的 DashBot Slack 应用
 
@@ -1514,6 +1538,8 @@ Felix 转向现场演示，展示他日常如何在 CoWork 中使用 AI：初始
 
 画面 [3:03:17](https://youtu.be/Je3JeVtKfhY?t=10997)：Calculating Weighted Pipeline by Stage Using Win Probability
 
+
+<a id="topic-14"></a>
 
 ## 14. Agentic ML in Action：Anudeep 讲解用 Snowflake CoCo 训练、部署与监控模型
 
@@ -1741,131 +1767,9 @@ Felix 转向现场演示，展示他日常如何在 CoWork 中使用 AI：初始
 - [3:43:55](https://youtu.be/Je3JeVtKfhY?t=13435) Discover AI 面向 builders 和 Snowflake 用户，同样有 Live & Local 场次，级别为 100 到 300，并包含更多 hands-on labs。
 
 
-## 15. 客户案例视频：Farmer's 用 Snowflake 实现数据驱动供应链
+<a id="topic-15"></a>
 
-### 概要
-
-播放新西兰农业合作社 Farmer's 的客户案例视频。该公司通过 Snowflake 将 ERP、CRM 及第三方数据集中到一处，支持销售、供应链和客户体验的近实时数据需求，并正扩展到 intelligent agents、Cortex Search 与 native apps。
-
-### Farmer's 背景与数据价值
-
-- [3:44:53](https://youtu.be/Je3JeVtKfhY?t=13493) Farmer's 是新西兰的农业合作社（rural cooperative），为农民和种植者提供农业物资。
-- [3:44:53](https://youtu.be/Je3JeVtKfhY?t=13493) 数据对供应链至关重要：需要知道产品在哪、何时到达、成本多少；Snowflake 为销售、供应链和客户体验提供数据支持。
-- [3:45:27](https://youtu.be/Je3JeVtKfhY?t=13527) 将所有数据集中在一处并近实时可用，对业务是 game changer。
-
-![Snowflake allows it to be able to provide data for for sales, supply chain,](images/Day3/f1127.jpg)
-
-画面 [3:45:21](https://youtu.be/Je3JeVtKfhY?t=13521)：Snowflake allows it to be able to provide data for for sales, supply chain,
-
-### 迁移与数据平台建设成果
-
-- [3:45:27](https://youtu.be/Je3JeVtKfhY?t=13527) 使用 SnowConvert 和 AI 快速从遗留环境迁移，转型顺利、上手很容易。
-- [3:45:52](https://youtu.be/Je3JeVtKfhY?t=13552) 公司定位为 insights-led organisation，从 ERP、CRM 及各类第三方系统采集数据汇入数据仓库。
-- [3:45:52](https://youtu.be/Je3JeVtKfhY?t=13552) 早期需求之一是快速财务报表：报表节奏从 30 分钟缩短到 5 分钟。
-
-### AI 应用与 Snowflake 能力拓展
-
-- [3:46:23](https://youtu.be/Je3JeVtKfhY?t=13583) 现在已进展到构建 Snowflake intelligent agents、Cortex Search 和 native apps。
-- [3:46:23](https://youtu.be/Je3JeVtKfhY?t=13583) Stockwise 是 Farmer's 令人兴奋的应用：让人们能查看库存调整水平及其原因，把供应链、需求规划师和分公司经理的时间释放出来做更重要的事。
-- [3:46:23](https://youtu.be/Je3JeVtKfhY?t=13583) 客户认为 Snowflake 非常适合帮助其落地 AI 机会。
-- [3:46:23](https://youtu.be/Je3JeVtKfhY?t=13583) Cortex Code 是他们正在关注的新工具，认为其机器学习能力是 phenomenal technology。
-- [3:46:54](https://youtu.be/Je3JeVtKfhY?t=13614) 客户预期 Snowflake Intelligence 在未来一年将成为大部分 Power BI 用户的首选入口。
-
-![One of those particularly exciting](images/Day3/f1131.jpg)
-
-画面 [3:46:23](https://youtu.be/Je3JeVtKfhY?t=13583)：One of those particularly exciting
-
-### 合作体验与 Westpac 案例开场
-
-- [3:46:54](https://youtu.be/Je3JeVtKfhY?t=13614) Snowflake 稳定可靠、易于使用，且拥有庞大的 partner network，便于安全地摄取数据及与他人共享数据。
-- [3:47:25](https://youtu.be/Je3JeVtKfhY?t=13645) 客户表示与 Snowflake 团队从 pre-sales 到落地全程合作体验极佳，是很好的合作伙伴。
-- [3:47:51](https://youtu.be/Je3JeVtKfhY?t=13671) 视频随后切换到 Westpac 案例开场：Westpac 是澳大利亚最古老的公司，创立于 1817 年。
-- [3:48:09](https://youtu.be/Je3JeVtKfhY?t=13689) Westpac 的愿景是成为澳大利亚人的终身第一合作伙伴，为消费者和企业提供发展所需的金融服务支持。
-
-### Westpac：数据原地智能与 AI first
-
-- [3:48:27](https://youtu.be/Je3JeVtKfhY?t=13707) Westpac 每天要做数亿个决策，每个决策都可借助数据与 AI 做得更智能；用 Snowflake 前需要构建新的数据解决方案或平台。
-- [3:48:43](https://youtu.be/Je3JeVtKfhY?t=13723) 现在 Westpac 可以在数据原地对其运行最先进的模型与决策，构建企业级智能，Snowflake 保证了安全可控。
-- [3:49:12](https://youtu.be/Je3JeVtKfhY?t=13752) Westpac 对 Snowflake 员工仅用自然语言即可访问数据与智能的能力印象深刻，希望将这种能力引入 Westpac。
-- [3:49:29](https://youtu.be/Je3JeVtKfhY?t=13769) 演进速度令 Westpac 高管惊讶；现在采用 AI first mindset：用 AI 定义问题、用 AI 设计解决方案。
-- [3:49:29](https://youtu.be/Je3JeVtKfhY?t=13769) Westpac 正在 Snowflake 上构建实时 customer decisioning capability，理解与客户的最佳对话时机与内容。
-- [3:49:29](https://youtu.be/Je3JeVtKfhY?t=13769) 画面展示 Intent Agent：通过对话帮助塑造 campaign brief，向欺诈风险高的客户提供防诈骗教育。
-- [3:50:00](https://youtu.be/Je3JeVtKfhY?t=13800) 画面展示 Snowflake CoWork 界面，含 New chat、Automations、Artifacts、Capabilities、Search 及 Extended thinking 功能。
-
-![Intent Agent](images/Day3/f1143.jpg)
-
-画面 [3:49:29](https://youtu.be/Je3JeVtKfhY?t=13769)：Intent Agent
-
-![Good morning, Andrew What insights can I help with?](images/Day3/f1145.jpg)
-
-画面 [3:50:00](https://youtu.be/Je3JeVtKfhY?t=13800)：Good morning, Andrew What insights can I help with?
-
-![What are you trying to predict?](images/Day3/f1148.jpg)
-
-画面 [3:50:31](https://youtu.be/Je3JeVtKfhY?t=13831)：What are you trying to predict?
-
-
-## 16. 客户案例视频：Mandai Wildlife Group 用 Snowflake 支持保护使命
-
-### 概要
-
-Westpac 视频收尾后播放 Mandai Wildlife Group 案例视频。该集团管理新加坡自然与野生动物目的地 Mandai Wildlife Reserve，是包括 Singapore Zoo 在内的园区所在地，CIO 出镜介绍其作为保护组织的使命。
-
-### Westpac：Snowflake 客户成效与 CoCo 演示
-
-- [3:50:09](https://youtu.be/Je3JeVtKfhY?t=13809) Westpac 现在能在 10 到 12 周内完成过去一个 campaign 所需时间的工作，构建和部署体验速度比合作前快 5 倍；部分活动中客户行为相对对照组有近 300% 的 uplift。
-- [3:50:09](https://youtu.be/Je3JeVtKfhY?t=13809) Westpac 称借助 Cortex CoCo 和 Snowflake CoWork，员工能更快更好地理解和管理数据；目标是成为世界上最智能的银行，视 Snowflake 为智能合作伙伴。
-- [3:50:31](https://youtu.be/Je3JeVtKfhY?t=13831) 画面展示 CoWork 预测配置界面：预测哪些客户未来 30 天内有欺诈风险，示例场景含 Customer fraud risk、Mortgage retention、Customer churn、Cross-sell propensity、ATM cash demand 等。
-
-![Good morning, Andrew What insights can I help with?](images/Day3/f1145.jpg)
-
-画面 [3:50:00](https://youtu.be/Je3JeVtKfhY?t=13800)：Good morning, Andrew What insights can I help with?
-
-![What are you trying to predict?](images/Day3/f1148.jpg)
-
-画面 [3:50:31](https://youtu.be/Je3JeVtKfhY?t=13831)：What are you trying to predict?
-
-### Mandai Wildlife Group：保护使命与挑战
-
-- [3:51:10](https://youtu.be/Je3JeVtKfhY?t=13870) Mandai Wildlife Group 管理 Mandai Wildlife Reserve——新加坡的自然与野生动物目的地，包含 Singapore Zoo、Night Safari、River Wonders、Rainforest Wild Asia 和 Bird Paradise [?]。
-- [3:51:48](https://youtu.be/Je3JeVtKfhY?t=13908) CIO Yeow Loye Siew 出镜：作为保护组织，使命是帮助创造人与野生动物共存的世界 [?]。
-- [3:52:04](https://youtu.be/Je3JeVtKfhY?t=13924) 作为保护组织，Mandai 需在商业成功与保护使命之间取得平衡，希望用数据与 AI 放大两方面的价值。
-- [3:52:19](https://youtu.be/Je3JeVtKfhY?t=13939) Infinite Lambda CEO Nas Radev 出镜：Mandai 面临与许多组织相同的挑战——数据分散在多个系统、数据需要可信、模型需以经济高效的方式提供，Snowflake 是实现这些目标的理想平台。
-
-![无法识别](images/Day3/f1149.jpg)
-
-画面 [3:51:02](https://youtu.be/Je3JeVtKfhY?t=13862)：无法识别
-
-### Animal360：与动物数据对话的 AI agent
-
-- [3:52:35](https://youtu.be/Je3JeVtKfhY?t=13955) 通过集成 Snowflake Cortex AI [?]，构建了名为 Animal360 的 AI agent，让兽医和动物护理专家能够与数据对话。
-- [3:53:06](https://youtu.be/Je3JeVtKfhY?t=13986) 使用 Animal360 前员工需翻阅大量页面查看动物数据；现在约 30 秒即可获取，且可随时随地通过 iPhone 使用，便于与兽医、饲养员和策展团队快速讨论。
-- [3:53:37](https://youtu.be/Je3JeVtKfhY?t=14017) 不同动物解剖结构和治疗方式差异很大，能访问洞察、与数据对话非常重要，这需要在 Snowflake 平台上构建可靠的语义层。
-
-![With the integration of Snowflake Power and Cortex AI, we are able to build an](images/Day3/f1162.jpg)
-
-画面 [3:52:45](https://youtu.be/Je3JeVtKfhY?t=13965)：With the integration of Snowflake Power and Cortex AI, we are able to build an AI agent called Animal 360 that basically allows our vets as as well as animal care
-
-![That conversation with the data is very important.](images/Day3/f1168.jpg)
-
-画面 [3:53:42](https://youtu.be/Je3JeVtKfhY?t=14022)：That conversation with the data is very important. And in order to do that, obviously we need a very reliable semantic layer built on Snowflake built on Snowflake's platform.
-
-### 展望：数据与 AI 基础只是开始
-
-- [3:53:48](https://youtu.be/Je3JeVtKfhY?t=14028) Mandai 已建立起未来十年可用的数据与 AI 基础，这只是开始。
-- [3:54:08](https://youtu.be/Je3JeVtKfhY?t=14048) CIO 表态：数据就是力量，团队有责任投资能提升动物护理质量的工具，构建用户可信赖的基础，让技术默默完成工作，而站在活生生的动物面前依然是奇妙的时刻。
-- [3:54:25](https://youtu.be/Je3JeVtKfhY?t=14065) 视频结束后画面回到议程：Agentic ML in Action: Train, Deploy and Monitor Models with Snowflake CoCo（Anudeep Ayinaparthi）。
-
-![Agentic ML in Action: Train, Deploy and Monitor Models with Snowflake CoCo](images/Day3/f1173.jpg)
-
-画面 [3:54:25](https://youtu.be/Je3JeVtKfhY?t=14065)：Agentic ML in Action: Train, Deploy and Monitor Models with Snowflake CoCo
-
-![Can Your Warehouse Serve 1,000 Humans and Agents a Minute?](images/Day3/f1176.jpg)
-
-画面 [3:54:55](https://youtu.be/Je3JeVtKfhY?t=14095)：Can Your Warehouse Serve 1,000 Humans and Agents a Minute?
-
-
-## 17. Can Your Warehouse Serve 1,000 Humans and Agents a Minute?：C
+## 15. Can Your Warehouse Serve 1,000 Humans and Agents a Minute?：C
 
 ### 概要
 
@@ -2079,7 +1983,9 @@ Westpac 视频收尾后播放 Mandai Wildlife Group 案例视频。该集团管�
 - [4:33:48](https://youtu.be/Je3JeVtKfhY?t=16428) 结束寄语：Interactive analysis 设计上如魔法般好用，强烈鼓励大家亲自试用。
 
 
-## 18. VHOL：用 Data Mirroring 从 Postgres 实时复制数据到 Snowflake
+<a id="topic-16"></a>
+
+## 16. VHOL：用 Data Mirroring 从 Postgres 实时复制数据到 Snowflake
 
 ### 概要
 
