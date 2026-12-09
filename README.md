@@ -18,7 +18,7 @@ Snowflake Dev Days 2026（APAC 场，2026-12-07 至 12-09）直播的学习笔�
 |---|---|---|---|
 | 12/7 周一 | 数据资产现代化 | [Day 1 精炼版](Day1-精炼版-核心内容.md) | 打地基：Hybrid Tables → Iceberg 多引擎互操作 → Horizon Catalog → App Runtime |
 | 12/8 周二 | 让数据实现 AI 就绪 | [Day 2 精炼版](Day2-精炼版-核心内容.md) | 让数据能被 AI 用：dbt + Semantic Views、Cortex Search、Cortex Agents、多模态数据产品 |
-| 12/9 周三 | 构建并使用 AI 智能体 | 直播结束后补充 | 在数据上跑智能体：托管 MCP、CoCo、CoWork、Agentic ML、Interactive Analytics |
+| 12/9 周三 | 构建并使用 AI 智能体 | [Day 3 精炼版](Day3-精炼版-核心内容.md) | 在数据上跑智能体：托管 MCP、CoCo、CoWork、Agentic ML、Interactive Analytics |
 
 三天是递进的：Day 1 数据底座 → Day 2 让数据 AI-ready → Day 3 在上面跑智能体。
 
@@ -73,7 +73,12 @@ Snowflake Dev Days 2026（APAC 场，2026-12-07 至 12-09）直播的学习笔�
 | 13:45 | L200 | 数仓能否每分钟同时服务 1,000 名用户与智能体？ | Interactive Analytics：interactive tables vs interactive warehouses 同负载对比 |
 | 14:30 | L200 | 🧪 VHOL：Postgres Data Mirroring | 动手实验：零 ETL 实时复制；insert / update / delete / schema 变更同步；`$live` 视图；`$changes` 变更流 |
 
-笔记在直播结束后补充，文件命名方式相同。
+视频时长约 5 小时 22 分（转写从 0:08:49 到 5:25:36）。
+
+| 文件 | 类型 | 内容 |
+| --- | --- | --- |
+| `Day3-精炼版-核心内容.md` | **精炼版** | 按官方场次整理：讲者主张、核心痛点、技术方案、避坑与反直觉；另有全天核心结论、各场一句话总结、术语表；配 9 张架构图 / 流程图截图，每张都经视觉模型核对与文字吻合 |
+| `流水稿/Day3-流水稿-详细笔记.md` | **流水稿** | 按主题分节，保留讲到的全部要点（975 条），每条带时间戳，可点击跳到视频对应位置；配 212 张截图 |
 
 ## 说明
 
